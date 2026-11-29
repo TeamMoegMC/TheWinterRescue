@@ -1802,6 +1802,29 @@ ServerEvents.recipes((event) => {
                 C: "#forge:plates/iron"
             }
         ],
+        [
+            "frostedheart:iron_room_stove", [
+                "AAA",
+                "ABA",
+                "CCC"
+            ], {
+                A: "#forge:plates/cast_iron",
+                B: "minecraft:furnace",
+                C: "minecraft:bricks"
+            }
+        ],
+        [
+            "frostedheart:stratadrill", [
+                " BB",
+                "AAC",
+                " BD"
+            ], {
+                A: "#forge:ingots/iron",
+                B: "#forge:plates/iron",
+                C: "steampowered:bronze_steam_engine",
+                D: "create:fluid_pipe"
+            }
+        ],
     ]
     addShapedRecipes.forEach((recipe, index) => {
         let [
