@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A A",
+    "ABA",
+    " C "
+  ],
+  "key": {
+    "A": {
+      "item": "immersiveengineering:hemp_fabric"
+    },
+    "B": {
+      "item": "immersiveengineering:treated_fence"
+    },
+    "C": {
+      "item": "create:shaft"
+    }
+  },
+  "result": {
+    "item": "frostedheart:vawt_prototype_one"
+  }
+}

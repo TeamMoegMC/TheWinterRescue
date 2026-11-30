@@ -1,0 +1,56 @@
+{
+  "title": "knowledge.the_winter_rescue.wind_utilize.draw_rotor.title",
+  "dimensions": "Ø24 / R64 / 3 × 120°",
+  "extent": 80,
+  "datums": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      -64
+    ],
+    [
+      55.425626,
+      32
+    ]
+  ],
+  "targets": [
+    [
+      0,
+      0,
+      12,
+      0,
+      360
+    ],
+    [
+      0,
+      -12,
+      0,
+      -64
+    ],
+    [
+      10.392305,
+      6,
+      55.425626,
+      32
+    ],
+    [
+      -10.392305,
+      6,
+      -55.425626,
+      32
+    ]
+  ],
+  "hints": [
+    {
+      "text": "knowledge.the_winter_rescue.wind_utilize.hint.hub",
+      "points": []
+    },
+    {
+      "text": "knowledge.the_winter_rescue.wind_utilize.hint.blades",
+      "points": []
+    }
+  ]
+}

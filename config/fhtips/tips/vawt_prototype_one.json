@@ -1,0 +1,19 @@
+{
+  "id": "vawt_prototype_one",
+  "category": "tips.frostedheart.category.machine",
+  "display": {
+    "onceOnly": true,
+    "displayTime": 14000,
+    "displayItems": [
+      {
+        "id": "frostedheart:vawt_prototype_one",
+        "Count": 1
+      }
+    ]
+  },
+  "contents": [
+    "tips.the_winter_rescue.vawt_prototype_one.title",
+    "tips.the_winter_rescue.vawt_prototype.setup",
+    "tips.the_winter_rescue.vawt_prototype_one.result"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "inputs": [
+    {
+      "name": "crank",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "create:hand_crank"
+          }
+        }
+      ]
+    },
+    {
+      "name": "material",
+      "kind": "observation",
+      "observation_type": "item",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "tag",
+          "tag": "forge:plates/iron"
+        }
+      ]
+    }
+  ],
+  "output": "the_winter_rescue:wind_utilize",
+  "hints": [
+    "knowledge.the_winter_rescue.wind_utilize.link.iron"
+  ],
+  "required_knowledge": [],
+  "optional_knowledge": []
+}

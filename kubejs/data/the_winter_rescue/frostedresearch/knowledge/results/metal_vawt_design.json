@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.wind_utilize.metal_vawt.title",
+  "body": "knowledge.the_winter_rescue.wind_utilize.metal_vawt.body",
+  "understanding": [],
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:metal_vawt_design",
+    "recipes": [
+      "the_winter_rescue:minecraft/crafting_shaped/new/152"
+    ]
+  }
+}

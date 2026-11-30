@@ -1,0 +1,167 @@
+{
+  "title": "knowledge.the_winter_rescue.wind_utilize.project.title",
+  "body": "knowledge.the_winter_rescue.wind_utilize.project.body",
+  "results": [
+    "the_winter_rescue:fabric_vawt_design",
+    "the_winter_rescue:metal_vawt_design",
+    "the_winter_rescue:alloy_vawt_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:wind_utilize",
+        "title": "knowledge.the_winter_rescue.wind_utilize.idea.title"
+      },
+      "gear": {
+        "kind": "result",
+        "definition": "the_winter_rescue:bronze_cogwheel_design",
+        "title": "knowledge.the_winter_rescue.transmission_machinery.result.cogwheel_design.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "gear"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "gear"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "wind_utilize",
+    "effects": {
+      "f3eb31321cca49c9": "the_winter_rescue:fabric_vawt_design",
+      "be2cd0f43eb04c91": "the_winter_rescue:metal_vawt_design",
+      "7254ca1d4c3a4bfa": "the_winter_rescue:alloy_vawt_design"
+    },
+    "partial_idea": "the_winter_rescue:wind_utilize"
+  },
+  "stages": [
+    {
+      "id": "drawing",
+      "title": "knowledge.the_winter_rescue.wind_utilize.drawing.title",
+      "method": "knowledge.the_winter_rescue.wind_utilize.drawing.method",
+      "tasks": [
+        {
+          "requirement": {
+            "type": "minigame",
+            "id": "draw_rotor",
+            "title": "knowledge.the_winter_rescue.wind_utilize.draw_rotor.title",
+            "game": "the_winter_rescue:drafting/three_blade_vawt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "assembly",
+      "title": "knowledge.the_winter_rescue.wind_utilize.assembly.title",
+      "method": "knowledge.the_winter_rescue.wind_utilize.assembly.method",
+      "tasks": [
+        {
+          "requirement": {
+            "type": "minigame",
+            "id": "pack_prototype",
+            "title": "knowledge.the_winter_rescue.wind_utilize.pack_prototype.title",
+            "game": "frostedresearch:nesting_pack"
+          }
+        }
+      ],
+      "completion_recipes": [
+        "the_winter_rescue:research/vawt_prototype_one"
+      ]
+    },
+    {
+      "id": "field_trial",
+      "title": "knowledge.the_winter_rescue.wind_utilize.field_trial.title",
+      "method": "knowledge.the_winter_rescue.wind_utilize.field_trial.method",
+      "tasks": [
+        {
+          "requirement": {
+            "type": "observation",
+            "id": "test_prototype_one",
+            "title": "knowledge.the_winter_rescue.wind_utilize.test_prototype_one.title",
+            "observation": {
+              "experiment": "the_winter_rescue:vawt_trial_one",
+              "team_current_run": true,
+              "condition": {
+                "kind": "observation",
+                "observation_type": "block",
+                "conditions": [
+                  {
+                    "field": "object",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "frostedheart:vawt_prototype_one"
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "repair",
+      "title": "knowledge.the_winter_rescue.wind_utilize.repair.title",
+      "method": "knowledge.the_winter_rescue.wind_utilize.repair.method",
+      "tasks": [
+        {
+          "requirement": {
+            "type": "minigame",
+            "id": "fit_repair",
+            "title": "knowledge.the_winter_rescue.wind_utilize.fit_repair.title",
+            "game": "frostedresearch:nesting_fill"
+          }
+        }
+      ],
+      "completion_recipes": [
+        "the_winter_rescue:research/vawt_prototype_two"
+      ]
+    },
+    {
+      "id": "confirmation",
+      "title": "knowledge.the_winter_rescue.wind_utilize.confirmation.title",
+      "method": "knowledge.the_winter_rescue.wind_utilize.confirmation.method",
+      "tasks": [
+        {
+          "requirement": {
+            "type": "observation",
+            "id": "observe_turbine",
+            "title": "knowledge.the_winter_rescue.wind_utilize.observe_turbine.title",
+            "observation": {
+              "experiment": "the_winter_rescue:vawt_trial_two",
+              "team_current_run": true,
+              "condition": {
+                "kind": "observation",
+                "observation_type": "block",
+                "conditions": [
+                  {
+                    "field": "object",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "frostedheart:fabric_vawt"
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

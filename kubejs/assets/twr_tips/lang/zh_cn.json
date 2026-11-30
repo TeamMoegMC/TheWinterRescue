@@ -154,6 +154,10 @@
   "tips.frostedheart.gunpowder_barrel.desc1": "炸药桶能破坏大范围的方块，将其放置在地上&6点燃&r或长按右键&6投掷&r。",
   "tips.frostedheart.gunpowder_barrel.desc2": "合成材料决定了炸药桶的范围和时运等级。范围最大&67*7*7&r方块，时运最高&6IV级&r。",
   "tips.frostedheart.gunpowder_barrel.desc3": "炸药桶能再次合成以增强时运效果，但不会增加范围。",
-  "tips.frostedheart.gunpowder_barrel.desc4": "与沙子合成能使炸药桶在点燃后下坠; 与水合成能使其爆炸不破坏方块。"
-
+  "tips.frostedheart.gunpowder_barrel.desc4": "与沙子合成能使炸药桶在点燃后下坠; 与水合成能使其爆炸不破坏方块。",
+  "tips.the_winter_rescue.vawt_prototype_one.title": "试转原型机一号",
+  "tips.the_winter_rescue.vawt_prototype_two.title": "试转原型机二号",
+  "tips.the_winter_rescue.vawt_prototype.setup": "放在顶部见天、四周开阔的室外。正下方接一根竖直传动杆，附近留出空间。",
+  "tips.the_winter_rescue.vawt_prototype_one.result": "一号机带动传动杆后会损坏。拆下来，留作二号机的材料。",
+  "tips.the_winter_rescue.vawt_prototype_two.result": "二号机带动传动杆后会变为布质涡轮。按观察键检视这台涡轮。"
 }

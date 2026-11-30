@@ -1,0 +1,15 @@
+{
+  "title": "knowledge.the_winter_rescue.wind_utilize.idea.title",
+  "body": "knowledge.the_winter_rescue.wind_utilize.idea.body",
+  "projects": [
+    "the_winter_rescue:wind_utilize"
+  ],
+  "acquisition": {
+    "triggers": [
+      {
+        "event": "frostedresearch:hand_crank_turned"
+      }
+    ],
+    "chance": 0.0002
+  }
+}

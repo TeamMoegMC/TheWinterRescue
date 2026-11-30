@@ -91,5 +91,10 @@
   "tips.frostedheart.gunpowder_barrel.desc4": "Crafting the gunpowder barrel with sand will cause it to fall after ignition; crafting it with water will make its explosion not destroy blocks.",
 
   "tips.frostedheart.keyhint.title": "Key Hints",
-  "tips.frostedheart.keyhint.desc1": "Too annoying? Call the Radial Menu, go to &b[{gui.frostedheart.edit_configs_client}]&r -> &b[{hint.frostedheart.edit}]&r to disable them."
+  "tips.frostedheart.keyhint.desc1": "Too annoying? Call the Radial Menu, go to &b[{gui.frostedheart.edit_configs_client}]&r -> &b[{hint.frostedheart.edit}]&r to disable them.",
+  "tips.the_winter_rescue.vawt_prototype_one.title": "Test Wind Turbine Prototype I",
+  "tips.the_winter_rescue.vawt_prototype_two.title": "Test Wind Turbine Prototype II",
+  "tips.the_winter_rescue.vawt_prototype.setup": "Use an open outdoor spot with sky above. Connect a vertical shaft directly below and keep the area clear.",
+  "tips.the_winter_rescue.vawt_prototype_one.result": "Prototype I breaks after it drives the shaft. Take it down and keep it for the rebuild.",
+  "tips.the_winter_rescue.vawt_prototype_two.result": "Prototype II becomes a fabric turbine after it drives the shaft. Use your observation key to inspect it."
 }

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "frostedheart:damaged_vawt_prototype"
+    }
+  ],
+  "result": {
+    "item": "frostedheart:vawt_prototype_two"
+  }
+}

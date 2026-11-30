@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.wind_utilize.fabric_vawt.title",
+  "body": "knowledge.the_winter_rescue.wind_utilize.fabric_vawt.body",
+  "understanding": [],
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:fabric_vawt_design",
+    "recipes": [
+      "the_winter_rescue:minecraft/crafting_shaped/new/151"
+    ]
+  }
+}

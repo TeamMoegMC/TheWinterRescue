@@ -1,0 +1,41 @@
+{
+  "inputs": [
+    {
+      "name": "crank",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "create:hand_crank"
+          }
+        }
+      ]
+    },
+    {
+      "name": "material",
+      "kind": "observation",
+      "observation_type": "item",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "immersiveengineering:hemp_fabric"
+          }
+        }
+      ]
+    }
+  ],
+  "output": "the_winter_rescue:wind_utilize",
+  "hints": [
+    "knowledge.the_winter_rescue.wind_utilize.link.fabric"
+  ],
+  "required_knowledge": [],
+  "optional_knowledge": []
+}
