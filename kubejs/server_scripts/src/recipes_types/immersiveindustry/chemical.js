@@ -1,9 +1,5 @@
 ServerEvents.recipes((event) => {
 		let recipes = [
-        {
-            output: ["3x frostedheart:fire_clay_ball"],
-            input: ["4x frostedheart:kaolin_dust", "4x frostedheart:bauxite_dust", "minecraft:clay_ball"]
-        },
 		{
             output_fluid: [Fluid.of("immersiveengineering:acetaldehyde", 1000)],
             input: [IEIngredientWithSize("frostedheart:silver_dust",0)],

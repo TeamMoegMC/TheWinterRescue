@@ -1038,7 +1038,7 @@
   "quest.twr.5A6E8872E26A30E3.title": "Ordinary Refractory Bricks",
   "quest.twr.5A6E8872E26A30E3.subtitle": "Set the temperature and observe the brick",
   "quest.twr.5A6E8872E26A30E3.661E956841023E9D.title": "Read the guide (does not advance research)",
-  "quest.twr.5A6E8872E26A30E3.description.1": "1. Start the research once your team has the refractory firing idea. Hand-mix 4 kaolin dust, 4 bauxite dust and 1 clay ball into one fire clay ball. Craft the Controlled Furnace with 6 clay balls, 2 sand and 1 campfire, then advance to the firing stage.",
+  "quest.twr.5A6E8872E26A30E3.description.1": "1. Start the research once your team has the refractory firing idea. Use a Mechanical Mixer over a Basin to mix 4 kaolin dust, 4 bauxite dust and 1 clay ball into 3 fire clay balls. Craft the Controlled Furnace with 6 clay balls, 2 sand and 1 campfire, then advance to the firing stage.",
   "quest.twr.5A6E8872E26A30E3.description.2": "2. Load one fire clay ball per specimen slot and one charcoal in the fuel slot. Try 1100 °C and 21 seconds. At 1050–1150 °C inclusive, firing for more than 20 seconds produces an intact brick in the same slot when the furnace stops.",
   "quest.twr.5A6E8872E26A30E3.description.3": "3. In the firing stage, use the magnifying glass to observe an intact refractory brick. If the clay is unchanged, fire it longer. If the brick cracks, adjust the temperature.",
 
