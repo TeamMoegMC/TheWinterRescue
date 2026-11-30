@@ -168,5 +168,15 @@
   "knowledge.the_winter_rescue.coke_oven.design.body": "可以在工作台合成焦炉砖。",
   "knowledge.the_winter_rescue.coke_oven.construction.title": "焦炉成形",
   "knowledge.the_winter_rescue.coke_oven.construction.body": "可以用工程师锤将焦炉砖结构敲成焦炉。",
-  "knowledge.the_winter_rescue.mechanical_design_basics.title": "机械设计基础"
+  "knowledge.the_winter_rescue.mechanical_design_basics.title": "机械设计基础",
+  "knowledge.the_winter_rescue.material_mixing.idea.title": "材料混合的构想",
+  "knowledge.the_winter_rescue.material_mixing.idea.body": "制砖前要把不同的粉料混匀。齿轮可以把手摇的转动传给搅拌头。",
+  "knowledge.the_winter_rescue.material_mixing.project.title": "材料混合",
+  "knowledge.the_winter_rescue.material_mixing.project.body": "先排布搅拌机构的零件，再用实验台检查手摇传动所需的部件。",
+  "knowledge.the_winter_rescue.material_mixing.layout.title": "用完零件的拼图",
+  "knowledge.the_winter_rescue.material_mixing.trial.title": "检查搅拌机构",
+  "knowledge.the_winter_rescue.material_mixing.trial.method": "在同一间封闭实验室摆放手摇曲柄、至少两个小齿轮和一个工作盆。把一个搅拌头放入实验台。",
+  "knowledge.the_winter_rescue.material_mixing.trial.conclusion": "搅拌头将原样返还。回绘图台定稿即可解锁动力搅拌机。",
+  "knowledge.the_winter_rescue.material_mixing.result.title": "动力搅拌机设计",
+  "knowledge.the_winter_rescue.material_mixing.result.body": "解锁动力搅拌机的合成配方。"
 }

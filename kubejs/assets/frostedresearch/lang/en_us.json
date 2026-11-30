@@ -168,5 +168,15 @@
   "knowledge.the_winter_rescue.coke_oven.design.body": "You can craft Coke Bricks at a crafting table.",
   "knowledge.the_winter_rescue.coke_oven.construction.title": "Coke Oven Construction",
   "knowledge.the_winter_rescue.coke_oven.construction.body": "You can form a Coke Oven from a structure of Coke Bricks with an Engineer's Hammer.",
-  "knowledge.the_winter_rescue.mechanical_design_basics.title": "Fundamentals of Mechanical Design"
+  "knowledge.the_winter_rescue.mechanical_design_basics.title": "Fundamentals of Mechanical Design",
+  "knowledge.the_winter_rescue.material_mixing.idea.title": "Mechanical Mixing Idea",
+  "knowledge.the_winter_rescue.material_mixing.idea.body": "Powders need to be mixed evenly before firing bricks. Cogwheels can transmit the crank's rotation to a whisk.",
+  "knowledge.the_winter_rescue.material_mixing.project.title": "Mechanical Mixing",
+  "knowledge.the_winter_rescue.material_mixing.project.body": "Lay out the mixing mechanism, then check its components at an experiment table.",
+  "knowledge.the_winter_rescue.material_mixing.layout.title": "Fit All Parts",
+  "knowledge.the_winter_rescue.material_mixing.trial.title": "Check the Mixing Mechanism",
+  "knowledge.the_winter_rescue.material_mixing.trial.method": "Place a hand crank, at least two small cogwheels and a basin in the same enclosed lab. Put a whisk in the experiment table.",
+  "knowledge.the_winter_rescue.material_mixing.trial.conclusion": "The whisk is returned intact. Finalize the research at the drawing desk to unlock the Mechanical Mixer.",
+  "knowledge.the_winter_rescue.material_mixing.result.title": "Mechanical Mixer Design",
+  "knowledge.the_winter_rescue.material_mixing.result.body": "Unlocks the Mechanical Mixer crafting recipe."
 }

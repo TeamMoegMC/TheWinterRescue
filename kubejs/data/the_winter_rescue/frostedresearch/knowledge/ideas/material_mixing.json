@@ -1,0 +1,20 @@
+{
+  "title": "knowledge.the_winter_rescue.material_mixing.idea.title",
+  "body": "knowledge.the_winter_rescue.material_mixing.idea.body",
+  "projects": [
+    "the_winter_rescue:material_mixing"
+  ],
+  "acquisition": {
+    "triggers": [
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:bronze_cogwheel_design",
+          "title": "knowledge.the_winter_rescue.transmission_machinery.result.cogwheel_design.title"
+        }
+      }
+    ],
+    "chance": 1
+  }
+}

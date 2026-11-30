@@ -44,13 +44,6 @@
       "id": "ffd2c74f98494956"
     },
     {
-      "type": "recipe",
-      "item": {
-        "item": "create:basin"
-      },
-      "id": "8f50d8ed61ee479f"
-    },
-    {
       "type": "item",
       "id": "6238470d69594c59",
       "rewards": [

@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.material_mixing.result.title",
+  "body": "knowledge.the_winter_rescue.material_mixing.result.body",
+  "understanding": [],
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:mechanical_mixer_design",
+    "recipes": [
+      "the_winter_rescue:research/mechanical_mixer"
+    ]
+  }
+}

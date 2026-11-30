@@ -1212,6 +1212,7 @@ ServerEvents.recipes((event) => {
         "immersiveengineering:alloybrick": "alloybrick",
         "create:shaft": "shaft_from_cast_iron_rods",
         "create:hand_crank": "hand_crank",
+        "create:mechanical_mixer": "mechanical_mixer",
         "steampowered:bronze_cogwheel": "bronze_cogwheel",
         "steampowered:bronze_large_cogwheel": "bronze_large_cogwheel",
         "steampowered:cast_iron_cogwheel": "cast_iron_cogwheel",
