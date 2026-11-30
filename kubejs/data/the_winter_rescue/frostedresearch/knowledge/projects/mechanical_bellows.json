@@ -68,7 +68,7 @@
             "id": "inspect_parts",
             "type": "experiment",
             "title": "knowledge.the_winter_rescue.mechanical_bellows.inspection.title",
-            "duration": 100,
+            "duration": 400,
             "space": {
               "blocks": [
                 {

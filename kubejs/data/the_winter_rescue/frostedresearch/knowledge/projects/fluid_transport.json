@@ -85,7 +85,7 @@
             "id": "test_fluid_transport",
             "type": "experiment",
             "title": "knowledge.the_winter_rescue.fluid_transport.trial.title",
-            "duration": 100,
+            "duration": 600,
             "materials": [
               {
                 "tag": "forge:plates/copper",

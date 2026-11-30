@@ -67,7 +67,7 @@
             "id": "test_material_mixing",
             "type": "experiment",
             "title": "knowledge.the_winter_rescue.material_mixing.trial.title",
-            "duration": 100,
+            "duration": 400,
             "materials": [
               {
                 "item": "create:whisk",
