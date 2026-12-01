@@ -77,6 +77,24 @@
       ],
       "completion_recipes": [
         "the_winter_rescue:research/vawt_prototype_one"
+      ],
+      "variants": [
+        {
+          "id": "mechanical_design",
+          "when": {
+            "knowledge_all": [
+              {
+                "kind": "result",
+                "definition": "the_winter_rescue:mechanical_design_basics"
+              }
+            ]
+          },
+          "method": "knowledge.the_winter_rescue.wind_utilize.assembly.method.theory",
+          "completion_recipes": ["the_winter_rescue:research/vawt_prototype_two_direct"]
+        },
+        {
+          "id": "default"
+        }
       ]
     },
     {
@@ -110,6 +128,20 @@
             }
           }
         }
+      ],
+      "variants": [
+        {
+          "id": "mechanical_design",
+          "when": {
+            "variants_all": {
+              "assembly": "mechanical_design"
+            }
+          },
+          "skip_stage": true
+        },
+        {
+          "id": "default"
+        }
       ]
     },
     {
@@ -128,6 +160,20 @@
       ],
       "completion_recipes": [
         "the_winter_rescue:research/vawt_prototype_two"
+      ],
+      "variants": [
+        {
+          "id": "mechanical_design",
+          "when": {
+            "variants_all": {
+              "assembly": "mechanical_design"
+            }
+          },
+          "skip_stage": true
+        },
+        {
+          "id": "default"
+        }
       ]
     },
     {
