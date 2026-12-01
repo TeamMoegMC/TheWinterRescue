@@ -1,0 +1,46 @@
+{
+  "inputs": [
+    {
+      "name": "hand_mill",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "stone_age:millstone"
+          }
+        }
+      ]
+    },
+    {
+      "name": "gear",
+      "kind": "result",
+      "definition": "the_winter_rescue:bronze_cogwheel_design",
+      "title": "knowledge.the_winter_rescue.transmission_machinery.result.cogwheel_design.title"
+    }
+  ],
+  "required_knowledge": [],
+  "optional_knowledge": [
+    {
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "create:andesite_casing"
+          }
+        }
+      ]
+    }
+  ],
+  "hints": [
+    "knowledge.the_winter_rescue.powered_millstone.link.hint"
+  ],
+  "output": "the_winter_rescue:powered_millstone"
+}

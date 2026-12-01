@@ -1,0 +1,37 @@
+{
+  "title": "knowledge.the_winter_rescue.encased_fan.idea.title",
+  "body": "knowledge.the_winter_rescue.encased_fan.idea.body",
+  "projects": [
+    "the_winter_rescue:encased_fan"
+  ],
+  "acquisition": {
+    "triggers": [
+      {
+        "event": "frostedresearch:item_obtained",
+        "subject": {
+          "kind": "observation",
+          "observation_type": "item",
+          "conditions": [
+            {
+              "field": "object",
+              "operator": "eq",
+              "value": {
+                "state": "known",
+                "type": "string",
+                "text": "create:propeller"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:bronze_cogwheel_design",
+        "title": "knowledge.the_winter_rescue.transmission_machinery.result.cogwheel_design.title"
+      }
+    ],
+    "chance": 1
+  }
+}

@@ -41,59 +41,38 @@
     },
     "partial_idea": "the_winter_rescue:material_mixing"
   },
-  "stages": [
+  "lab_assembly": true,
+  "requirements": [
     {
-      "id": "layout",
-      "title": "knowledge.the_winter_rescue.material_mixing.layout.title",
-      "tasks": [
-        {
-          "requirement": {
-            "id": "fit_parts",
-            "type": "minigame",
-            "game": "frostedresearch:nesting_pack",
-            "title": "knowledge.the_winter_rescue.material_mixing.layout.title"
-          }
-        }
-      ]
-    },
-    {
-      "id": "trial",
+      "id": "assemble_mechanical_mixer",
+      "type": "experiment",
       "title": "knowledge.the_winter_rescue.material_mixing.trial.title",
-      "method": "knowledge.the_winter_rescue.material_mixing.trial.method",
-      "conclusion": "knowledge.the_winter_rescue.material_mixing.trial.conclusion",
-      "tasks": [
+      "duration": 400,
+      "materials": [
         {
-          "requirement": {
-            "id": "test_material_mixing",
-            "type": "experiment",
-            "title": "knowledge.the_winter_rescue.material_mixing.trial.title",
-            "duration": 400,
-            "materials": [
-              {
-                "item": "create:whisk",
-                "count": 1,
-                "return_on_complete": true
-              }
-            ],
-            "space": {
-              "blocks": [
-                {
-                  "block": "create:hand_crank",
-                  "count": 1
-                },
-                {
-                  "tag": "the_winter_rescue:cogwheels",
-                  "count": 2
-                },
-                {
-                  "block": "create:basin",
-                  "count": 1
-                }
-              ]
-            }
-          }
+          "tag": "forge:ingots/iron",
+          "count": 1
+        },
+        {
+          "tag": "forge:sheetmetals/iron",
+          "count": 1
+        },
+        {
+          "tag": "the_winter_rescue:cogwheels",
+          "count": 2
+        },
+        {
+          "item": "create:whisk",
+          "count": 1
         }
-      ]
+      ],
+      "space": {
+        "enclosed": true
+      },
+      "result": {
+        "item": "create:mechanical_mixer",
+        "count": 1
+      }
     }
   ]
 }

@@ -1,0 +1,67 @@
+{
+  "title": "knowledge.the_winter_rescue.powered_millstone.project.title",
+  "body": "knowledge.the_winter_rescue.powered_millstone.project.body",
+  "results": [
+    "the_winter_rescue:powered_millstone_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:powered_millstone",
+        "title": "knowledge.the_winter_rescue.powered_millstone.idea.title"
+      }
+    },
+    "start_all": [
+      "idea"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "simple_machines",
+    "effects": {
+      "dc0086f2b0a04669": "the_winter_rescue:powered_millstone_design"
+    },
+    "partial_idea": "the_winter_rescue:powered_millstone"
+  },
+  "lab_assembly": true,
+  "requirements": [
+    {
+      "id": "assemble_millstone",
+      "type": "experiment",
+      "title": "knowledge.the_winter_rescue.powered_millstone.trial.title",
+      "duration": 200,
+      "materials": [
+        {
+          "tag": "the_winter_rescue:cogwheels",
+          "count": 1
+        },
+        {
+          "item": "create:andesite_casing",
+          "count": 1
+        },
+        {
+          "tag": "forge:stone",
+          "count": 1
+        }
+      ],
+      "space": {
+        "enclosed": true
+      },
+      "result": {
+        "item": "create:millstone",
+        "count": 1
+      }
+    }
+  ]
+}

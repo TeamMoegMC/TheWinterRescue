@@ -4,7 +4,8 @@
   "results": [
     "the_winter_rescue:fluid_pipe_design",
     "the_winter_rescue:mechanical_pump_design",
-    "the_winter_rescue:fluid_tank_design"
+    "the_winter_rescue:fluid_tank_design",
+    "the_winter_rescue:rotor_design"
   ],
   "access": {
     "conditions": {
@@ -43,20 +44,41 @@
       "9bb14fc7e47640d6": "the_winter_rescue:mechanical_pump_design",
       "31145c0bc7d4435b": "the_winter_rescue:fluid_tank_design"
     },
-    "partial_idea": "the_winter_rescue:fluid_transport"
+    "partial_idea": "the_winter_rescue:fluid_transport",
+    "completion_findings": [
+      "the_winter_rescue:rotor_design"
+    ]
   },
   "stages": [
     {
       "id": "drawing",
-      "title": "knowledge.the_winter_rescue.fluid_transport.drawing.title",
+      "title": "knowledge.the_winter_rescue.rotor_design.drawing",
       "tasks": [
         {
           "requirement": {
             "id": "drawing",
             "type": "minigame",
             "game": "frostedresearch:drafting/four_blade_pump",
-            "title": "knowledge.the_winter_rescue.fluid_transport.drawing.title"
+            "title": "knowledge.the_winter_rescue.rotor_design.drawing"
           }
+        }
+      ],
+      "variants": [
+        {
+          "id": "known_rotor",
+          "when": {
+            "knowledge_all": [
+              {
+                "kind": "result",
+                "definition": "the_winter_rescue:rotor_design",
+                "title": "knowledge.the_winter_rescue.rotor_design.title"
+              }
+            ]
+          },
+          "skip_stage": true
+        },
+        {
+          "id": "default"
         }
       ]
     },

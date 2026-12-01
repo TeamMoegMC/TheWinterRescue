@@ -1,0 +1,11 @@
+{
+  "title": "knowledge.the_winter_rescue.mechanical_saw_design.title",
+  "body": "knowledge.the_winter_rescue.mechanical_saw_design.body",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:mechanical_saw_design",
+    "recipes": [
+      "create:crafting/kinetics/mechanical_saw"
+    ]
+  }
+}

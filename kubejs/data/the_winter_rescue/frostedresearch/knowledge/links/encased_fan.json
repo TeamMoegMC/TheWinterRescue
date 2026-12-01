@@ -1,0 +1,32 @@
+{
+  "inputs": [
+    {
+      "name": "propeller",
+      "kind": "observation",
+      "observation_type": "item",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "create:propeller"
+          }
+        }
+      ]
+    },
+    {
+      "name": "gear",
+      "kind": "result",
+      "definition": "the_winter_rescue:bronze_cogwheel_design",
+      "title": "knowledge.the_winter_rescue.transmission_machinery.result.cogwheel_design.title"
+    }
+  ],
+  "required_knowledge": [],
+  "optional_knowledge": [],
+  "hints": [
+    "knowledge.the_winter_rescue.encased_fan.link.hint"
+  ],
+  "output": "the_winter_rescue:encased_fan"
+}

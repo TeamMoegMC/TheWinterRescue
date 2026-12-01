@@ -1,0 +1,11 @@
+{
+  "title": "knowledge.the_winter_rescue.powered_millstone_design.title",
+  "body": "knowledge.the_winter_rescue.powered_millstone_design.body",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:powered_millstone_design",
+    "recipes": [
+      "create:crafting/kinetics/millstone"
+    ]
+  }
+}

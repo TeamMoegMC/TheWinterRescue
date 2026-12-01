@@ -1,0 +1,11 @@
+{
+  "title": "knowledge.the_winter_rescue.encased_fan_design.title",
+  "body": "knowledge.the_winter_rescue.encased_fan_design.body",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:encased_fan_design",
+    "recipes": [
+      "create:crafting/kinetics/encased_fan"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "title": "knowledge.the_winter_rescue.powered_millstone.idea.title",
+  "body": "knowledge.the_winter_rescue.powered_millstone.idea.body",
+  "projects": [
+    "the_winter_rescue:powered_millstone"
+  ],
+  "acquisition": {
+    "triggers": [
+      {
+        "event": "frostedheart:manual_milling"
+      }
+    ],
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:bronze_cogwheel_design",
+        "title": "knowledge.the_winter_rescue.transmission_machinery.result.cogwheel_design.title"
+      }
+    ],
+    "chance": 0.01,
+    "weighted_bonuses": [
+      {
+        "condition": {
+          "kind": "observation",
+          "conditions": [
+            {
+              "field": "block_object",
+              "operator": "tag",
+              "tag": "the_winter_rescue:cogwheels"
+            }
+          ]
+        },
+        "bonus": 0.02
+      },
+      {
+        "condition": {
+          "kind": "observation",
+          "conditions": [
+            {
+              "field": "block_object",
+              "operator": "eq",
+              "value": {
+                "state": "known",
+                "type": "string",
+                "text": "create:andesite_casing"
+              }
+            }
+          ]
+        },
+        "bonus": 0.02
+      }
+    ]
+  }
+}

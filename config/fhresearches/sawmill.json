@@ -51,7 +51,7 @@
   },
   "category": "frostedresearch:production",
   "parents": [
-    "mechanical_saw",
+    "simple_machines",
     "heavy_engineering"
   ]
 }
