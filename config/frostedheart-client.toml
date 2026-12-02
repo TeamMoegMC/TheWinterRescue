@@ -121,3 +121,111 @@
 	#Range: 0 ~ 128
 	maxDetailedCitizenEntities = 64
 
+[CalculatedSky]
+	#Draws the overworld sky from light scattered by air, titanium dioxide nanobots, and ice crystals. Off when a shader pack is active.
+	enabled = true
+	#Display exposure of the calculated sky by day.
+	#Range: 0.5 ~ 50.0
+	exposure = 6.0
+	#Lets the exposure adapt to the sky's brightness as the eye does, rising from exposure at dusk to nightExposure at night. Off keeps exposure under the sun and nightExposure under the moon.
+	exposureAdapts = true
+	#Display exposure of the calculated sky at night, the eye's limit of adaptation in the dark. With the moon at its real brightness it sets how bright moonlit nights look.
+	#Range: 1000.0 ~ 1000000.0
+	nightExposure = 30000.0
+	#Luminance of the sky in candela per square meter above which the exposure stays at exposure. 800 is a clear sky with the sun at the horizon.
+	#Range: 1.0 ~ 100000.0
+	adaptationDayLuminance = 800.0
+	#Luminance of the sky in candela per square meter below which the exposure is nightExposure. A full moon high in clear air gives a little more, so it lowers the exposure a little.
+	#Range: 1.0E-4 ~ 10.0
+	adaptationNightLuminance = 0.058
+	#Vertical optical depth of the nanobot layer at 550 nm. 0.25 is about 30 megatons worldwide at the default size.
+	#Range: 0.0 ~ 4.0
+	nanobotOpticalDepth = 0.25
+	#Median nanobot diameter in nanometers.
+	#Range: 50.0 ~ 1000.0
+	nanobotMedianNanometers = 100.0
+	#Geometric standard deviation of nanobot diameter. Narrow sizes give colored skies, wide sizes give white haze.
+	#Range: 1.05 ~ 3.0
+	nanobotSpread = 1.75
+	#Vertical optical depth of the ice crystal layer, which also draws the halos, sun dogs, and arcs. Used while iceFollowsWeather is off.
+	#Range: 0.0 ~ 3.0
+	iceOpticalDepth = 0.1
+	#Lets the ice crystal layer follow the weather, thin on clear days and thickening over the day before snow.
+	iceFollowsWeather = true
+	#Extinction per kilometer of the diamond dust near the ground, the ice crystals in the clear air after snow. Used while dustFollowsWeather is off.
+	#Range: 0.0 ~ 3.0
+	dustExtinction = 0.0
+	#Lets the diamond dust follow the weather, forming after each snow and gone a climate day later.
+	dustFollowsWeather = true
+	#Irradiance of the full moon as a share of the sun's, with which the moon lights the sky at night. Other phases are dimmer. The real full moon gives 0.0000025.
+	#Range: 0.0 ~ 1.0E-4
+	moonlightBrightness = 2.5E-6
+	#Color of moonlight, from the moon's own faintly red light at 0 to the blue that eyes adapted to the dark see at 1.
+	#Range: 0.0 ~ 1.0
+	moonlightBlueShift = 0.5
+	#Sun elevation in degrees below which the moon lights the sky instead of the sun. The sun's light fades out over the 3 degrees above it.
+	#Range: -18.0 ~ -2.0
+	moonlightSwitchDegrees = -15.0
+	#Degrees the sun sinks below moonlightSwitchDegrees while the moon's light fades in, and rises before dawn while it fades out.
+	#Range: 0.0 ~ 30.0
+	moonlightFadeDegrees = 1.0
+	#Displayed brightness of a sky with no light at all, such as a night without a moon, in the sky and the fog, tinted like moonlight. It stands for the gray that eyes see in complete darkness, since the night sky's own glow is too faint to show. Lighter skies take less of it. 0 leaves the night black.
+	#Range: 0.0 ~ 0.25
+	nightSkyFloor = 0.04
+	#Displayed brightness of the sky overhead at which the stars are gone. Stars fade as the sky overhead grows brighter toward it, at dusk and a little under a full moon.
+	#Range: 0.01 ~ 1.0
+	starTwilightDisplay = 0.25
+	#Brightness of light pillars, as a factor on their calibrated brightness.
+	#Range: 0.0 ~ 10.0
+	pillarBrightness = 0.3
+	#Distance in blocks from the eye beyond which ice crystals fully show light pillars. Nearer crystals fade out down to a quarter of it, since too few of them line up to show a smooth pillar. 0 shows them all.
+	#Range: 0.0 ~ 64.0
+	pillarNearFade = 8.0
+	#Diameter in micrometers of the plate crystals that show light pillars. Each pixel of a pillar shows only the crystals that line up in it, so near pillars glitter and far ones look smooth. Larger crystals are fewer and glitter more. 0 draws smooth pillars.
+	#Range: 0.0 ~ 1000.0
+	pillarCrystalSize = 65.0
+	#Seconds over which the glittering crystals of light pillars change while the eye stands still. Moving the eye changes them faster.
+	#Range: 0.02 ~ 5.0
+	pillarTwinkleSeconds = 0.25
+	#Size in degrees of the square cells that light pillars are drawn in. Each pillar has its own grid standing on its light, so the cells stay on the pillar as the eye moves. 0 draws pillars per pixel.
+	#Range: 0.0 ~ 2.0
+	pillarTexelDegrees = 0.25
+	#Height of the fade in at the bottom of light pillars, in standard deviations of the tilt of their plate crystals, so pillars of wobbling plates fade in over a longer way. 0 starts them on a line.
+	#Range: 0.0 ~ 8.0
+	pillarFadeInSigmas = 2.0
+	#Share of their light that light pillars show at the bottom of their fade in, rising to all of it at its top, on top of the fade in itself.
+	#Range: 0.0 ~ 1.0
+	pillarBaseShare = 0.5
+	#Distance in blocks on each side of a light over which the scene in front of it hides its light pillar. Nearer scene hides the pillar, farther scene shows it.
+	#Range: 0.0 ~ 4.0
+	pillarDepthBand = 0.5
+	#Brightness of the glints of diamond dust near the eye, as a factor on their calibrated brightness. 0 draws none.
+	#Range: 0.0 ~ 10.0
+	dustGlitterBrightness = 2.0
+	#Share of the glints of diamond dust that show in directions away from the halos. On the 22 degree halo, the sun dogs, and the pillars all of them show.
+	#Range: 0.0 ~ 1.0
+	dustGlitterPlainShare = 0.2
+	#Speed in blocks per second at which the glints of diamond dust fall, give or take 30%, each within 30 degrees of straight down.
+	#Range: 0.0 ~ 3.0
+	dustGlitterFallSpeed = 2.0
+	#Points drawn for the glints of diamond dust in a cube of 32 blocks around the eye. Each lights a falling crystal for a moment once a life, in a new place each time. Those within 16 blocks show where the dust is dense. 0 draws none.
+	#Range: 0.0 ~ 65536.0
+	dustGlitterCount = 32768.0
+	#Width in pixels at half its peak of the core of a glint of diamond dust 6 blocks away, in a window 1080 pixels high. Larger windows scale it. Bright glints saturate and show wider.
+	#Range: 0.5 ~ 8.0
+	dustGlitterSize = 3.5
+	#How much glints of diamond dust grow nearer the eye and shrink farther away. Their width goes as 6 blocks over their distance to this power, from a quarter to 4 times dustGlitterSize, with their light spread over it. 0 draws all at the same size.
+	#Range: 0.0 ~ 2.0
+	dustGlitterSizeSpread = 1.5
+	#Median time in seconds a glint of diamond dust stays lit. Lit times spread from 0.6 to 3.5 times it, and each crystal's life lasts 5 to 10 times it.
+	#Range: 0.2 ~ 4.0
+	dustGlitterLitSeconds = 1.0
+	#Shows glints of diamond dust only where their crystals could have fallen, so none show under roofs, glass, or trees, or in caves.
+	dustGlitterOpenAir = true
+	#Brightness of the glints of diamond dust that torches, lamps, and other blocks giving light make, at full block light, in vanilla's block light color. They show day and night within 16 blocks, as many as dustGlitterPlainShare. 0 draws none.
+	#Range: 0.0 ~ 10.0
+	dustLampGlitter = 1.0
+	#Size of the sky's square texels in degrees. They are fixed to the sky like the sun's texture. 0 draws a smooth sky.
+	#Range: 0.0 ~ 5.0
+	texelDegrees = 0.5
+

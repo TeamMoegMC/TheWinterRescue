@@ -23,7 +23,7 @@
   "knowledge.the_winter_rescue.thermos.drawing.title": "排布保温杯零件",
   "knowledge.the_winter_rescue.thermos.drawing.method": "把盘里的所有零件放进杯身凹槽，可以留空格。确认定稿后，进入下一阶段组装木质外壳与铜内胆。",
   "knowledge.the_winter_rescue.thermos.experiment.title": "组装木质外壳与铜内胆",
-  "knowledge.the_winter_rescue.thermos.experiment.method": "在实验台选中本实验，放入 1 张铜板和 1 块木板后开工。10 秒后从领取槽取出空保温杯，再回绘图台完成研究。",
+  "knowledge.the_winter_rescue.thermos.experiment.method": "在实验台周围 5×5、高 5 的实验空间里摆 2 张实验桌，一张放 1 张铜板，一张放 1 块木板，然后在实验台选中本实验开工。10 秒后空保温杯出现在用完材料的那张实验桌上，取下后回绘图台完成研究。",
   "knowledge.the_winter_rescue.thermos.result.title": "保温杯设计",
   "knowledge.the_winter_rescue.thermos.result.body": "解锁保温杯的制作和去染色配方。",
   "info.jei.the_winter_rescue.disabled": "此物品已被整合包禁用",

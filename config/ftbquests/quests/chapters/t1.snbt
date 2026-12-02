@@ -703,6 +703,9 @@
 				item: {
 					Count: 1
 					id: "frostedheart:copper_pro_pick"
+					tag: {
+						Damage: 0
+					}
 				}
 				type: "item"
 			}]
@@ -711,9 +714,7 @@
 		}
 		{
 			dependencies: ["6A22E2D62D4719BE"]
-			description: [
-				"{quest.twr.1974619E18DB754A.description.1}"
-			]
+			description: ["{quest.twr.1974619E18DB754A.description.1}"]
 			hide_until_deps_visible: false
 			id: "1974619E18DB754A"
 			optional: true

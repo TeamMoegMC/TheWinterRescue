@@ -55,7 +55,11 @@
         }
       ],
       "space": {
-        "enclosed": true
+        "site": {
+          "size": 5,
+          "height": 5
+        },
+        "exposure": "enclosed"
       },
       "result": {
         "item": "create:millstone",

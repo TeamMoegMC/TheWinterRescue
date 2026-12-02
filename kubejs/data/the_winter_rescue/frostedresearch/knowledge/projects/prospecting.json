@@ -53,6 +53,11 @@
               }
             ],
             "space": {
+              "site": {
+                "size": 5,
+                "height": 5
+              },
+              "exposure": "enclosed",
               "blocks": [
                 {
                   "tag": "forge:stone",

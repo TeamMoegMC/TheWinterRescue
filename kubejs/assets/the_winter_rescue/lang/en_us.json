@@ -23,7 +23,7 @@
   "knowledge.the_winter_rescue.thermos.drawing.title": "Arrange the Thermos Parts",
   "knowledge.the_winter_rescue.thermos.drawing.method": "Fit every part in the tray into the thermos outline. Empty spaces are fine. Stamp the drawing and advance to assemble the wooden shell and copper liner.",
   "knowledge.the_winter_rescue.thermos.experiment.title": "Assemble a Wooden Shell and Copper Liner",
-  "knowledge.the_winter_rescue.thermos.experiment.method": "Select this experiment at the experiment table, add one copper sheet and one plank, and start. After 10 seconds, take the empty thermos from the output slots and finish the research at the drawing desk.",
+  "knowledge.the_winter_rescue.thermos.experiment.method": "Set out two experiment benches in the 5×5, 5-high space around the experiment table, one copper sheet on one and one plank on the other, then select this experiment at the table and start. After 10 seconds the empty thermos appears on a bench the materials left empty; take it and finish the research at the drawing desk.",
   "knowledge.the_winter_rescue.thermos.result.title": "Thermos Design",
   "knowledge.the_winter_rescue.thermos.result.body": "Unlocks the recipes for crafting a thermos and removing its dye.",
   "info.jei.the_winter_rescue.disabled": "This item is disabled in the modpack.",

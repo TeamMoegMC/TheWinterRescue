@@ -70,6 +70,11 @@
             "title": "knowledge.the_winter_rescue.mechanical_bellows.inspection.title",
             "duration": 400,
             "space": {
+              "site": {
+                "size": 5,
+                "height": 5
+              },
+              "exposure": "enclosed",
               "blocks": [
                 {
                   "block": "minecraft:piston",
