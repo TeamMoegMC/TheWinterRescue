@@ -34,7 +34,6 @@
     },
     "partial_idea": "the_winter_rescue:powered_millstone"
   },
-  "lab_assembly": true,
   "requirements": [
     {
       "id": "assemble_millstone",

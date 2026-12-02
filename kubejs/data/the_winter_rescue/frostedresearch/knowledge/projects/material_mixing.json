@@ -41,7 +41,6 @@
     },
     "partial_idea": "the_winter_rescue:material_mixing"
   },
-  "lab_assembly": true,
   "requirements": [
     {
       "id": "assemble_mechanical_mixer",
