@@ -1,0 +1,16 @@
+{
+  "inputs": [
+    {
+      "name": "gear",
+      "kind": "result",
+      "definition": "the_winter_rescue:bronze_cogwheel_design",
+      "title": "knowledge.the_winter_rescue.transmission_machinery.result.cogwheel_design.title"
+    }
+  ],
+  "output": "the_winter_rescue:slider_crank",
+  "hints": [
+    "knowledge.the_winter_rescue.slider_crank.link.hint"
+  ],
+  "required_knowledge": [],
+  "optional_knowledge": []
+}

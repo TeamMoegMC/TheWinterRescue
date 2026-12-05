@@ -1,0 +1,45 @@
+{
+  "title": "knowledge.the_winter_rescue.slider_crank.project.title",
+  "body": "knowledge.the_winter_rescue.slider_crank.project.body",
+  "results": [
+    "the_winter_rescue:slider_crank"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:slider_crank",
+        "title": "knowledge.the_winter_rescue.slider_crank.idea.title"
+      },
+      "gear": {
+        "kind": "result",
+        "definition": "the_winter_rescue:bronze_cogwheel_design",
+        "title": "knowledge.the_winter_rescue.transmission_machinery.result.cogwheel_design.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "gear"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "gear"
+        ]
+      }
+    ]
+  },
+  "requirements": [
+    {
+      "id": "draw_stroke",
+      "type": "minigame",
+      "title": "knowledge.the_winter_rescue.slider_crank.drawing.title",
+      "game": "the_winter_rescue:drafting/slider_crank"
+    }
+  ]
+}

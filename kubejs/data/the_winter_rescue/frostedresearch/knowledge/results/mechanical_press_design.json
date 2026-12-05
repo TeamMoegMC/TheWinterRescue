@@ -1,0 +1,11 @@
+{
+  "title": "knowledge.the_winter_rescue.mechanical_press_design.title",
+  "body": "knowledge.the_winter_rescue.mechanical_press_design.body",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:mechanical_press_design",
+    "recipes": [
+      "the_winter_rescue:research/mechanical_press"
+    ]
+  }
+}

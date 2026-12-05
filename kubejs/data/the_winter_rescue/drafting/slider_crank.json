@@ -1,0 +1,80 @@
+{
+  "title": "knowledge.the_winter_rescue.slider_crank.sheet.title",
+  "dimensions": "R15 / L37 / S=? / 2 × 6 mm",
+  "extent": 39,
+  "datums": [
+    [
+      -17,
+      5
+    ],
+    [
+      -8,
+      -7
+    ],
+    [
+      27,
+      5
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      35,
+      2
+    ]
+  ],
+  "targets": [
+    [
+      -17,
+      5,
+      15,
+      0,
+      360
+    ],
+    [
+      -17,
+      5,
+      -8,
+      -7
+    ],
+    [
+      -8,
+      -7,
+      27,
+      5
+    ],
+    [
+      5,
+      5,
+      35,
+      5
+    ],
+    [
+      5,
+      2,
+      5,
+      8
+    ],
+    [
+      35,
+      2,
+      35,
+      8
+    ]
+  ],
+  "hints": [
+    {
+      "text": "knowledge.the_winter_rescue.slider_crank.hint.crank",
+      "points": []
+    },
+    {
+      "text": "knowledge.the_winter_rescue.slider_crank.hint.rod",
+      "points": []
+    },
+    {
+      "text": "knowledge.the_winter_rescue.slider_crank.hint.stroke",
+      "points": []
+    }
+  ]
+}

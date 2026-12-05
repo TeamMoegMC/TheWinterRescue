@@ -1,0 +1,53 @@
+{
+  "inputs": [
+    {
+      "name": "tree_stump",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "stone_age:tree_stump"
+          }
+        }
+      ]
+    },
+    {
+      "name": "gear",
+      "kind": "result",
+      "definition": "the_winter_rescue:bronze_cogwheel_design",
+      "title": "knowledge.the_winter_rescue.transmission_machinery.result.cogwheel_design.title"
+    }
+  ],
+  "required_knowledge": [],
+  "optional_knowledge": [
+    {
+      "kind": "observation",
+      "observation_type": "item",
+      "title": "knowledge.the_winter_rescue.mechanical_press.observe.plate",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "tag",
+          "tag": "forge:plates"
+        },
+        {
+          "field": "object",
+          "operator": "ne",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "create:sturdy_sheet"
+          }
+        }
+      ]
+    }
+  ],
+  "hints": [
+    "knowledge.the_winter_rescue.mechanical_press.link.hint"
+  ],
+  "output": "the_winter_rescue:mechanical_press"
+}
