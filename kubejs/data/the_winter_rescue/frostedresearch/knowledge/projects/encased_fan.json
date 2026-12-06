@@ -2,8 +2,7 @@
   "title": "knowledge.the_winter_rescue.encased_fan.project.title",
   "body": "knowledge.the_winter_rescue.encased_fan.project.body",
   "results": [
-    "the_winter_rescue:encased_fan_design",
-    "the_winter_rescue:rotor_design"
+    "the_winter_rescue:encased_fan_design"
   ],
   "access": {
     "conditions": {
@@ -43,6 +42,7 @@
     {
       "id": "drawing",
       "title": "knowledge.the_winter_rescue.rotor_design.drawing",
+      "completion_findings": ["the_winter_rescue:rotor_design"],
       "tasks": [
         {
           "requirement": {

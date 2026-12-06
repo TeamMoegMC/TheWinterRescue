@@ -7,50 +7,14 @@
   "acquisition": {
     "triggers": [
       {
-        "event": "frostedresearch:block_interacted",
-        "interaction": {
-          "block": "charcoal_pit:bellows"
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:effective_airflow",
+          "title": "knowledge.the_winter_rescue.effective_airflow.title"
         }
       }
     ],
-    "chance": 0.01,
-    "weighted_bonuses": [
-      {
-        "condition": {
-          "kind": "observation",
-          "title": "knowledge.the_winter_rescue.mechanical_bellows.bellows",
-          "conditions": [
-            {
-              "field": "block_object",
-              "operator": "eq",
-              "value": {
-                "state": "known",
-                "type": "string",
-                "text": "charcoal_pit:bellows"
-              }
-            }
-          ]
-        },
-        "bonus": 0.02
-      },
-      {
-        "condition": {
-          "kind": "observation",
-          "title": "knowledge.the_winter_rescue.mechanical_bellows.piston",
-          "conditions": [
-            {
-              "field": "block_object",
-              "operator": "eq",
-              "value": {
-                "state": "known",
-                "type": "string",
-                "text": "minecraft:piston"
-              }
-            }
-          ]
-        },
-        "bonus": 0.1
-      }
-    ]
+    "chance": 1
   }
 }

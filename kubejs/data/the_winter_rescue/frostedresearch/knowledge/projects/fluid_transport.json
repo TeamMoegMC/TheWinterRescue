@@ -4,8 +4,7 @@
   "results": [
     "the_winter_rescue:fluid_pipe_design",
     "the_winter_rescue:mechanical_pump_design",
-    "the_winter_rescue:fluid_tank_design",
-    "the_winter_rescue:rotor_design"
+    "the_winter_rescue:fluid_tank_design"
   ],
   "access": {
     "conditions": {
@@ -53,6 +52,9 @@
     {
       "id": "drawing",
       "title": "knowledge.the_winter_rescue.rotor_design.drawing",
+      "completion_findings": [
+        "the_winter_rescue:rotor_design"
+      ],
       "tasks": [
         {
           "requirement": {
@@ -97,17 +99,19 @@
       ]
     },
     {
-      "id": "trial",
-      "title": "knowledge.the_winter_rescue.fluid_transport.trial.title",
-      "method": "knowledge.the_winter_rescue.fluid_transport.trial.method",
-      "conclusion": "knowledge.the_winter_rescue.fluid_transport.trial.conclusion",
+      "id": "pump_assembly",
+      "title": "knowledge.the_winter_rescue.fluid_transport.pump_assembly.title",
+      "method": "knowledge.the_winter_rescue.fluid_transport.pump_assembly.method",
+      "completion_recipes": [
+        "the_winter_rescue:research/prototype_pump"
+      ],
       "tasks": [
         {
           "requirement": {
-            "id": "test_fluid_transport",
+            "id": "assemble_prototype_pump",
             "type": "experiment",
-            "title": "knowledge.the_winter_rescue.fluid_transport.trial.title",
-            "duration": 600,
+            "title": "knowledge.the_winter_rescue.fluid_transport.pump_assembly.title",
+            "duration": 200,
             "materials": [
               {
                 "tag": "forge:plates/copper",
@@ -122,22 +126,37 @@
                 "count": 1
               }
             ],
+            "result": {
+              "item": "frostedresearch:prototype_pump"
+            },
             "space": {
               "site": {
                 "size": 5,
                 "height": 5
               },
-              "exposure": "enclosed",
-              "blocks": [
-                {
-                  "block": "create:hand_crank",
-                  "count": 1
-                },
-                {
-                  "block": "minecraft:water",
-                  "count": 1
-                }
-              ]
+              "exposure": "enclosed"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pumping",
+      "title": "knowledge.the_winter_rescue.fluid_transport.trial.title",
+      "method": "knowledge.the_winter_rescue.fluid_transport.trial.method",
+      "conclusion": "knowledge.the_winter_rescue.fluid_transport.trial.conclusion",
+      "completion_findings": [
+        "the_winter_rescue:pumped_water_supply"
+      ],
+      "tasks": [
+        {
+          "requirement": {
+            "id": "deliver_pumped_water",
+            "type": "experiment",
+            "title": "knowledge.the_winter_rescue.fluid_transport.trial.title",
+            "measurement": {
+              "type": "pump_delivery",
+              "target_mb": 1000
             }
           }
         }

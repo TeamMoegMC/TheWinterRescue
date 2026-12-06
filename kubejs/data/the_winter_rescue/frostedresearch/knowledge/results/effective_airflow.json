@@ -1,0 +1,8 @@
+{
+  "title": "knowledge.the_winter_rescue.effective_airflow.title",
+  "body": "knowledge.the_winter_rescue.effective_airflow.body",
+  "result": {
+    "type": "finding",
+    "id": "the_winter_rescue:effective_airflow"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "title": "knowledge.the_winter_rescue.pumped_water_supply.title",
+  "body": "knowledge.the_winter_rescue.pumped_water_supply.body",
+  "result": {
+    "type": "finding",
+    "id": "the_winter_rescue:pumped_water_supply"
+  }
+}

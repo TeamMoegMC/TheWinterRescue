@@ -125,6 +125,24 @@
             }
           }
         }
+      ],
+      "variants": [
+        {
+          "id": "known_method",
+          "when": {
+            "knowledge_all": [
+              {
+                "kind": "result",
+                "definition": "the_winter_rescue:controlled_firing_method",
+                "title": "knowledge.the_winter_rescue.controlled_firing_method.title"
+              }
+            ]
+          },
+          "method": "knowledge.the_winter_rescue.coke_oven.method.known_method"
+        },
+        {
+          "id": "default"
+        }
       ]
     }
   ]
