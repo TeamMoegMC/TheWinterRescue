@@ -7,7 +7,11 @@
   "acquisition": {
     "triggers": [
       {
-        "event": "frostedheart:manual_milling"
+        "event": "frostedresearch:block_interacted",
+        "interaction": {
+          "block": "stone_age:millstone",
+          "sneaking": true
+        }
       }
     ],
     "required": [

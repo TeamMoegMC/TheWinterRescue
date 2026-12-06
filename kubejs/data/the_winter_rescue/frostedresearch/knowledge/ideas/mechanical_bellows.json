@@ -7,7 +7,10 @@
   "acquisition": {
     "triggers": [
       {
-        "event": "frostedheart:manual_bellows_blow"
+        "event": "frostedresearch:block_interacted",
+        "interaction": {
+          "block": "charcoal_pit:bellows"
+        }
       }
     ],
     "chance": 0.01,

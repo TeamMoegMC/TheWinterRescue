@@ -10,7 +10,18 @@
         "event": "frostedheart:tree_felled"
       },
       {
-        "event": "frostedheart:stump_planks"
+        "event": "frostedresearch:block_attacked",
+        "interaction": {
+          "block": "stone_age:tree_stump",
+          "held": {
+            "type": "chorda:tool",
+            "tool": "axe_dig"
+          },
+          "contains": {
+            "tag": "minecraft:logs"
+          }
+        },
+        "actions_per_batch": 2
       }
     ],
     "required": [

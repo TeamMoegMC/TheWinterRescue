@@ -7,7 +7,18 @@
   "acquisition": {
     "triggers": [
       {
-        "event": "frostedheart:stump_iron_sheet"
+        "event": "frostedresearch:block_attacked",
+        "interaction": {
+          "block": "stone_age:tree_stump",
+          "held": {
+            "type": "chorda:tool",
+            "tool": "hammer_dig"
+          },
+          "contains": {
+            "item": "minecraft:iron_ingot"
+          }
+        },
+        "actions_per_batch": 3
       }
     ],
     "required": [

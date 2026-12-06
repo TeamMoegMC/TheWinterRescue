@@ -7,7 +7,10 @@
   "acquisition": {
     "triggers": [
       {
-        "event": "frostedresearch:hand_crank_turned"
+        "event": "frostedresearch:block_interacted",
+        "interaction": {
+          "block": "create:hand_crank"
+        }
       }
     ],
     "chance": 0.0002
