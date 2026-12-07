@@ -23,7 +23,6 @@
     "knowledge.the_winter_rescue.earthen_smelter.link.hint2",
     "knowledge.the_winter_rescue.earthen_smelter.link.hint"
   ],
-  "required_knowledge": [],
   "optional_knowledge": [
     {
       "kind": "observation",

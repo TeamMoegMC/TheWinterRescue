@@ -28,7 +28,6 @@
       ]
     }
   ],
-  "required_knowledge": [],
   "optional_knowledge": [
     {
       "kind": "observation",

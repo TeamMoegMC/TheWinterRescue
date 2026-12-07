@@ -19,7 +19,6 @@
     "knowledge.the_winter_rescue.refractory_brick.link.hint2",
     "knowledge.the_winter_rescue.refractory_brick.link"
   ],
-  "required_knowledge": [],
   "optional_knowledge": [
     {
       "kind": "observation",

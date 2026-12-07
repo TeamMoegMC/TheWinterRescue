@@ -31,7 +31,6 @@
     "knowledge.the_winter_rescue.iron_bloomery.link.hint2",
     "knowledge.the_winter_rescue.iron_bloomery.link"
   ],
-  "required_knowledge": [],
   "optional_knowledge": [
     {
       "kind": "observation",

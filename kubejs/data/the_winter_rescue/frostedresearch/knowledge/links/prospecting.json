@@ -24,7 +24,6 @@
     "knowledge.the_winter_rescue.prospecting.link.hint2",
     "knowledge.the_winter_rescue.prospecting.link.hint"
   ],
-  "required_knowledge": [],
   "optional_knowledge": [
     {
       "kind": "observation",

@@ -37,7 +37,6 @@
     "knowledge.the_winter_rescue.coke_oven.link.hint2",
     "knowledge.the_winter_rescue.coke_oven.link.hint"
   ],
-  "required_knowledge": [],
   "optional_knowledge": [
     {
       "kind": "observation",
