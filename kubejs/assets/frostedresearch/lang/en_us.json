@@ -22,7 +22,7 @@
   "knowledge.the_winter_rescue.fluid_transport.pump_assembly.method": "Start the experiment in an enclosed lab with three benches holding three copper plates, one copper ingot and one regular cogwheel.",
   "knowledge.the_winter_rescue.pumped_water_supply.title": "Pumped water supply",
   "knowledge.the_winter_rescue.pumped_water_supply.body": "The trial pump delivered one bucket of water to the designated receiver.",
-  "knowledge.the_winter_rescue.fluid_transport.trial.method": "Face the pump outlet into an experiment tank. Put a water supply behind the pump and a hand crank on its side shaft. Use the pump with an empty hand, then crank until it delivers 1,000 mB. Finalize at the drawing desk or commission the standard experiment at the institute.",
+  "knowledge.the_winter_rescue.fluid_transport.trial.method": "Face the pump outlet into an experiment tank. Put a water supply behind the pump and a hand crank on its side shaft. Use the pump with an empty hand, then crank until it delivers 1,000 mB. Finalize at the drawing desk.",
   "knowledge.the_winter_rescue.fluid_transport.trial.conclusion": "A mechanical pump can move fluid through pipes into a storage tank.",
   "knowledge.the_winter_rescue.fluid_transport.link.hint": "Connect observations of a filled container, a small cogwheel, and a copper sheet to find a way to move fluid through pipes.",
   "knowledge.the_winter_rescue.fluid_transport.result.fluid_pipe_design.title": "Fluid Pipe Design",

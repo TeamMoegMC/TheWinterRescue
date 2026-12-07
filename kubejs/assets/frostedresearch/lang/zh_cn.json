@@ -22,7 +22,7 @@
   "knowledge.the_winter_rescue.fluid_transport.pump_assembly.method": "在封闭实验室的三张实验桌上放三块铜板、一块铜锭和一个普通齿轮，启动实验。",
   "knowledge.the_winter_rescue.pumped_water_supply.title": "泵送给水",
   "knowledge.the_winter_rescue.pumped_water_supply.body": "试验泵已向指定接收端送达一桶水。",
-  "knowledge.the_winter_rescue.fluid_transport.trial.method": "把试验泵的出水口朝向实验液箱，背面接供液箱或普通源水，侧面轴口接手摇曲柄。空手使用试验泵开始计量。手摇送达 1,000 mB 后回绘图台定稿，也可在研究所委托标准试验。",
+  "knowledge.the_winter_rescue.fluid_transport.trial.method": "把试验泵的出水口朝向实验液箱，背面接供液箱或普通源水，侧面轴口接手摇曲柄。空手使用试验泵开始计量。手摇送达 1,000 mB 后回绘图台定稿。",
   "knowledge.the_winter_rescue.fluid_transport.trial.conclusion": "可以用机械泵带动管路中的流体，再用储罐接收。",
   "knowledge.the_winter_rescue.fluid_transport.link.hint": "把盛液体的容器、小齿轮和铜板的观察放在一起，想想怎么让液体沿管道流过去。",
   "knowledge.the_winter_rescue.fluid_transport.result.fluid_pipe_design.title": "流体管道设计",
