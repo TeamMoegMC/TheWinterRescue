@@ -33,6 +33,8 @@
   ],
   "output": "the_winter_rescue:reusable_coke_oven",
   "hints": [
+    "knowledge.the_winter_rescue.coke_oven.link.hint1",
+    "knowledge.the_winter_rescue.coke_oven.link.hint2",
     "knowledge.the_winter_rescue.coke_oven.link.hint"
   ],
   "required_knowledge": [],

@@ -43,6 +43,8 @@
   ],
   "output": "the_winter_rescue:fluid_transport",
   "hints": [
+    "knowledge.the_winter_rescue.fluid_transport.link.hint1",
+    "knowledge.the_winter_rescue.fluid_transport.link.hint2",
     "knowledge.the_winter_rescue.fluid_transport.link.hint"
   ],
   "required_knowledge": [],

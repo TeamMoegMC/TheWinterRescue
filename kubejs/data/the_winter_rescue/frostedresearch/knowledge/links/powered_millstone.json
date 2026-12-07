@@ -40,6 +40,8 @@
     }
   ],
   "hints": [
+    "knowledge.the_winter_rescue.powered_millstone.link.hint1",
+    "knowledge.the_winter_rescue.powered_millstone.link.hint2",
     "knowledge.the_winter_rescue.powered_millstone.link.hint"
   ],
   "output": "the_winter_rescue:powered_millstone"

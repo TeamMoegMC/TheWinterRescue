@@ -8,5 +8,10 @@
     }
   ],
   "output": "the_winter_rescue:material_mixing",
-  "required_knowledge": []
+  "required_knowledge": [],
+  "hints": [
+    "knowledge.the_winter_rescue.material_mixing.link.hint1",
+    "knowledge.the_winter_rescue.material_mixing.link.hint2",
+    "knowledge.the_winter_rescue.material_mixing.link.hint3"
+  ]
 }

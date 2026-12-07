@@ -34,7 +34,9 @@
   ],
   "output": "the_winter_rescue:wind_utilize",
   "hints": [
-    "knowledge.the_winter_rescue.wind_utilize.link.fabric"
+    "knowledge.the_winter_rescue.wind_utilize.link.fabric",
+    "knowledge.the_winter_rescue.wind_utilize.link.fabric2",
+    "knowledge.the_winter_rescue.wind_utilize.link.fabric3"
   ],
   "required_knowledge": [],
   "optional_knowledge": []

@@ -20,6 +20,8 @@
   ],
   "output": "the_winter_rescue:prospecting",
   "hints": [
+    "knowledge.the_winter_rescue.prospecting.link.hint1",
+    "knowledge.the_winter_rescue.prospecting.link.hint2",
     "knowledge.the_winter_rescue.prospecting.link.hint"
   ],
   "required_knowledge": [],

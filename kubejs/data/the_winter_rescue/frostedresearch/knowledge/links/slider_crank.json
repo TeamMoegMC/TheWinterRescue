@@ -9,7 +9,9 @@
   ],
   "output": "the_winter_rescue:slider_crank",
   "hints": [
-    "knowledge.the_winter_rescue.slider_crank.link.hint"
+    "knowledge.the_winter_rescue.slider_crank.link.hint",
+    "knowledge.the_winter_rescue.slider_crank.link.hint2",
+    "knowledge.the_winter_rescue.slider_crank.link.hint3"
   ],
   "required_knowledge": [],
   "optional_knowledge": []

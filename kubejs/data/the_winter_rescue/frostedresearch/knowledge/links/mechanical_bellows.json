@@ -35,7 +35,9 @@
   ],
   "output": "the_winter_rescue:mechanical_bellows",
   "hints": [
-    "knowledge.the_winter_rescue.mechanical_bellows.link.hint"
+    "knowledge.the_winter_rescue.mechanical_bellows.link.hint",
+    "knowledge.the_winter_rescue.mechanical_bellows.link.hint2",
+    "knowledge.the_winter_rescue.mechanical_bellows.link.hint3"
   ],
   "required_knowledge": [],
   "optional_knowledge": [

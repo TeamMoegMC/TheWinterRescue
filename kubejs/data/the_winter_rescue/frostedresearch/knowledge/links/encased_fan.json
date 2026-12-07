@@ -26,6 +26,8 @@
   "required_knowledge": [],
   "optional_knowledge": [],
   "hints": [
+    "knowledge.the_winter_rescue.encased_fan.link.hint1",
+    "knowledge.the_winter_rescue.encased_fan.link.hint2",
     "knowledge.the_winter_rescue.encased_fan.link.hint"
   ],
   "output": "the_winter_rescue:encased_fan"

@@ -47,6 +47,8 @@
     }
   ],
   "hints": [
+    "knowledge.the_winter_rescue.mechanical_press.link.hint1",
+    "knowledge.the_winter_rescue.mechanical_press.link.hint2",
     "knowledge.the_winter_rescue.mechanical_press.link.hint"
   ],
   "output": "the_winter_rescue:mechanical_press"

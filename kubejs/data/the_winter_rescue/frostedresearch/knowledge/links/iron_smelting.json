@@ -27,6 +27,8 @@
   ],
   "output": "the_winter_rescue:iron_smelting",
   "hints": [
+    "knowledge.the_winter_rescue.iron_bloomery.link.hint1",
+    "knowledge.the_winter_rescue.iron_bloomery.link.hint2",
     "knowledge.the_winter_rescue.iron_bloomery.link"
   ],
   "required_knowledge": [],

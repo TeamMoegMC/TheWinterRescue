@@ -22,5 +22,10 @@
       }
     ],
     "chance": 1
-  }
+  },
+  "hints": [
+    "knowledge.the_winter_rescue.generator_t1.idea.hint1",
+    "knowledge.the_winter_rescue.generator_t1.idea.hint2",
+    "knowledge.the_winter_rescue.generator_t1.idea.hint3"
+  ]
 }

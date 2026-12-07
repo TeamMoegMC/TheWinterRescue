@@ -16,6 +16,8 @@
   ],
   "output": "the_winter_rescue:thermos",
   "hints": [
+    "knowledge.the_winter_rescue.thermos.link.hint1",
+    "knowledge.the_winter_rescue.thermos.link.hint2",
     "knowledge.the_winter_rescue.thermos.link.hint"
   ],
   "required_knowledge": [],

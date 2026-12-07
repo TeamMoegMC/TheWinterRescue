@@ -38,6 +38,8 @@
   ],
   "output": "the_winter_rescue:hand_warmer",
   "hints": [
+    "knowledge.the_winter_rescue.hand_warmer.link.hint1",
+    "knowledge.the_winter_rescue.hand_warmer.link.hint2",
     "knowledge.the_winter_rescue.hand_warmer.link.hint"
   ],
   "required_knowledge": [],

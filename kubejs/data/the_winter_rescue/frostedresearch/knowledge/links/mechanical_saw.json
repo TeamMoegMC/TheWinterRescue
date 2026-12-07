@@ -52,6 +52,8 @@
     }
   ],
   "hints": [
+    "knowledge.the_winter_rescue.mechanical_saw.link.hint1",
+    "knowledge.the_winter_rescue.mechanical_saw.link.hint2",
     "knowledge.the_winter_rescue.mechanical_saw.link.hint"
   ],
   "output": "the_winter_rescue:mechanical_saw"
