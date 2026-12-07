@@ -156,7 +156,76 @@
             "title": "knowledge.the_winter_rescue.fluid_transport.trial.title",
             "measurement": {
               "type": "pump_delivery",
-              "target_mb": 1000
+              "target_mb": 1000,
+              "researcher_ticks_per_bucket": 1200
+            },
+            "apparatus": {
+              "placements": [
+                {
+                  "role": "pump",
+                  "offset": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "item": "frostedresearch:prototype_pump",
+                  "state": {
+                    "Name": "frostedresearch:fluid_prototype",
+                    "Properties": {
+                      "pump": "true",
+                      "facing": "east"
+                    }
+                  }
+                },
+                {
+                  "role": "source",
+                  "offset": [
+                    -1,
+                    0,
+                    -1
+                  ],
+                  "item": "frostedresearch:experiment_tank",
+                  "state": {
+                    "Name": "frostedresearch:experiment_tank"
+                  }
+                },
+                {
+                  "role": "receiver",
+                  "offset": [
+                    1,
+                    0,
+                    -1
+                  ],
+                  "item": "frostedresearch:experiment_tank",
+                  "state": {
+                    "Name": "frostedresearch:experiment_tank"
+                  }
+                },
+                {
+                  "role": "crank",
+                  "offset": [
+                    0,
+                    0,
+                    -2
+                  ],
+                  "item": "create:hand_crank",
+                  "state": {
+                    "Name": "create:hand_crank",
+                    "Properties": {
+                      "facing": "north"
+                    }
+                  }
+                }
+              ]
+            },
+            "space": {
+              "site": {
+                "size": 5,
+                "height": 5
+              },
+              "researchers": {
+                "count": 1
+              }
             }
           }
         }

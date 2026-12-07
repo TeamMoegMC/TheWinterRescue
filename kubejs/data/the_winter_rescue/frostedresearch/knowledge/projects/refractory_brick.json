@@ -65,6 +65,36 @@
                   }
                 ]
               }
+            },
+            "apparatus": {
+              "placements": [
+                {
+                  "role": "furnace",
+                  "offset": [
+                    1,
+                    0,
+                    1
+                  ],
+                  "item": "frostedresearch:controlled_furnace",
+                  "state": {
+                    "Name": "frostedresearch:controlled_furnace"
+                  }
+                }
+              ],
+              "firing": {
+                "recipe": "the_winter_rescue:research/refractory_brick_trial",
+                "temperature": 1100,
+                "ticks": 440
+              }
+            },
+            "space": {
+              "site": {
+                "size": 5,
+                "height": 5
+              },
+              "researchers": {
+                "count": 1
+              }
             }
           }
         }
