@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AMA",
+    "MBM",
+    "MAA"
+  ],
+  "key": {
+    "A": {
+      "tag": "twr:plates/high_temp"
+    },
+    "M": {
+      "item": "frostedheart:mortar"
+    },
+    "B": {
+      "item": "frostedheart:refractory_bricks"
+    }
+  },
+  "result": {
+    "item": "frostedresearch:refractory_blast_trial"
+  }
+}

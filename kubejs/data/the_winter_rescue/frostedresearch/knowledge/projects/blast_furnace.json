@@ -1,0 +1,98 @@
+{
+  "title": "knowledge.the_winter_rescue.blast_furnace.title",
+  "body": "knowledge.the_winter_rescue.blast_furnace.body",
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:blast_furnace"
+      },
+      "mixer": {
+        "kind": "result",
+        "definition": "the_winter_rescue:mechanical_mixer_design"
+      }
+    },
+    "start_all": [
+      "idea",
+      "mixer"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "mixer"
+        ]
+      }
+    ]
+  },
+  "results": [
+    "the_winter_rescue:blast_brick_design",
+    "the_winter_rescue:blast_furnace_construction"
+  ],
+  "legacy_replacement": {
+    "research": "blast_furnace",
+    "effects": {
+      "8a9d01be7d574eaa": "the_winter_rescue:blast_furnace_construction",
+      "7a59b074753747e6": "the_winter_rescue:blast_brick_design"
+    },
+    "partial_idea": "the_winter_rescue:blast_furnace"
+  },
+  "stages": [
+    {
+      "id": "design",
+      "title": "knowledge.the_winter_rescue.blast_furnace.design",
+      "method": "knowledge.the_winter_rescue.blast_furnace.puzzle",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "plan",
+            "title": "knowledge.the_winter_rescue.blast_furnace.design",
+            "type": "minigame",
+            "game": "frostedresearch:nesting_fill"
+          }
+        }
+      ],
+      "completion_recipes": [
+        "the_winter_rescue:research/sandy_blast_trial",
+        "the_winter_rescue:research/refractory_blast_trial"
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "knowledge.the_winter_rescue.blast_furnace.trial",
+      "method": "knowledge.the_winter_rescue.blast_furnace.method",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "fire",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.blast_furnace.fire",
+            "observation": {
+              "team_current_run": true,
+              "experiment": "frostedresearch:blast_trial",
+              "condition": {
+                "kind": "observation",
+                "observation_type": "block",
+                "conditions": [
+                  {
+                    "field": "object",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "frostedresearch:spent_blast_trial"
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
