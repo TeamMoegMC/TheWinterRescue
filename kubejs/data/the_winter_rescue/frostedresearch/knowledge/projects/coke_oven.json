@@ -97,6 +97,36 @@
                   }
                 ]
               }
+            },
+            "apparatus": {
+              "placements": [
+                {
+                  "role": "furnace",
+                  "offset": [
+                    1,
+                    0,
+                    1
+                  ],
+                  "item": "frostedresearch:controlled_furnace",
+                  "state": {
+                    "Name": "frostedresearch:controlled_furnace"
+                  }
+                }
+              ],
+              "firing": {
+                "recipe": "the_winter_rescue:research/coke_oven/fired_charcoal_sample",
+                "temperature": 800,
+                "ticks": 1000
+              }
+            },
+            "space": {
+              "site": {
+                "size": 5,
+                "height": 5
+              },
+              "researchers": {
+                "count": 1
+              }
             }
           }
         },
@@ -121,6 +151,36 @@
                     }
                   }
                 ]
+              }
+            },
+            "apparatus": {
+              "placements": [
+                {
+                  "role": "furnace",
+                  "offset": [
+                    1,
+                    0,
+                    1
+                  ],
+                  "item": "frostedresearch:controlled_furnace",
+                  "state": {
+                    "Name": "frostedresearch:controlled_furnace"
+                  }
+                }
+              ],
+              "firing": {
+                "recipe": "the_winter_rescue:research/coke_oven/fired_coke_sample",
+                "temperature": 800,
+                "ticks": 2000
+              }
+            },
+            "space": {
+              "site": {
+                "size": 5,
+                "height": 5
+              },
+              "researchers": {
+                "count": 1
               }
             }
           }
