@@ -8,7 +8,7 @@
   "knowledge.the_winter_rescue.blast_furnace.design": "Plan the furnace",
   "knowledge.the_winter_rescue.blast_furnace.puzzle": "Complete the block puzzle, then advance to trial firing.",
   "knowledge.the_winter_rescue.blast_furnace.trial": "Build and fire a prototype",
-  "knowledge.the_winter_rescue.blast_furnace.method": "Craft a prototype with plates, mortar and bricks. Once you know how to make ordinary refractory bricks, fire a refractory prototype to produce cast iron. You can start by firing a sandy prototype. Once it cracks, observe the block, inspect the item, or use it on the drawing desk to discover the refractory firing idea. Load either prototype with an iron ingot and enough of one blast furnace fuel by hand, or authorize researchers at the experiment table.",
+  "knowledge.the_winter_rescue.blast_furnace.method": "Load one iron ingot, then light the furnace with one coal coke. You can also authorize a researcher at the experiment table.",
   "knowledge.the_winter_rescue.blast_furnace.fire": "Complete a cast iron firing in a refractory prototype",
   "knowledge.the_winter_rescue.blast_furnace.blast_brick_design": "Blast brick design",
   "knowledge.the_winter_rescue.blast_furnace.blast_brick_design_body": "Craft blast bricks or dismantle the spent prototype for four bricks; those four can be used in the formal furnace.",
