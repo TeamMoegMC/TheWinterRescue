@@ -71,6 +71,34 @@
             "id": "fire",
             "type": "observation",
             "title": "knowledge.the_winter_rescue.blast_furnace.fire",
+            "apparatus": {
+              "placements": [
+                {
+                  "role": "furnace",
+                  "offset": [1, 0, 1],
+                  "item": "frostedresearch:refractory_blast_trial",
+                  "state": {
+                    "Name": "frostedresearch:refractory_blast_trial"
+                  }
+                }
+              ],
+              "steps": [
+                {
+                  "type": "blast_trial",
+                  "id": "blast_trial",
+                  "furnace": "furnace"
+                }
+              ]
+            },
+            "space": {
+              "site": {
+                "size": 5,
+                "height": 5
+              },
+              "researchers": {
+                "count": 1
+              }
+            },
             "observation": {
               "team_current_run": true,
               "experiment": "frostedresearch:blast_trial",
