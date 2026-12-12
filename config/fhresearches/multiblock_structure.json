@@ -8,13 +8,13 @@
       "id": "2929a10897b34151",
       "required": true,
       "value": 0.45,
-      "level": 1
+      "level": 5
     },
     {
       "type": "game",
       "id": "99027a4e9334889",
       "value": 0.2,
-      "level": 1
+      "level": 5
     },
     {
       "type": "item",

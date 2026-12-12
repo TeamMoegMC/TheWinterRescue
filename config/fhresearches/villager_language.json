@@ -9,7 +9,7 @@
       "required": true,
       "value": 0.25,
       "name": "@",
-      "level": 0
+      "level": 4
     },
     {
       "type": "game",
@@ -17,7 +17,7 @@
       "required": true,
       "value": 0.25,
       "name": "@",
-      "level": 0
+      "level": 4
     },
     {
       "type": "game",
@@ -25,7 +25,7 @@
       "required": true,
       "value": 0.25,
       "name": "@",
-      "level": 0
+      "level": 4
     },
     {
       "type": "game",
@@ -33,7 +33,7 @@
       "required": true,
       "value": 0.25,
       "name": "@",
-      "level": 0
+      "level": 4
     }
   ],
   "ingredients": [
