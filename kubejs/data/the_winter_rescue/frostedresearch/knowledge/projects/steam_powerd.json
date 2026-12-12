@@ -1,0 +1,204 @@
+{
+  "title": "knowledge.the_winter_rescue.steam_powerd.project.title",
+  "body": "knowledge.the_winter_rescue.steam_powerd.project.body",
+  "results": [
+    "the_winter_rescue:bronze_flywheel_design",
+    "the_winter_rescue:cast_iron_flywheel_design",
+    "the_winter_rescue:steel_flywheel_design",
+    "the_winter_rescue:bronze_steam_engine_design",
+    "the_winter_rescue:cast_iron_steam_engine_design",
+    "the_winter_rescue:steel_steam_engine_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:steam_powerd",
+        "title": "knowledge.the_winter_rescue.steam_powerd.idea.title"
+      },
+      "crank": {
+        "kind": "result",
+        "definition": "the_winter_rescue:hand_crank_design",
+        "title": "knowledge.the_winter_rescue.transmission_machinery.result.hand_crank_design.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "crank"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "crank"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "steam_powerd",
+    "effects": {
+      "8eed770cafe84d50": "the_winter_rescue:bronze_flywheel_design",
+      "b209969ec10f46c4": "the_winter_rescue:cast_iron_flywheel_design",
+      "561c41b2d3314472": "the_winter_rescue:steel_flywheel_design",
+      "48ac6b57ae2145c1": "the_winter_rescue:bronze_steam_engine_design",
+      "c583350d09044465": "the_winter_rescue:cast_iron_steam_engine_design",
+      "bb416da471994df0": "the_winter_rescue:steel_steam_engine_design"
+    },
+    "partial_idea": "the_winter_rescue:steam_powerd",
+    "carry_item_rewards": true,
+    "legacy_rewards_only": true
+  },
+  "stages": [
+    {
+      "id": "cylinder",
+      "title": "knowledge.the_winter_rescue.steam_powerd.cylinder.title",
+      "method": "knowledge.the_winter_rescue.steam_powerd.cylinder.method",
+      "tasks": [
+        {
+          "requirement": {
+            "title": "knowledge.the_winter_rescue.steam_powerd.cylinder.title",
+            "id": "assemble",
+            "type": "minigame",
+            "game": "frostedresearch:steam_cylinder"
+          }
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "title": "knowledge.the_winter_rescue.steam_powerd.motion.title",
+      "method": "knowledge.the_winter_rescue.steam_powerd.motion.method",
+      "objective": "knowledge.the_winter_rescue.steam_powerd.motion.objective",
+      "experiment_review": {
+        "results_any": [
+          "the_winter_rescue:slider_crank"
+        ],
+        "failure_idea": "the_winter_rescue:slider_crank",
+        "success_stage": "valves"
+      }
+    },
+    {
+      "id": "valves",
+      "title": "knowledge.the_winter_rescue.steam_powerd.valves.title",
+      "method": "knowledge.the_winter_rescue.steam_powerd.valves.method",
+      "completion_recipes": [
+        "the_winter_rescue:mechanical_crafting/bronze_steam_engine",
+        "the_winter_rescue:mechanical_crafting/bronze_flywheel"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.steam_powerd.valves.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "title": "knowledge.the_winter_rescue.steam_powerd.valves.title",
+            "id": "time_valves",
+            "type": "calculation",
+            "level": 4,
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "knowledge.the_winter_rescue.steam_powerd.trial.title",
+      "method": "knowledge.the_winter_rescue.steam_powerd.trial.method",
+      "objective": "knowledge.the_winter_rescue.steam_powerd.trial.objective",
+      "conclusion": "knowledge.the_winter_rescue.steam_powerd.trial.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "title": "knowledge.the_winter_rescue.steam_powerd.trial.title",
+            "id": "turn_flywheel",
+            "type": "observation",
+            "apparatus": {
+              "placements": [
+                {
+                  "role": "burner",
+                  "offset": [-2, 0, 1],
+                  "item": "steampowered:bronze_burner",
+                  "state": {
+                    "Name": "steampowered:bronze_burner",
+                    "Properties": {
+                      "facing": "north",
+                      "lit": "false",
+                      "redstone_locked": "false"
+                    }
+                  }
+                },
+                {
+                  "role": "boiler",
+                  "offset": [-2, 1, 1],
+                  "item": "steampowered:bronze_boiler",
+                  "state": {
+                    "Name": "steampowered:bronze_boiler"
+                  }
+                },
+                {
+                  "role": "engine",
+                  "offset": [-1, 1, 1],
+                  "item": "steampowered:bronze_steam_engine",
+                  "state": {
+                    "Name": "steampowered:bronze_steam_engine",
+                    "Properties": {
+                      "facing": "east"
+                    }
+                  }
+                },
+                {
+                  "role": "wheel",
+                  "offset": [1, 1, 1],
+                  "item": "steampowered:bronze_flywheel",
+                  "state": {
+                    "Name": "steampowered:bronze_flywheel",
+                    "Properties": {
+                      "facing": "north"
+                    }
+                  }
+                }
+              ],
+              "steps": [
+                {
+                  "type": "steam",
+                  "id": "steam"
+                }
+              ]
+            },
+            "space": {
+              "site": {
+                "size": 5,
+                "height": 5
+              },
+              "researchers": {
+                "count": 1
+              }
+            },
+            "observation": {
+              "team_current_run": true,
+              "experiment": "frostedresearch:steam_trial",
+              "condition": {
+                "kind": "observation",
+                "conditions": [
+                  {
+                    "field": "object",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "steampowered:bronze_flywheel"
+                    }
+                  }
+                ],
+                "observation_type": "block"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

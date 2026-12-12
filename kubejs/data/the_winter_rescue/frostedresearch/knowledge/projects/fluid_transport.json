@@ -2,7 +2,6 @@
   "title": "knowledge.the_winter_rescue.fluid_transport.project.title",
   "body": "knowledge.the_winter_rescue.fluid_transport.project.body",
   "results": [
-    "the_winter_rescue:fluid_pipe_design",
     "the_winter_rescue:mechanical_pump_design",
     "the_winter_rescue:fluid_tank_design"
   ],
@@ -39,7 +38,6 @@
   "legacy_replacement": {
     "research": "fluid_transport",
     "effects": {
-      "bb870b08370d472f": "the_winter_rescue:fluid_pipe_design",
       "9bb14fc7e47640d6": "the_winter_rescue:mechanical_pump_design",
       "31145c0bc7d4435b": "the_winter_rescue:fluid_tank_design"
     },

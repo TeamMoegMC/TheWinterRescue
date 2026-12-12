@@ -1,0 +1,50 @@
+{
+  "inputs": [
+    {
+      "name": "pot",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "context.stew_pot",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "boiling_water"
+          }
+        }
+      ],
+      "observation_type": "block",
+      "title": "knowledge.the_winter_rescue.steam_powerd.pot"
+    },
+    {
+      "name": "crank",
+      "kind": "result",
+      "definition": "the_winter_rescue:hand_crank_design",
+      "title": "knowledge.the_winter_rescue.transmission_machinery.result.hand_crank_design.title"
+    }
+  ],
+  "optional_knowledge": [
+    {
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "charcoal_pit:bellows"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.steam_powerd.bellows"
+    }
+  ],
+  "hints": [
+    "knowledge.the_winter_rescue.steam_powerd.hint1",
+    "knowledge.the_winter_rescue.steam_powerd.hint2",
+    "knowledge.the_winter_rescue.steam_powerd.hint3"
+  ],
+  "output": "the_winter_rescue:steam_powerd"
+}

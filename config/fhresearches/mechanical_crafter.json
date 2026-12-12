@@ -2,7 +2,6 @@
   "icon": "create:mechanical_crafter",
   "category": "frostedheart:production",
   "parents": [
-    "steam_powerd",
     "electron_tube"
   ],
   "clues": [

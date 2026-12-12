@@ -1,0 +1,57 @@
+{
+  "title": "knowledge.the_winter_rescue.steam_powerd.idea.title",
+  "body": "knowledge.the_winter_rescue.steam_powerd.idea.body",
+  "projects": [
+    "the_winter_rescue:steam_powerd"
+  ],
+  "acquisition": {
+    "triggers": [
+      {
+        "event": "frostedresearch:block_interacted",
+        "interaction": {
+          "block": "create:hand_crank"
+        }
+      }
+    ],
+    "chance": 0.0002,
+    "weighted_bonuses": [
+      {
+        "condition": {
+          "kind": "observation",
+          "conditions": [
+            {
+              "field": "context.stew_pot",
+              "operator": "eq",
+              "value": {
+                "state": "known",
+                "type": "string",
+                "text": "boiling_water"
+              }
+            }
+          ],
+          "observation_type": "block",
+          "title": "knowledge.the_winter_rescue.steam_powerd.pot"
+        },
+        "bonus": 0.01
+      },
+      {
+        "condition": {
+          "kind": "observation",
+          "conditions": [
+            {
+              "field": "block_object",
+              "operator": "eq",
+              "value": {
+                "state": "known",
+                "type": "string",
+                "text": "charcoal_pit:bellows"
+              }
+            }
+          ],
+          "title": "knowledge.the_winter_rescue.steam_powerd.bellows"
+        },
+        "bonus": 0.0005
+      }
+    ]
+  }
+}

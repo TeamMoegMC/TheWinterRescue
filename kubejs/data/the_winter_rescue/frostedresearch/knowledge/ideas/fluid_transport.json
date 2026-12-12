@@ -8,6 +8,9 @@
     "triggers": [
       {
         "event": "frostedresearch:water_collected"
+      },
+      {
+        "event": "frostedresearch:boiler_filled"
       }
     ],
     "chance": 0.05,

@@ -1,0 +1,11 @@
+{
+  "title": "knowledge.the_winter_rescue.steam_powerd.steel_flywheel",
+  "body": "knowledge.the_winter_rescue.steam_powerd.wheel",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:steel_flywheel_design",
+    "recipes": [
+      "the_winter_rescue:mechanical_crafting/steel_flywheel"
+    ]
+  }
+}
