@@ -4,7 +4,7 @@ ServerEvents.recipes((event) => {
     const hotWaterCup = Item.of(
         "frostedheart:wooden_cup_drink",
         '{Fluid:{FluidName:"caupona:nail_soup",Amount:250}}'
-    )
+    ).weakNBT()
     const filledHotWaterBag = Item.of(hotWaterBag, {
         "frostedheart:thermal_reservoir": {
             version: 1,
