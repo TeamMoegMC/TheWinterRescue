@@ -1,0 +1,173 @@
+{
+  "type": "frostedheart:hand_assembly",
+  "mechanical": "the_winter_rescue:mechanical_crafting/bronze_steam_engine",
+  "stages": [
+    {
+      "name": "piston",
+      "parts": [
+        {
+          "slot": 4,
+          "cell": 6,
+          "model": "piston_rod",
+          "tools": [
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ]
+        },
+        {
+          "slot": 3,
+          "cell": 0,
+          "model": "piston",
+          "tools": [
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ],
+          "order": 1
+        }
+      ]
+    },
+    {
+      "name": "cylinder",
+      "parts": [
+        {
+          "slot": 1,
+          "cell": 1,
+          "model": "cylinder_back",
+          "tools": [
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ]
+        },
+        {
+          "slot": 7,
+          "cell": 10,
+          "model": "cylinder_front",
+          "tools": [
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ]
+        },
+        {
+          "slot": 3,
+          "cell": 11,
+          "model": "cap",
+          "tools": [
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pipes",
+      "parts": [
+        {
+          "slot": 3,
+          "cell": 5,
+          "model": "inlet",
+          "tools": [
+            "create:wrench"
+          ]
+        },
+        {
+          "slot": 1,
+          "cell": 2,
+          "model": "outlet",
+          "tools": [
+            "create:wrench"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "crank",
+      "parts": [
+        {
+          "slot": 1,
+          "cell": 7,
+          "model": "link",
+          "tools": [
+            "create:wrench",
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ]
+        },
+        {
+          "slot": 7,
+          "cell": 8,
+          "model": "pin",
+          "tools": [
+            "create:wrench",
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ]
+        },
+        {
+          "slot": 2,
+          "cell": 3,
+          "model": "arm_back",
+          "tools": [
+            "create:wrench",
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ],
+          "order": 1
+        },
+        {
+          "slot": 8,
+          "cell": 4,
+          "model": "arm_front",
+          "tools": [
+            "create:wrench",
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ],
+          "order": 1
+        },
+        {
+          "slot": 5,
+          "cell": 9,
+          "model": "shaft",
+          "tools": [
+            "create:wrench",
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ],
+          "order": 2
+        }
+      ]
+    },
+    {
+      "name": "frame",
+      "parts": [
+        {
+          "slot": 6,
+          "cell": 12,
+          "model": "base_left",
+          "tools": [
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ]
+        },
+        {
+          "slot": 7,
+          "cell": 13,
+          "model": "base_middle",
+          "tools": [
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ]
+        },
+        {
+          "slot": 8,
+          "cell": 14,
+          "model": "base_right",
+          "tools": [
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -15,52 +15,46 @@ ServerEvents.recipes((event) => {
             F: "immersiveengineering:wirecoil_copper"
         }),
         shapedRecipe("steampowered:bronze_flywheel", [
-            " DDD ",
-            "DACAD",
-            "DCBCD",
-            "DACAD",
-            " DDD "
+            " PPP ",
+            "PRRRP",
+            "PRHRP",
+            "PRRRP",
+            " PPP "
         ], {
-            A: "steampowered:bronze_cogwheel",
-            B: "steampowered:bronze_large_cogwheel",
-            C: "create:shaft",
-            D: "#forge:plates/bronze"
+            P: "#forge:plates/bronze",
+            R: "#forge:rods/cast_iron",
+            H: "#forge:ingots/bronze"
         }),
         shapedRecipe("steampowered:bronze_steam_engine", [
-            "DCEDD",
-            "CCABF",
-            "DCEDD"
+            "PPFPP",
+            "FRRRS",
+            "PPPPP"
         ], {
-            A: "steampowered:bronze_cogwheel",
-            B: "steampowered:bronze_large_cogwheel",
-            C: "create:fluid_pipe",
-            D: "#forge:plates/bronze",
-            E: "create:propeller",
-            F: "create:shaft"
+            P: "#forge:plates/bronze",
+            R: "#forge:rods/cast_iron",
+            F: "create:fluid_pipe",
+            S: "create:shaft"
         }),
         shapedRecipe("steampowered:cast_iron_flywheel", [
-            " DDD ",
-            "DACAD",
-            "DCBCD",
-            "DACAD",
-            " DDD "
+            " PPP ",
+            "PRRRP",
+            "PRHRP",
+            "PRRRP",
+            " PPP "
         ], {
-            A: "steampowered:cast_iron_cogwheel",
-            B: "steampowered:cast_iron_large_cogwheel",
-            C: "create:shaft",
-            D: "#forge:plates/cast_iron"
+            P: "#forge:plates/cast_iron",
+            R: "#forge:rods/cast_iron",
+            H: "#forge:ingots/cast_iron"
         }),
         shapedRecipe("steampowered:cast_iron_steam_engine", [
-            "DCEDD",
-            "CCABF",
-            "DCEDD"
+            "PPFPP",
+            "FRRRS",
+            "PPPPP"
         ], {
-            A: "steampowered:cast_iron_cogwheel",
-            B: "steampowered:cast_iron_large_cogwheel",
-            C: "create:fluid_pipe",
-            D: "#forge:plates/cast_iron",
-            E: "create:propeller",
-            F: "create:shaft"
+            P: "#forge:plates/cast_iron",
+            R: "#forge:rods/cast_iron",
+            F: "create:fluid_pipe",
+            S: "create:shaft"
         }),
         shapedRecipe("frostedresearch:mechanical_calculator", [
             "HHHHH",
@@ -78,28 +72,25 @@ ServerEvents.recipes((event) => {
             P: "minecraft:piston"
         }),
         shapedRecipe("steampowered:steel_flywheel", [
-            " DDD ",
-            "DACAD",
-            "DCBCD",
-            "DACAD",
-            " DDD "
+            " PPP ",
+            "PRRRP",
+            "PRHRP",
+            "PRRRP",
+            " PPP "
         ], {
-            A: "steampowered:steel_cogwheel",
-            B: "steampowered:steel_large_cogwheel",
-            C: "create:shaft",
-            D: "#forge:plates/steel"
+            P: "#forge:plates/steel",
+            R: "#forge:rods/steel",
+            H: "#forge:ingots/steel"
         }),
         shapedRecipe("steampowered:steel_steam_engine", [
-            "DCEDD",
-            "CCABF",
-            "DCEDD"
+            "PPFPP",
+            "FRRRS",
+            "PPPPP"
         ], {
-            A: "steampowered:steel_cogwheel",
-            B: "steampowered:steel_large_cogwheel",
-            C: "create:fluid_pipe",
-            D: "#forge:plates/steel",
-            E: "create:propeller",
-            F: "create:shaft"
+            P: "#forge:plates/steel",
+            R: "#forge:rods/steel",
+            F: "create:fluid_pipe",
+            S: "create:shaft"
         }),
         shapedRecipe("create:blaze_burner", [
             "BC CB",

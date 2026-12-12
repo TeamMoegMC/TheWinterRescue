@@ -1,0 +1,224 @@
+{
+  "type": "frostedheart:hand_assembly",
+  "mechanical": "the_winter_rescue:mechanical_crafting/bronze_flywheel",
+  "stages": [
+    {
+      "name": "hub",
+      "parts": [
+        {
+          "slot": 4,
+          "cell": 12,
+          "model": "hub",
+          "tools": [
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "spokes",
+      "parts": [
+        {
+          "slot": 1,
+          "cell": 7,
+          "model": "spoke",
+          "tools": [
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ]
+        },
+        {
+          "slot": 2,
+          "cell": 8,
+          "model": "spoke",
+          "tools": [
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ],
+          "yaw": -45
+        },
+        {
+          "slot": 5,
+          "cell": 13,
+          "model": "spoke",
+          "tools": [
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ],
+          "yaw": -90
+        },
+        {
+          "slot": 8,
+          "cell": 18,
+          "model": "spoke",
+          "tools": [
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ],
+          "yaw": -135
+        },
+        {
+          "slot": 7,
+          "cell": 17,
+          "model": "spoke",
+          "tools": [
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ],
+          "yaw": -180
+        },
+        {
+          "slot": 6,
+          "cell": 16,
+          "model": "spoke",
+          "tools": [
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ],
+          "yaw": -225
+        },
+        {
+          "slot": 3,
+          "cell": 11,
+          "model": "spoke",
+          "tools": [
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ],
+          "yaw": -270
+        },
+        {
+          "slot": 0,
+          "cell": 6,
+          "model": "spoke",
+          "tools": [
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ],
+          "yaw": -315
+        }
+      ]
+    },
+    {
+      "name": "rim",
+      "parts": [
+        {
+          "slot": 1,
+          "cell": 2,
+          "model": "rim",
+          "tools": [
+            "frostedheart:bronze_hammer"
+          ]
+        },
+        {
+          "slot": 2,
+          "cell": 3,
+          "model": "rim",
+          "tools": [
+            "frostedheart:bronze_hammer"
+          ],
+          "yaw": -45
+        },
+        {
+          "slot": 5,
+          "cell": 14,
+          "model": "rim",
+          "tools": [
+            "frostedheart:bronze_hammer"
+          ],
+          "yaw": -90
+        },
+        {
+          "slot": 8,
+          "cell": 19,
+          "model": "rim",
+          "tools": [
+            "frostedheart:bronze_hammer"
+          ],
+          "yaw": -135
+        },
+        {
+          "slot": 7,
+          "cell": 22,
+          "model": "rim",
+          "tools": [
+            "frostedheart:bronze_hammer"
+          ],
+          "yaw": -180
+        },
+        {
+          "slot": 6,
+          "cell": 21,
+          "model": "rim",
+          "tools": [
+            "frostedheart:bronze_hammer"
+          ],
+          "yaw": -225
+        },
+        {
+          "slot": 3,
+          "cell": 10,
+          "model": "rim",
+          "tools": [
+            "frostedheart:bronze_hammer"
+          ],
+          "yaw": -270
+        },
+        {
+          "slot": 0,
+          "cell": 5,
+          "model": "rim",
+          "tools": [
+            "frostedheart:bronze_hammer"
+          ],
+          "yaw": -315
+        }
+      ]
+    },
+    {
+      "name": "braces",
+      "parts": [
+        {
+          "slot": 1,
+          "cell": 1,
+          "model": "brace",
+          "tools": [
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ]
+        },
+        {
+          "slot": 5,
+          "cell": 9,
+          "model": "brace",
+          "tools": [
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ],
+          "yaw": -90
+        },
+        {
+          "slot": 7,
+          "cell": 23,
+          "model": "brace",
+          "tools": [
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ],
+          "yaw": -180
+        },
+        {
+          "slot": 3,
+          "cell": 15,
+          "model": "brace",
+          "tools": [
+            "frostedheart:bronze_hammer",
+            "create:wrench"
+          ],
+          "yaw": -270
+        }
+      ]
+    }
+  ]
+}

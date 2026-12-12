@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "RWR",
+    "I I"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/cast_iron"
+    },
+    "R": {
+      "tag": "forge:rods/cast_iron"
+    },
+    "I": {
+      "tag": "forge:ingots/cast_iron"
+    },
+    "W": {
+      "item": "minecraft:crafting_table"
+    }
+  },
+  "result": {
+    "item": "frostedheart:cast_iron_assembly_table"
+  }
+}
