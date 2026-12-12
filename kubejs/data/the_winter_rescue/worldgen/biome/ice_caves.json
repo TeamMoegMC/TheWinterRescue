@@ -83,6 +83,7 @@
     ],
     [
       "minecraft:glow_lichen",
+      "the_winter_rescue:cave/ice_cave_thin_ice_column",
       "the_winter_rescue:cave/ice_cave_surface",
       "the_winter_rescue:cave/ice_cave_ice_blob",
       "the_winter_rescue:cave/ice_cave_large_ice",
