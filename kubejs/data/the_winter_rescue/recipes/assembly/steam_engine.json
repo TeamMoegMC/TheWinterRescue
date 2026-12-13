@@ -1,6 +1,10 @@
 {
   "type": "frostedheart:hand_assembly",
   "mechanical": "the_winter_rescue:mechanical_crafting/bronze_steam_engine",
+  "variants": {
+    "the_winter_rescue:mechanical_crafting/cast_iron_steam_engine": "cast_iron",
+    "the_winter_rescue:mechanical_crafting/steel_steam_engine": "steel"
+  },
   "stages": [
     {
       "name": "piston",

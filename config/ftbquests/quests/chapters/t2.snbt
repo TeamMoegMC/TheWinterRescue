@@ -144,6 +144,27 @@
 			y: -0.5d
 		}
 		{
+			dependencies: ["4CC5E16EFDE1368C"]
+			description: [
+				"{quest.twr.7BFE4238D1CA5209.description.1}"
+				"{quest.twr.7BFE4238D1CA5209.description.2}"
+				"{quest.twr.7BFE4238D1CA5209.description.3}"
+				"{quest.twr.7BFE4238D1CA5209.description.4}"
+			]
+			id: "7BFE4238D1CA5209"
+			optional: true
+			shape: "gear"
+			subtitle: "{quest.twr.7BFE4238D1CA5209.subtitle}"
+			tasks: [{
+				count: 9L
+				id: "15E8135AB04C2D9A"
+				item: "frostedheart:cast_iron_assembly_table"
+				type: "item"
+			}]
+			x: -11.5d
+			y: -0.5d
+		}
+		{
 			dependencies: ["7612A96FFEFC5635"]
 			description: [
 				"{quest.twr.32A497C69C641D2B.description.1}"
