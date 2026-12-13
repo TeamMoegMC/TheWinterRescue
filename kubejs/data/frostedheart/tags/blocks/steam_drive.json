@@ -1,0 +1,10 @@
+{
+  "values": [
+    "steampowered:bronze_steam_engine",
+    "steampowered:bronze_flywheel",
+    "steampowered:cast_iron_steam_engine",
+    "steampowered:cast_iron_flywheel",
+    "steampowered:steel_steam_engine",
+    "steampowered:steel_flywheel"
+  ]
+}

@@ -96,5 +96,13 @@
   "tips.the_winter_rescue.vawt_prototype_two.title": "Test Wind Turbine Prototype II",
   "tips.the_winter_rescue.vawt_prototype.setup": "Use an open outdoor spot with sky above. Connect a vertical shaft directly below and keep the area clear.",
   "tips.the_winter_rescue.vawt_prototype_one.result": "Prototype I breaks after it drives the shaft. Take it down and keep it for the rebuild.",
-  "tips.the_winter_rescue.vawt_prototype_two.result": "Prototype II becomes a fabric turbine after it drives the shaft. Use your observation key to inspect it."
+  "tips.the_winter_rescue.vawt_prototype_two.result": "Prototype II becomes a fabric turbine after it drives the shaft. Use your observation key to inspect it.",
+  "tips.the_winter_rescue.hand_assembly.title": "Cast iron assembly table",
+  "tips.the_winter_rescue.hand_assembly.setup": "Lay out a flat 3×3 square. Start in the center.",
+  "tips.the_winter_rescue.hand_assembly.use": "Right-click each part with the tool shown. Empty-hand right-click the center to collect.",
+  "tips.the_winter_rescue.hand_assembly.more": "See JEI for each step or hold Ponder for a demo.",
+  "tips.the_winter_rescue.steam_drive.title": "Driving a flywheel",
+  "tips.the_winter_rescue.steam_drive.setup": "Place the boiler on the burner with the engine against its side.",
+  "tips.the_winter_rescue.steam_drive.use": "Leave one block between the engine and a matching flywheel. Turn the axle across the engine’s facing.",
+  "tips.the_winter_rescue.steam_drive.more": "Add water to the boiler and fuel to the burner. Hold Ponder for a demo."
 }

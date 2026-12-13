@@ -14,7 +14,7 @@
           "cell": 12,
           "model": "hub",
           "tools": [
-            "frostedheart:bronze_hammer",
+            "#frostedheart:assembly_hammers",
             "create:wrench"
           ]
         }
@@ -28,7 +28,7 @@
           "cell": 7,
           "model": "spoke",
           "tools": [
-            "frostedheart:bronze_hammer",
+            "#frostedheart:assembly_hammers",
             "create:wrench"
           ]
         },
@@ -37,7 +37,7 @@
           "cell": 8,
           "model": "spoke",
           "tools": [
-            "frostedheart:bronze_hammer",
+            "#frostedheart:assembly_hammers",
             "create:wrench"
           ],
           "yaw": -45
@@ -47,7 +47,7 @@
           "cell": 13,
           "model": "spoke",
           "tools": [
-            "frostedheart:bronze_hammer",
+            "#frostedheart:assembly_hammers",
             "create:wrench"
           ],
           "yaw": -90
@@ -57,7 +57,7 @@
           "cell": 18,
           "model": "spoke",
           "tools": [
-            "frostedheart:bronze_hammer",
+            "#frostedheart:assembly_hammers",
             "create:wrench"
           ],
           "yaw": -135
@@ -67,7 +67,7 @@
           "cell": 17,
           "model": "spoke",
           "tools": [
-            "frostedheart:bronze_hammer",
+            "#frostedheart:assembly_hammers",
             "create:wrench"
           ],
           "yaw": -180
@@ -77,7 +77,7 @@
           "cell": 16,
           "model": "spoke",
           "tools": [
-            "frostedheart:bronze_hammer",
+            "#frostedheart:assembly_hammers",
             "create:wrench"
           ],
           "yaw": -225
@@ -87,7 +87,7 @@
           "cell": 11,
           "model": "spoke",
           "tools": [
-            "frostedheart:bronze_hammer",
+            "#frostedheart:assembly_hammers",
             "create:wrench"
           ],
           "yaw": -270
@@ -97,7 +97,7 @@
           "cell": 6,
           "model": "spoke",
           "tools": [
-            "frostedheart:bronze_hammer",
+            "#frostedheart:assembly_hammers",
             "create:wrench"
           ],
           "yaw": -315
@@ -112,7 +112,7 @@
           "cell": 2,
           "model": "rim",
           "tools": [
-            "frostedheart:bronze_hammer"
+            "#frostedheart:assembly_hammers"
           ]
         },
         {
@@ -120,7 +120,7 @@
           "cell": 3,
           "model": "rim",
           "tools": [
-            "frostedheart:bronze_hammer"
+            "#frostedheart:assembly_hammers"
           ],
           "yaw": -45
         },
@@ -129,7 +129,7 @@
           "cell": 14,
           "model": "rim",
           "tools": [
-            "frostedheart:bronze_hammer"
+            "#frostedheart:assembly_hammers"
           ],
           "yaw": -90
         },
@@ -138,7 +138,7 @@
           "cell": 19,
           "model": "rim",
           "tools": [
-            "frostedheart:bronze_hammer"
+            "#frostedheart:assembly_hammers"
           ],
           "yaw": -135
         },
@@ -147,7 +147,7 @@
           "cell": 22,
           "model": "rim",
           "tools": [
-            "frostedheart:bronze_hammer"
+            "#frostedheart:assembly_hammers"
           ],
           "yaw": -180
         },
@@ -156,7 +156,7 @@
           "cell": 21,
           "model": "rim",
           "tools": [
-            "frostedheart:bronze_hammer"
+            "#frostedheart:assembly_hammers"
           ],
           "yaw": -225
         },
@@ -165,7 +165,7 @@
           "cell": 10,
           "model": "rim",
           "tools": [
-            "frostedheart:bronze_hammer"
+            "#frostedheart:assembly_hammers"
           ],
           "yaw": -270
         },
@@ -174,7 +174,7 @@
           "cell": 5,
           "model": "rim",
           "tools": [
-            "frostedheart:bronze_hammer"
+            "#frostedheart:assembly_hammers"
           ],
           "yaw": -315
         }
@@ -188,7 +188,7 @@
           "cell": 1,
           "model": "brace",
           "tools": [
-            "frostedheart:bronze_hammer",
+            "#frostedheart:assembly_hammers",
             "create:wrench"
           ]
         },
@@ -197,7 +197,7 @@
           "cell": 9,
           "model": "brace",
           "tools": [
-            "frostedheart:bronze_hammer",
+            "#frostedheart:assembly_hammers",
             "create:wrench"
           ],
           "yaw": -90
@@ -207,7 +207,7 @@
           "cell": 23,
           "model": "brace",
           "tools": [
-            "frostedheart:bronze_hammer",
+            "#frostedheart:assembly_hammers",
             "create:wrench"
           ],
           "yaw": -180
@@ -217,7 +217,7 @@
           "cell": 15,
           "model": "brace",
           "tools": [
-            "frostedheart:bronze_hammer",
+            "#frostedheart:assembly_hammers",
             "create:wrench"
           ],
           "yaw": -270

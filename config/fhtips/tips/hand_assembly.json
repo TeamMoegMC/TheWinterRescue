@@ -1,0 +1,20 @@
+{
+  "id": "hand_assembly",
+  "category": "tips.frostedheart.category.machine",
+  "display": {
+    "onceOnly": true,
+    "displayTime": 16000,
+    "displayItems": [
+      {
+        "id": "frostedheart:cast_iron_assembly_table",
+        "Count": 1
+      }
+    ]
+  },
+  "contents": [
+    "tips.the_winter_rescue.hand_assembly.title",
+    "tips.the_winter_rescue.hand_assembly.setup",
+    "tips.the_winter_rescue.hand_assembly.use",
+    "tips.the_winter_rescue.hand_assembly.more"
+  ]
+}

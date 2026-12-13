@@ -1,0 +1,20 @@
+{
+  "id": "steam_drive",
+  "category": "tips.frostedheart.category.machine",
+  "display": {
+    "onceOnly": true,
+    "displayTime": 16000,
+    "displayItems": [
+      {
+        "id": "steampowered:bronze_steam_engine",
+        "Count": 1
+      }
+    ]
+  },
+  "contents": [
+    "tips.the_winter_rescue.steam_drive.title",
+    "tips.the_winter_rescue.steam_drive.setup",
+    "tips.the_winter_rescue.steam_drive.use",
+    "tips.the_winter_rescue.steam_drive.more"
+  ]
+}
