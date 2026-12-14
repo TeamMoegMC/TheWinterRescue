@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "frostedresearch:spent_blast_trial"
+    }
+  ],
+  "result": {
+    "item": "immersiveengineering:blastbrick",
+    "count": 4
+  }
+}

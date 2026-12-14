@@ -1,0 +1,62 @@
+{
+  "title": "knowledge.the_winter_rescue.blast_furnace.idea",
+  "body": "knowledge.the_winter_rescue.blast_furnace.discovery",
+  "projects": [
+    "the_winter_rescue:blast_furnace"
+  ],
+  "acquisition": {
+    "triggers": [
+      {
+        "event": "frostedresearch:bloom_harvest"
+      }
+    ],
+    "chance": 0.03,
+    "weighted_bonuses": [
+      {
+        "condition": {
+          "kind": "observation",
+          "observation_type": "item",
+          "conditions": [
+            {
+              "field": "object",
+              "operator": "tag",
+              "tag": "the_winter_rescue:research/blast_fuels"
+            }
+          ]
+        },
+        "bonus": 0.02
+      },
+      {
+        "condition": {
+          "kind": "observation",
+          "observation_type": "item",
+          "conditions": [
+            {
+              "field": "object",
+              "operator": "tag",
+              "tag": "the_winter_rescue:research/refractory_bricks"
+            }
+          ]
+        },
+        "alternatives": [
+          {
+            "kind": "observation",
+            "observation_type": "block",
+            "conditions": [
+              {
+                "field": "object",
+                "operator": "tag",
+                "tag": "the_winter_rescue:research/refractory_bricks"
+              }
+            ]
+          },
+          {
+            "kind": "result",
+            "definition": "the_winter_rescue:controlled_refractory_production"
+          }
+        ],
+        "bonus": 0.05
+      }
+    ]
+  }
+}

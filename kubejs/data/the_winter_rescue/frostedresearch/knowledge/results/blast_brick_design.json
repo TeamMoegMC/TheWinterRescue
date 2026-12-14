@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.blast_furnace.blast_brick_design",
+  "body": "knowledge.the_winter_rescue.blast_furnace.blast_brick_design_body",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:blast_brick_design",
+    "recipes": [
+      "the_winter_rescue:research/blast_brick",
+      "the_winter_rescue:research/recover_blast_bricks"
+    ]
+  }
+}

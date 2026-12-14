@@ -1,0 +1,59 @@
+{
+  "inputs": [
+    {
+      "name": "iron",
+      "kind": "observation",
+      "observation_type": "item",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "minecraft:iron_ingot"
+          }
+        }
+      ]
+    },
+    {
+      "name": "bloomery",
+      "kind": "result",
+      "definition": "the_winter_rescue:iron_bloomery_design"
+    }
+  ],
+  "optional_knowledge": [
+    {
+      "kind": "observation",
+      "observation_type": "item",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "minecraft:charcoal"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "observation",
+      "observation_type": "item",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "tag",
+          "tag": "forge:coal_coke"
+        }
+      ]
+    }
+  ],
+  "output": "the_winter_rescue:blast_furnace",
+  "hints": [
+    "knowledge.the_winter_rescue.blast_furnace.link.hint1",
+    "knowledge.the_winter_rescue.blast_furnace.link.hint2",
+    "knowledge.the_winter_rescue.blast_furnace.discovery"
+  ]
+}
