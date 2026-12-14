@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.coke_oven.project.title",
   "body": "knowledge.the_winter_rescue.coke_oven.project.body",
+  "icon": "immersiveengineering:cokebrick",
   "results": [
     "the_winter_rescue:coke_brick_design",
     "the_winter_rescue:coke_oven_construction"

@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.earthen_smelter.idea.title",
   "body": "knowledge.the_winter_rescue.earthen_smelter.idea.body",
+  "icon": ["minecraft:clay_ball", "minecraft:furnace"],
   "understanding": [],
   "projects": [
     "the_winter_rescue:earthen_smelter"

@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.slider_crank.project.title",
   "body": "knowledge.the_winter_rescue.slider_crank.project.body",
+  "icon": "minecraft:piston",
   "results": [
     "the_winter_rescue:slider_crank"
   ],

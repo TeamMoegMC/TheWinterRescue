@@ -1,0 +1,49 @@
+{
+  "title": "knowledge.the_winter_rescue.weather_forecasting.project.title",
+  "body": "knowledge.the_winter_rescue.weather_forecasting.project.body",
+  "icon": "frostedheart:weather_radar",
+  "results": [
+    "the_winter_rescue:radar_forecast"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:weather_forecasting",
+        "title": "knowledge.the_winter_rescue.weather_forecasting.idea.title"
+      }
+    },
+    "start_all": [
+      "idea"
+    ],
+    "groups": [
+      {
+        "id": "idea",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea"
+        ]
+      }
+    ]
+  },
+  "stages": [
+    {
+      "id": "reasoning",
+      "title": "knowledge.the_winter_rescue.weather_forecasting.stage.title",
+      "method": "knowledge.the_winter_rescue.weather_forecasting.stage.method",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "forecast_reasoning",
+            "type": "calculation",
+            "title": "knowledge.the_winter_rescue.weather_forecasting.reasoning",
+            "level": 4,
+            "count": 1
+          }
+        }
+      ]
+    }
+  ]
+}

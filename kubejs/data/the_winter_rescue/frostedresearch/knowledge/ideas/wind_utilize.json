@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.wind_utilize.idea.title",
   "body": "knowledge.the_winter_rescue.wind_utilize.idea.body",
+  "icon": ["minecraft:feather", "create:shaft"],
   "projects": [
     "the_winter_rescue:wind_utilize"
   ],

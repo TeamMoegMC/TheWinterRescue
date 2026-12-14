@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.coke_oven.idea.title",
   "body": "knowledge.the_winter_rescue.coke_oven.idea.body",
+  "icon": ["minecraft:coal", "minecraft:brick"],
   "projects": [
     "the_winter_rescue:coke_oven"
   ],

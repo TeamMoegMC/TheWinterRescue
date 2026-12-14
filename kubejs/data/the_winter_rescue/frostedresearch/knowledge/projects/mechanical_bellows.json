@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.mechanical_bellows.project.title",
   "body": "knowledge.the_winter_rescue.mechanical_bellows.project.body",
+  "icon": "charcoal_pit:mechanical_bellows",
   "results": [
     "the_winter_rescue:mechanical_bellows_design"
   ],

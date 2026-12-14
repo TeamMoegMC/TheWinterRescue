@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "caupona:stew_pot",
+      "required": false
+    }
+  ]
+}

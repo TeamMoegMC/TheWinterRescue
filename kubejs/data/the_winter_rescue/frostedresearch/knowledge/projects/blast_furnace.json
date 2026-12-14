@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.blast_furnace.title",
   "body": "knowledge.the_winter_rescue.blast_furnace.body",
+  "icon": "immersiveengineering:blastbrick",
   "access": {
     "conditions": {
       "idea": {

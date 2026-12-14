@@ -1,0 +1,32 @@
+{
+  "title": "knowledge.the_winter_rescue.short_range_forecasting.idea.title",
+  "body": "knowledge.the_winter_rescue.short_range_forecasting.idea.body",
+  "icon": ["minecraft:snowball", "minecraft:sunflower"],
+  "projects": [
+    "the_winter_rescue:short_range_forecasting"
+  ],
+  "hints": [
+    "knowledge.the_winter_rescue.short_range_forecasting.idea.hint1"
+  ],
+  "acquisition": {
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:radar_forecast"
+      }
+    ],
+    "chance": 1.0,
+    "triggers": [
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:radar_forecast"
+        }
+      },
+      {
+        "event": "frostedresearch:observation_completed"
+      }
+    ]
+  }
+}

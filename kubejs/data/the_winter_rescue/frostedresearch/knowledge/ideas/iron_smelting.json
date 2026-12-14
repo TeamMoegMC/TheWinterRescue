@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.iron_bloomery.idea.title",
   "body": "knowledge.the_winter_rescue.iron_bloomery.idea.body",
+  "icon": ["minecraft:raw_iron", "minecraft:charcoal"],
   "understanding": [],
   "projects": [
     "the_winter_rescue:iron_bloomery"

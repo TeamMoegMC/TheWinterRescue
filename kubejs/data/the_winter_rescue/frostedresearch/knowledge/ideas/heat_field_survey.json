@@ -1,0 +1,46 @@
+{
+  "title": "knowledge.the_winter_rescue.heat_field_survey.idea.title",
+  "body": "knowledge.the_winter_rescue.heat_field_survey.idea.body",
+  "icon": [
+    "frostedheart:generator_core_t1",
+    "minecraft:compass"
+  ],
+  "projects": [
+    "the_winter_rescue:heat_field_survey"
+  ],
+  "hints": [
+    "knowledge.the_winter_rescue.heat_field_survey.idea.hint1"
+  ],
+  "acquisition": {
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:heat_mapping"
+      },
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:generator_t1_construction"
+      }
+    ],
+    "chance": 1.0,
+    "triggers": [
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:heat_mapping"
+        }
+      },
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:generator_t1_construction"
+        }
+      },
+      {
+        "event": "frostedresearch:observation_completed"
+      }
+    ]
+  }
+}

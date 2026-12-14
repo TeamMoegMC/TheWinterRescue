@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.refractory_brick.result.title",
   "body": "knowledge.the_winter_rescue.refractory_brick.result.body",
+  "icon": "frostedheart:refractory_brick",
   "understanding": [],
   "result": {
     "type": "finding",

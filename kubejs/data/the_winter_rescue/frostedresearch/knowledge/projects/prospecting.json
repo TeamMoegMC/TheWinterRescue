@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.prospecting.project.title",
   "body": "knowledge.the_winter_rescue.prospecting.project.body",
+  "icon": "frostedheart:copper_pro_pick",
   "results": [
     "the_winter_rescue:prospecting_method"
   ],

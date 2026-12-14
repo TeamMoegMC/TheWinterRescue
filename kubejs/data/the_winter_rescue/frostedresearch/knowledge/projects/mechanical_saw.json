@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.mechanical_saw.project.title",
   "body": "knowledge.the_winter_rescue.mechanical_saw.project.body",
+  "icon": "create:mechanical_saw",
   "results": [
     "the_winter_rescue:mechanical_saw_design"
   ],

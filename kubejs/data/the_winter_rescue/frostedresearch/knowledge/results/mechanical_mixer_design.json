@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.material_mixing.result.title",
   "body": "knowledge.the_winter_rescue.material_mixing.result.body",
+  "icon": "create:mechanical_mixer",
   "understanding": [],
   "result": {
     "type": "design",

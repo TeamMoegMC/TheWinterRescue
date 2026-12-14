@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.wind_utilize.alloy_vawt.title",
   "body": "knowledge.the_winter_rescue.wind_utilize.alloy_vawt.body",
+  "icon": "frostedheart:alloy_vawt",
   "understanding": [],
   "result": {
     "type": "design",

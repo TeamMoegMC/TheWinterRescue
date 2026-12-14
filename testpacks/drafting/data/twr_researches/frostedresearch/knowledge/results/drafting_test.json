@@ -1,6 +1,7 @@
 {
   "title": "四叶泵试绘记录",
   "body": "已完成绘图台的尺规校验。",
+  "icon": "create:propeller",
   "result": {
     "type": "finding",
     "id": "twr_researches:drafting_test"

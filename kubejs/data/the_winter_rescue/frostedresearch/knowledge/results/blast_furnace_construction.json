@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.blast_furnace.blast_furnace_construction",
   "body": "knowledge.the_winter_rescue.blast_furnace.blast_furnace_construction_body",
+  "icon": "immersiveengineering:blastbrick",
   "result": {
     "type": "construction",
     "id": "the_winter_rescue:blast_furnace_construction",

@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.refractory_brick.project.title",
   "body": "knowledge.the_winter_rescue.refractory_brick.project.body",
+  "icon": "frostedheart:refractory_brick",
   "results": [
     "the_winter_rescue:controlled_refractory_production"
   ],

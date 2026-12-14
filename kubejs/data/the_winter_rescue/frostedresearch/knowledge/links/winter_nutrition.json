@@ -1,0 +1,59 @@
+{
+  "inputs": [
+    {
+      "name": "protein",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "tag",
+          "tag": "the_winter_rescue:research/protein_foods"
+        }
+      ],
+      "observation_type": "item"
+    },
+    {
+      "name": "staple",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "tag",
+          "tag": "the_winter_rescue:research/staple_foods"
+        }
+      ],
+      "observation_type": "item"
+    },
+    {
+      "name": "vegetable",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "tag",
+          "tag": "the_winter_rescue:research/vegetable_foods"
+        }
+      ],
+      "observation_type": "item"
+    }
+  ],
+  "output": "the_winter_rescue:winter_nutrition",
+  "hints": [
+    "knowledge.the_winter_rescue.winter_nutrition.link.hint1",
+    "knowledge.the_winter_rescue.winter_nutrition.link.hint2"
+  ],
+  "optional_knowledge": [
+    {
+      "kind": "observation",
+      "observation_type": "item",
+      "title": "knowledge.the_winter_rescue.winter_nutrition.fat",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "tag",
+          "tag": "the_winter_rescue:research/fat_foods"
+        }
+      ]
+    }
+  ]
+}

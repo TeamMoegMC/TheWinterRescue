@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.fluid_transport.project.title",
   "body": "knowledge.the_winter_rescue.fluid_transport.project.body",
+  "icon": "create:fluid_pipe",
   "results": [
     "the_winter_rescue:mechanical_pump_design",
     "the_winter_rescue:fluid_tank_design"

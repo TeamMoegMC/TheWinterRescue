@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.hand_warmer.idea.title",
   "body": "knowledge.the_winter_rescue.hand_warmer.idea.body",
+  "icon": ["minecraft:charcoal", "minecraft:copper_ingot"],
   "projects": [
     "the_winter_rescue:hand_warmer"
   ],

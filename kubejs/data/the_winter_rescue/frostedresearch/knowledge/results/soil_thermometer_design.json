@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.soil_thermometer_design.title",
+  "body": "knowledge.the_winter_rescue.soil_thermometer_design.body",
+  "icon": "frostedheart:soil_thermometer",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:soil_thermometer_design",
+    "recipes": [
+      "the_winter_rescue:research/soil_thermometer"
+    ]
+  }
+}

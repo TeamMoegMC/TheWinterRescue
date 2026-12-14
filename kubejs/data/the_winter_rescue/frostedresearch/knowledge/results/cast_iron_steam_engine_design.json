@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.steam_powerd.cast_iron_steam_engine",
   "body": "knowledge.the_winter_rescue.steam_powerd.engine",
+  "icon": "steampowered:cast_iron_steam_engine",
   "result": {
     "type": "design",
     "id": "the_winter_rescue:cast_iron_steam_engine_design",

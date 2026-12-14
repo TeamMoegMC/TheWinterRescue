@@ -1,5 +1,6 @@
 {
   "title": "knowledge.the_winter_rescue.mechanical_design_basics.title",
+  "icon": "create:wrench",
   "result": {
     "type": "finding",
     "id": "the_winter_rescue:mechanical_design_basics"

@@ -1,0 +1,79 @@
+{
+  "title": "knowledge.the_winter_rescue.short_range_forecasting.project.title",
+  "body": "knowledge.the_winter_rescue.short_range_forecasting.project.body",
+  "icon": "minecraft:snowball",
+  "results": [
+    "the_winter_rescue:three_day_forecast"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:short_range_forecasting",
+        "title": "knowledge.the_winter_rescue.short_range_forecasting.idea.title"
+      }
+    },
+    "start_all": [
+      "idea"
+    ],
+    "groups": [
+      {
+        "id": "idea",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea"
+        ]
+      }
+    ]
+  },
+  "stages": [
+    {
+      "id": "observation",
+      "title": "knowledge.the_winter_rescue.short_range_forecasting.stage.title",
+      "method": "knowledge.the_winter_rescue.short_range_forecasting.stage.method",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "cold_and_warm",
+            "type": "evidence",
+            "title": "knowledge.the_winter_rescue.short_range_forecasting.evidence",
+            "inputs": [
+              {
+                "name": "cold",
+                "kind": "observation",
+                "conditions": [
+                  {
+                    "field": "climate_event",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "cold_wave"
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "warm",
+                "kind": "observation",
+                "conditions": [
+                  {
+                    "field": "climate_event",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "warm_current"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

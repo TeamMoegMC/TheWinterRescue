@@ -1,0 +1,22 @@
+{
+  "title": "knowledge.the_winter_rescue.weather_forecasting.idea.title",
+  "body": "knowledge.the_winter_rescue.weather_forecasting.idea.body",
+  "icon": ["minecraft:feather", "minecraft:clock"],
+  "projects": [
+    "the_winter_rescue:weather_forecasting"
+  ],
+  "hints": [
+    "knowledge.the_winter_rescue.weather_forecasting.idea.hint1"
+  ],
+  "acquisition": {
+    "chance": 1.0,
+    "triggers": [
+      {
+        "event": "frostedresearch:observation_completed"
+      },
+      {
+        "event": "frostedresearch:knowledge_learned"
+      }
+    ]
+  }
+}

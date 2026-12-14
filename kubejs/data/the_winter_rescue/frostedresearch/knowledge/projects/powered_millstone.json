@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.powered_millstone.project.title",
   "body": "knowledge.the_winter_rescue.powered_millstone.project.body",
+  "icon": "create:millstone",
   "results": [
     "the_winter_rescue:powered_millstone_design"
   ],

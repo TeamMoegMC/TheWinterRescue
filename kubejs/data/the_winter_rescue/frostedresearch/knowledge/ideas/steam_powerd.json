@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.steam_powerd.idea.title",
   "body": "knowledge.the_winter_rescue.steam_powerd.idea.body",
+  "icon": ["caupona:stew_pot", "create:hand_crank"],
   "projects": [
     "the_winter_rescue:steam_powerd"
   ],

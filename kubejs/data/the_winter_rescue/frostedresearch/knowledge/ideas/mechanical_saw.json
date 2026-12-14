@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.mechanical_saw.idea.title",
   "body": "knowledge.the_winter_rescue.mechanical_saw.idea.body",
+  "icon": ["minecraft:oak_log", "create:shaft"],
   "projects": [
     "the_winter_rescue:mechanical_saw"
   ],

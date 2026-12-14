@@ -1,0 +1,151 @@
+{
+  "title": "knowledge.the_winter_rescue.heat_mapping.project.title",
+  "body": "knowledge.the_winter_rescue.heat_mapping.project.body",
+  "icon": "minecraft:campfire",
+  "results": [
+    "the_winter_rescue:heat_mapping"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:heat_mapping",
+        "title": "knowledge.the_winter_rescue.heat_mapping.idea.title"
+      }
+    },
+    "start_all": [
+      "idea"
+    ],
+    "groups": [
+      {
+        "id": "idea",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea"
+        ]
+      }
+    ]
+  },
+  "stages": [
+    {
+      "id": "gradient",
+      "title": "knowledge.the_winter_rescue.heat_mapping.gradient.title",
+      "method": "knowledge.the_winter_rescue.heat_mapping.gradient.method",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "hot_and_cold",
+            "type": "evidence",
+            "title": "knowledge.the_winter_rescue.heat_mapping.hot_and_cold",
+            "inputs": [
+              {
+                "name": "hot",
+                "kind": "observation",
+                "conditions": [
+                  {
+                    "field": "temperature",
+                    "operator": "gte",
+                    "value": {
+                      "state": "known",
+                      "type": "number",
+                      "number": 25
+                    }
+                  }
+                ],
+                "observation_type": "block"
+              },
+              {
+                "name": "cold",
+                "kind": "observation",
+                "conditions": [
+                  {
+                    "field": "temperature",
+                    "operator": "lte",
+                    "value": {
+                      "state": "known",
+                      "type": "number",
+                      "number": -10
+                    }
+                  }
+                ],
+                "observation_type": "block"
+              }
+            ],
+            "conditions": [
+              {
+                "kind": "distance",
+                "left": "hot",
+                "right": "cold",
+                "operator": "lte",
+                "value": 16
+              },
+              {
+                "kind": "distance",
+                "left": "hot",
+                "right": "cold",
+                "operator": "gte",
+                "value": 4
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "survey",
+      "title": "knowledge.the_winter_rescue.heat_mapping.survey.title",
+      "method": "knowledge.the_winter_rescue.heat_mapping.survey.method",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "campfire_survey",
+            "type": "experiment",
+            "title": "knowledge.the_winter_rescue.heat_mapping.campfire_survey",
+            "duration": 6000,
+            "materials": [
+              {
+                "tag": "minecraft:logs",
+                "count": 16
+              },
+              {
+                "item": "frostedheart:mercury_body_thermometer",
+                "count": 1,
+                "return_on_complete": true
+              }
+            ],
+            "space": {
+              "site": {
+                "size": 7,
+                "height": 5
+              },
+              "blocks": [
+                {
+                  "tag": "minecraft:campfires",
+                  "count": 1
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "tabulate",
+      "title": "knowledge.the_winter_rescue.heat_mapping.tabulate.title",
+      "method": "knowledge.the_winter_rescue.heat_mapping.tabulate.method",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "zones",
+            "type": "calculation",
+            "title": "knowledge.the_winter_rescue.heat_mapping.zones",
+            "level": 4,
+            "count": 2
+          }
+        }
+      ]
+    }
+  ]
+}

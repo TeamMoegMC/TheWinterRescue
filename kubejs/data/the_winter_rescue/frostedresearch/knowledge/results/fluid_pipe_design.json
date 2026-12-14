@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.fluid_transport.result.fluid_pipe_design.title",
   "body": "knowledge.the_winter_rescue.fluid_transport.result.fluid_pipe_design.body",
+  "icon": "create:fluid_pipe",
   "understanding": [],
   "result": {
     "type": "finding",

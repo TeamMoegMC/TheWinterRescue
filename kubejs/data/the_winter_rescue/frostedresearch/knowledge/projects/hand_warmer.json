@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.hand_warmer.project.title",
   "body": "knowledge.the_winter_rescue.hand_warmer.project.body",
+  "icon": "frostedheart:hand_stove",
   "results": [
     "the_winter_rescue:hand_stove_design"
   ],

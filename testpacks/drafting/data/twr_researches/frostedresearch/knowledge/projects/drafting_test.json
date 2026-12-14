@@ -1,6 +1,7 @@
 {
   "title": "尺规绘图试验",
   "body": "按尺寸绘制泵壳、轮毂和四片桨叶。",
+  "icon": "create:mechanical_pump",
   "results": [
     "twr_researches:drafting_test"
   ],

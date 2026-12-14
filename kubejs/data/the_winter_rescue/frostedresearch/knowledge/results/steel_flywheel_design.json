@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.steam_powerd.steel_flywheel",
   "body": "knowledge.the_winter_rescue.steam_powerd.wheel",
+  "icon": "steampowered:steel_flywheel",
   "result": {
     "type": "design",
     "id": "the_winter_rescue:steel_flywheel_design",

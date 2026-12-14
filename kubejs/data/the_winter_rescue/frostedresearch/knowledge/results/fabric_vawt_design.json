@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.wind_utilize.fabric_vawt.title",
   "body": "knowledge.the_winter_rescue.wind_utilize.fabric_vawt.body",
+  "icon": "frostedheart:fabric_vawt",
   "understanding": [],
   "result": {
     "type": "design",

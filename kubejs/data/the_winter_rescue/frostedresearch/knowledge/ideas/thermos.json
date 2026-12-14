@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.thermos.idea.title",
   "body": "knowledge.the_winter_rescue.thermos.idea.body",
+  "icon": ["minecraft:glass_bottle", "minecraft:white_wool"],
   "projects": [
     "the_winter_rescue:thermos"
   ],

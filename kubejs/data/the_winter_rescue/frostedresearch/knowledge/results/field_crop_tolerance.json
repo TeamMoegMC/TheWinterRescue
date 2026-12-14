@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.field_crop_tolerance.title",
+  "body": "knowledge.the_winter_rescue.field_crop_tolerance.body",
+  "icon": "minecraft:wheat",
+  "result": {
+    "type": "finding",
+    "id": "the_winter_rescue:field_crop_tolerance",
+    "views": [
+      "frostedheart:crop_temperature/tag/minecraft/crops"
+    ]
+  }
+}

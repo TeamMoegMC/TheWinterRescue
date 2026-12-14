@@ -1,0 +1,35 @@
+{
+  "title": "knowledge.the_winter_rescue.plant_hardiness.idea.title",
+  "body": "knowledge.the_winter_rescue.plant_hardiness.idea.body",
+  "icon": [
+    "minecraft:oak_sapling",
+    "minecraft:snowball"
+  ],
+  "projects": [
+    "the_winter_rescue:plant_hardiness"
+  ],
+  "hints": [
+    "knowledge.the_winter_rescue.plant_hardiness.idea.hint1"
+  ],
+  "acquisition": {
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:field_crop_tolerance"
+      }
+    ],
+    "chance": 1.0,
+    "triggers": [
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:field_crop_tolerance"
+        }
+      },
+      {
+        "event": "frostedresearch:observation_completed"
+      }
+    ]
+  }
+}
