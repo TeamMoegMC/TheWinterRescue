@@ -1,6 +1,11 @@
 ServerEvents.recipes((event) => {
 		let recipes = [
         {
+            output: ["frostedheart:saltpeter_dust"],
+            input: ["4x frostedheart:saltpeter_soil"],
+            input_fluid: [FluidTag("minecraft:water", 100)]
+        },
+        {
             output: ["3x frostedheart:fire_clay_ball"],
             input: ["4x frostedheart:kaolin_dust", "4x frostedheart:bauxite_dust", "minecraft:clay_ball"]
         },
@@ -139,6 +144,12 @@ ServerEvents.recipes((event) => {
         {
             output_fluid: [Fluid.of("frostedheart:hydrochloric_acid", 2000)],
             input_fluid: [FluidTag("minecraft:water", 2000), FluidTag("forge:chlorine", 1000)]
+        },
+        {
+            input: ["#forge:dusts/saltpeter"],
+            input_fluid: [FluidTag("forge:sulfuric_acid", 250)],
+            output: ["frostedheart:raw_sylvite"],
+            output_fluid: [Fluid.of("kubejs:nitric_acid", 250)]
         },
         {
             output: ["2x create:rose_quartz"],
