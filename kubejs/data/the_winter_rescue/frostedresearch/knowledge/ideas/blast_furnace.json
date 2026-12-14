@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.blast_furnace.idea",
   "body": "knowledge.the_winter_rescue.blast_furnace.discovery",
+  "icon": ["minecraft:iron_ingot", "immersiveengineering:coal_coke"],
   "projects": [
     "the_winter_rescue:blast_furnace"
   ],
