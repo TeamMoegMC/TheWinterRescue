@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.three_day_forecast.title",
+  "body": "knowledge.the_winter_rescue.three_day_forecast.body",
+  "icon": "frostedheart:weather_radar",
+  "result": {
+    "type": "finding",
+    "id": "the_winter_rescue:three_day_forecast",
+    "views": [
+      "frostedheart:weather_forecast/days_3"
+    ]
+  }
+}

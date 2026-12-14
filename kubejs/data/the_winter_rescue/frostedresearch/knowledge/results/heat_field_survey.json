@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.heat_field_survey.title",
+  "body": "knowledge.the_winter_rescue.heat_field_survey.body",
+  "icon": "frostedheart:generator_core_t1",
+  "result": {
+    "type": "finding",
+    "id": "the_winter_rescue:heat_field_survey",
+    "views": [
+      "frostedheart:infrared_view/tier_2"
+    ]
+  }
+}

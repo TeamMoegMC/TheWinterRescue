@@ -1,0 +1,46 @@
+{
+  "title": "knowledge.the_winter_rescue.winter_nutrition.idea.title",
+  "body": "knowledge.the_winter_rescue.winter_nutrition.idea.body",
+  "icon": [
+    "minecraft:bread",
+    "minecraft:carrot"
+  ],
+  "projects": [
+    "the_winter_rescue:winter_nutrition"
+  ],
+  "hints": [
+    "knowledge.the_winter_rescue.winter_nutrition.idea.hint1"
+  ],
+  "acquisition": {
+    "chance": 1.0,
+    "triggers": [
+      {
+        "event": "frostedresearch:observation_completed",
+        "subject": {
+          "kind": "observation",
+          "observation_type": "block",
+          "conditions": [
+            {
+              "field": "context.town_owner",
+              "operator": "eq",
+              "value": {
+                "state": "known",
+                "type": "string",
+                "text": "own"
+              }
+            },
+            {
+              "field": "field.town_malnourished",
+              "operator": "gte",
+              "value": {
+                "state": "known",
+                "type": "number",
+                "number": 1
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

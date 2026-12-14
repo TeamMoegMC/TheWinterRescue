@@ -1,0 +1,157 @@
+{
+  "title": "knowledge.the_winter_rescue.medium_range_forecasting.project.title",
+  "body": "knowledge.the_winter_rescue.medium_range_forecasting.project.body",
+  "icon": "minecraft:clock",
+  "results": [
+    "the_winter_rescue:five_day_forecast"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:medium_range_forecasting",
+        "title": "knowledge.the_winter_rescue.medium_range_forecasting.idea.title"
+      }
+    },
+    "start_all": [
+      "idea"
+    ],
+    "groups": [
+      {
+        "id": "idea",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea"
+        ]
+      }
+    ]
+  },
+  "stages": [
+    {
+      "id": "observation",
+      "title": "knowledge.the_winter_rescue.medium_range_forecasting.stage.title",
+      "method": "knowledge.the_winter_rescue.medium_range_forecasting.stage.method",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "climate_cycles",
+            "type": "evidence",
+            "title": "knowledge.the_winter_rescue.medium_range_forecasting.evidence",
+            "inputs": [
+              {
+                "name": "cold_1",
+                "kind": "observation",
+                "conditions": [
+                  {
+                    "field": "climate_event",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "cold_wave"
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "cold_2",
+                "kind": "observation",
+                "conditions": [
+                  {
+                    "field": "climate_event",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "cold_wave"
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "cold_3",
+                "kind": "observation",
+                "conditions": [
+                  {
+                    "field": "climate_event",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "cold_wave"
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "warm_1",
+                "kind": "observation",
+                "conditions": [
+                  {
+                    "field": "climate_event",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "warm_current"
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "warm_2",
+                "kind": "observation",
+                "conditions": [
+                  {
+                    "field": "climate_event",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "warm_current"
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "warm_3",
+                "kind": "observation",
+                "conditions": [
+                  {
+                    "field": "climate_event",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "warm_current"
+                    }
+                  }
+                ]
+              }
+            ],
+            "distinct": [
+              {
+                "field": "climate_event_start",
+                "slots": [
+                  "cold_1",
+                  "cold_2",
+                  "cold_3"
+                ]
+              },
+              {
+                "field": "climate_event_start",
+                "slots": [
+                  "warm_1",
+                  "warm_2",
+                  "warm_3"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

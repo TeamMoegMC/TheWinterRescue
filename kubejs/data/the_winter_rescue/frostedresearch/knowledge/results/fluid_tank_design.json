@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.fluid_transport.result.fluid_tank_design.title",
   "body": "knowledge.the_winter_rescue.fluid_transport.result.fluid_tank_design.body",
+  "icon": "create:fluid_tank",
   "understanding": [],
   "result": {
     "type": "design",

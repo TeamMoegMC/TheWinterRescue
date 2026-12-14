@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.mechanical_press.project.title",
   "body": "knowledge.the_winter_rescue.mechanical_press.project.body",
+  "icon": "create:mechanical_press",
   "results": [
     "the_winter_rescue:mechanical_press_design"
   ],

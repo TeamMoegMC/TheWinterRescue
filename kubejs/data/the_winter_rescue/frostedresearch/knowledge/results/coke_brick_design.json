@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.coke_oven.design.title",
   "body": "knowledge.the_winter_rescue.coke_oven.design.body",
+  "icon": "immersiveengineering:cokebrick",
   "result": {
     "type": "design",
     "id": "the_winter_rescue:coke_brick_design",

@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.thermos.project.title",
   "body": "knowledge.the_winter_rescue.thermos.project.body",
+  "icon": "frostedheart:thermos",
   "results": [
     "the_winter_rescue:thermos_design"
   ],

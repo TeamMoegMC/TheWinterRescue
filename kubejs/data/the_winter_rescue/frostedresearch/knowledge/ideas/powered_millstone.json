@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.powered_millstone.idea.title",
   "body": "knowledge.the_winter_rescue.powered_millstone.idea.body",
+  "icon": ["minecraft:wheat", "create:cogwheel"],
   "projects": [
     "the_winter_rescue:powered_millstone"
   ],

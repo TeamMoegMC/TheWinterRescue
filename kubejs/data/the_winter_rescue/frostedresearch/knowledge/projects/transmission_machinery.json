@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.transmission_machinery.project.title",
   "body": "knowledge.the_winter_rescue.transmission_machinery.project.body",
+  "icon": "create:cogwheel",
   "results": [
     "the_winter_rescue:shaft_design",
     "the_winter_rescue:hand_crank_design",

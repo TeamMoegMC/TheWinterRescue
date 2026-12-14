@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.generator_t1.design.title",
   "body": "knowledge.the_winter_rescue.generator_t1.design.body",
+  "icon": "frostedheart:generator_core_t1",
   "result": {
     "type": "design",
     "id": "the_winter_rescue:generator_t1_design",

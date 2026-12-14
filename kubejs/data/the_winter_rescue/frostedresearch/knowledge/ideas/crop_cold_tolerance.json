@@ -1,0 +1,32 @@
+{
+  "title": "knowledge.the_winter_rescue.crop_cold_tolerance.idea.title",
+  "body": "knowledge.the_winter_rescue.crop_cold_tolerance.idea.body",
+  "icon": [
+    "minecraft:wheat",
+    "minecraft:snowball"
+  ],
+  "projects": [
+    "the_winter_rescue:crop_cold_tolerance"
+  ],
+  "hints": [
+    "knowledge.the_winter_rescue.crop_cold_tolerance.idea.hint1"
+  ],
+  "acquisition": {
+    "chance": 1.0,
+    "triggers": [
+      {
+        "event": "frostedresearch:observation_completed",
+        "subject": {
+          "kind": "observation",
+          "conditions": [
+            {
+              "field": "block_object",
+              "operator": "tag",
+              "tag": "minecraft:crops"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

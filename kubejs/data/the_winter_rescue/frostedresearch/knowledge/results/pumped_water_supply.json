@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.pumped_water_supply.title",
   "body": "knowledge.the_winter_rescue.pumped_water_supply.body",
+  "icon": "minecraft:water_bucket",
   "result": {
     "type": "finding",
     "id": "the_winter_rescue:pumped_water_supply"

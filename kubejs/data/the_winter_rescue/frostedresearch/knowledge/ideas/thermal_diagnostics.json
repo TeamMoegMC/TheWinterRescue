@@ -1,0 +1,46 @@
+{
+  "title": "knowledge.the_winter_rescue.thermal_diagnostics.idea.title",
+  "body": "knowledge.the_winter_rescue.thermal_diagnostics.idea.body",
+  "icon": [
+    "frostedheart:heat_pipe",
+    "minecraft:paper"
+  ],
+  "projects": [
+    "the_winter_rescue:thermal_diagnostics"
+  ],
+  "hints": [
+    "knowledge.the_winter_rescue.thermal_diagnostics.idea.hint1"
+  ],
+  "acquisition": {
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:heat_field_survey"
+      },
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:fluid_pipe_design"
+      }
+    ],
+    "chance": 1.0,
+    "triggers": [
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:heat_field_survey"
+        }
+      },
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:fluid_pipe_design"
+        }
+      },
+      {
+        "event": "frostedresearch:observation_completed"
+      }
+    ]
+  }
+}

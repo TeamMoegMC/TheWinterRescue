@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.transmission_machinery.result.hand_crank_design.title",
   "body": "knowledge.the_winter_rescue.transmission_machinery.result.hand_crank_design.body",
+  "icon": "create:hand_crank",
   "understanding": [],
   "result": {
     "type": "design",

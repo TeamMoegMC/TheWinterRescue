@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.encased_fan.idea.title",
   "body": "knowledge.the_winter_rescue.encased_fan.idea.body",
+  "icon": ["create:propeller", "create:shaft"],
   "projects": [
     "the_winter_rescue:encased_fan"
   ],

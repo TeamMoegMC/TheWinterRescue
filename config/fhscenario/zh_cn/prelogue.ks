@@ -250,7 +250,7 @@
 @jump l=*chk
 *sel2
 @p
-[NoWait]我：[EndNoWait]好吧，我们只能弃船了，把还能用的雷达拆下来吧，它应该能给我们提供一个天气预报。[l]好了，打开一下。[wc][setResearchAttribute k=has_forecast v=1]@p
+[NoWait]我：[EndNoWait]好吧，我们只能弃船了，把还能用的雷达拆下来吧，它应该能给我们提供一个天气预报。[l]好了，打开一下。[wc][completeResearchResult id=the_winter_rescue:radar_forecast]@p
 [NoWait]我：[EndNoWait]天气预报接通了，似乎3天后会有一次暴风雪，接下来我应该干嘛呢？@p
 [NoWait]IIA：[EndNoWait]建议：设法寻求救援。@p
 [NoWait]我：[EndNoWait]没人能够救我们了，我们只能自救了。@p

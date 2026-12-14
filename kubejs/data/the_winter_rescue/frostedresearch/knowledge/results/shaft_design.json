@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.transmission_machinery.result.shaft_design.title",
   "body": "knowledge.the_winter_rescue.transmission_machinery.result.shaft_design.body",
+  "icon": "create:shaft",
   "understanding": [],
   "result": {
     "type": "design",

@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.encased_fan_design.title",
   "body": "knowledge.the_winter_rescue.encased_fan_design.body",
+  "icon": "create:encased_fan",
   "result": {
     "type": "design",
     "id": "the_winter_rescue:encased_fan_design",

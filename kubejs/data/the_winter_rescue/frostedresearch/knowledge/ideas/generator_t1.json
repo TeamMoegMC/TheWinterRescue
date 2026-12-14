@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.generator_t1.idea.title",
   "body": "knowledge.the_winter_rescue.generator_t1.idea.body",
+  "icon": ["minecraft:coal", "minecraft:furnace"],
   "projects": [
     "the_winter_rescue:generator_t1"
   ],

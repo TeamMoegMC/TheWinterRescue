@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.heat_mapping.title",
+  "body": "knowledge.the_winter_rescue.heat_mapping.body",
+  "icon": "minecraft:campfire",
+  "result": {
+    "type": "finding",
+    "id": "the_winter_rescue:heat_mapping",
+    "views": [
+      "frostedheart:infrared_view/tier_1"
+    ]
+  }
+}

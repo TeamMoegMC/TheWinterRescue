@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.transmission_machinery.result.cogwheel_design.title",
   "body": "knowledge.the_winter_rescue.transmission_machinery.result.cogwheel_design.body",
+  "icon": "create:cogwheel",
   "understanding": [],
   "result": {
     "type": "design",

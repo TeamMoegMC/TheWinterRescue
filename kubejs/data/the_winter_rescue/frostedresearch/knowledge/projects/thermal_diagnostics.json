@@ -1,0 +1,215 @@
+{
+  "title": "knowledge.the_winter_rescue.thermal_diagnostics.project.title",
+  "body": "knowledge.the_winter_rescue.thermal_diagnostics.project.body",
+  "icon": "frostedheart:heat_pipe",
+  "results": [
+    "the_winter_rescue:thermal_diagnostics"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:thermal_diagnostics",
+        "title": "knowledge.the_winter_rescue.thermal_diagnostics.idea.title"
+      }
+    },
+    "start_all": [
+      "idea"
+    ],
+    "groups": [
+      {
+        "id": "idea",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea"
+        ]
+      }
+    ]
+  },
+  "stages": [
+    {
+      "id": "network",
+      "title": "knowledge.the_winter_rescue.thermal_diagnostics.network.title",
+      "method": "knowledge.the_winter_rescue.thermal_diagnostics.network.method",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "town_heat",
+            "type": "evidence",
+            "title": "knowledge.the_winter_rescue.thermal_diagnostics.town_heat",
+            "inputs": [
+              {
+                "name": "east",
+                "kind": "observation",
+                "conditions": [
+                  {
+                    "field": "context.town_building",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "house"
+                    }
+                  },
+                  {
+                    "field": "block_state.lit",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "true"
+                    }
+                  },
+                  {
+                    "field": "field.town_temperature",
+                    "operator": "gte",
+                    "value": {
+                      "state": "known",
+                      "type": "number",
+                      "number": 10
+                    }
+                  }
+                ],
+                "observation_type": "block"
+              },
+              {
+                "name": "west",
+                "kind": "observation",
+                "conditions": [
+                  {
+                    "field": "context.town_building",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "house"
+                    }
+                  },
+                  {
+                    "field": "block_state.lit",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "true"
+                    }
+                  },
+                  {
+                    "field": "field.town_temperature",
+                    "operator": "gte",
+                    "value": {
+                      "state": "known",
+                      "type": "number",
+                      "number": 10
+                    }
+                  }
+                ],
+                "observation_type": "block"
+              },
+              {
+                "name": "outside",
+                "kind": "observation",
+                "conditions": [
+                  {
+                    "field": "temperature",
+                    "operator": "lte",
+                    "value": {
+                      "state": "known",
+                      "type": "number",
+                      "number": -25
+                    }
+                  }
+                ],
+                "observation_type": "block"
+              }
+            ],
+            "conditions": [
+              {
+                "kind": "distance",
+                "left": "east",
+                "right": "west",
+                "operator": "gte",
+                "value": 48
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "inspection",
+      "title": "knowledge.the_winter_rescue.thermal_diagnostics.inspection.title",
+      "method": "knowledge.the_winter_rescue.thermal_diagnostics.inspection.method",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "network_inspection",
+            "type": "experiment",
+            "title": "knowledge.the_winter_rescue.thermal_diagnostics.network_inspection",
+            "duration": 48000,
+            "materials": [
+              {
+                "tag": "forge:plates/copper",
+                "count": 8
+              },
+              {
+                "item": "minecraft:paper",
+                "count": 16
+              }
+            ],
+            "space": {
+              "site": {
+                "size": 11,
+                "height": 6
+              },
+              "exposure": "enclosed",
+              "temperature": {
+                "min": 10
+              },
+              "blocks": [
+                {
+                  "block": "create:fluid_pipe",
+                  "count": 8
+                }
+              ],
+              "researchers": {
+                "count": 2,
+                "education": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "analysis",
+      "title": "knowledge.the_winter_rescue.thermal_diagnostics.analysis.title",
+      "method": "knowledge.the_winter_rescue.thermal_diagnostics.analysis.method",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "heat_loss",
+            "type": "calculation",
+            "title": "knowledge.the_winter_rescue.thermal_diagnostics.heat_loss",
+            "level": 1,
+            "count": 4,
+            "labor": {
+              "required": true,
+              "workers": 2,
+              "days": 3,
+              "education": 2,
+              "items": [
+                {
+                  "item": "minecraft:paper",
+                  "count": 2
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

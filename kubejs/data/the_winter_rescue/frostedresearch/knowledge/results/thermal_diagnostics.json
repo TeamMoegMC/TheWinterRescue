@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.thermal_diagnostics.title",
+  "body": "knowledge.the_winter_rescue.thermal_diagnostics.body",
+  "icon": "frostedheart:heat_pipe",
+  "result": {
+    "type": "finding",
+    "id": "the_winter_rescue:thermal_diagnostics",
+    "views": [
+      "frostedheart:infrared_view/tier_3"
+    ]
+  }
+}

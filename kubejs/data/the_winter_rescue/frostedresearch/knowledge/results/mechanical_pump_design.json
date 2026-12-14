@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.fluid_transport.result.mechanical_pump_design.title",
   "body": "knowledge.the_winter_rescue.fluid_transport.result.mechanical_pump_design.body",
+  "icon": "create:mechanical_pump",
   "understanding": [],
   "result": {
     "type": "design",

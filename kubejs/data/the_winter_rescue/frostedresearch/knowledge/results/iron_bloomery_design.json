@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.iron_bloomery.result.title",
   "body": "knowledge.the_winter_rescue.iron_bloomery.result.body",
+  "icon": "charcoal_pit:main_bloomery",
   "understanding": [],
   "result": {
     "type": "design",

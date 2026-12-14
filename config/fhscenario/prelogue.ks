@@ -250,7 +250,7 @@ Reactors :[delay t=20][NoWait]&cNo response. &r[EndNoWait]Radio :[delay t=20][No
 @jump l=*chk
 *sel2
 @p
-[NoWait]Me :[EndNoWait]Well, we have to abandon ship, before that, let's take down the intact radar. Hopefully it can provide us a basic weather forecast. [l]Ok, let's turn it on. [wc][setResearchAttribute k=has_forecast v=1]@p
+[NoWait]Me :[EndNoWait]Well, we have to abandon ship, before that, let's take down the intact radar. Hopefully it can provide us a basic weather forecast. [l]Ok, let's turn it on. [wc][completeResearchResult id=the_winter_rescue:radar_forecast]@p
 [NoWait]Me :[EndNoWait]Weather forecast is now available, seems a snowstorm is coming in three days, what should we do? @p
 [NoWait]IIA :[EndNoWait]Suggest: seek for rescue.@p
 [NoWait]Me :[EndNoWait]No one could save us, we have to save ourselves@p

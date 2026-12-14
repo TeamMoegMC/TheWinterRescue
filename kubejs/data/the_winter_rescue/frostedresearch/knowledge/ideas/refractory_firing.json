@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.refractory_brick.idea.title",
   "body": "knowledge.the_winter_rescue.refractory_brick.idea.body",
+  "icon": ["minecraft:brick", "minecraft:campfire"],
   "understanding": [],
   "projects": [
     "the_winter_rescue:refractory_brick"

@@ -1,0 +1,37 @@
+{
+  "title": "knowledge.the_winter_rescue.heat_mapping.idea.title",
+  "body": "knowledge.the_winter_rescue.heat_mapping.idea.body",
+  "icon": [
+    "minecraft:campfire",
+    "minecraft:paper"
+  ],
+  "projects": [
+    "the_winter_rescue:heat_mapping"
+  ],
+  "hints": [
+    "knowledge.the_winter_rescue.heat_mapping.idea.hint1"
+  ],
+  "acquisition": {
+    "chance": 1.0,
+    "triggers": [
+      {
+        "event": "frostedresearch:observation_completed",
+        "subject": {
+          "kind": "observation",
+          "observation_type": "block",
+          "conditions": [
+            {
+              "field": "temperature",
+              "operator": "gte",
+              "value": {
+                "state": "known",
+                "type": "number",
+                "number": 25
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

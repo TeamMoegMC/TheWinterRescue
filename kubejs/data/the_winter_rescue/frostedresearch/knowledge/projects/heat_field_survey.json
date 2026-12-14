@@ -1,0 +1,215 @@
+{
+  "title": "knowledge.the_winter_rescue.heat_field_survey.project.title",
+  "body": "knowledge.the_winter_rescue.heat_field_survey.project.body",
+  "icon": "frostedheart:generator_core_t1",
+  "results": [
+    "the_winter_rescue:heat_field_survey"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:heat_field_survey",
+        "title": "knowledge.the_winter_rescue.heat_field_survey.idea.title"
+      }
+    },
+    "start_all": [
+      "idea"
+    ],
+    "groups": [
+      {
+        "id": "idea",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea"
+        ]
+      }
+    ]
+  },
+  "stages": [
+    {
+      "id": "boundary",
+      "title": "knowledge.the_winter_rescue.heat_field_survey.boundary.title",
+      "method": "knowledge.the_winter_rescue.heat_field_survey.boundary.method",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "tower_zone",
+            "type": "evidence",
+            "title": "knowledge.the_winter_rescue.heat_field_survey.tower_zone",
+            "inputs": [
+              {
+                "name": "tower",
+                "kind": "observation",
+                "conditions": [
+                  {
+                    "field": "context.multiblock",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "frostedheart:multiblocks/generator"
+                    }
+                  },
+                  {
+                    "field": "context.generator",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "burning"
+                    }
+                  },
+                  {
+                    "field": "context.multiblock_owner",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "own"
+                    }
+                  }
+                ],
+                "observation_type": "block"
+              },
+              {
+                "name": "near",
+                "kind": "observation",
+                "conditions": [],
+                "observation_type": "block"
+              },
+              {
+                "name": "mid",
+                "kind": "observation",
+                "conditions": [],
+                "observation_type": "block"
+              },
+              {
+                "name": "outside",
+                "kind": "observation",
+                "conditions": [],
+                "observation_type": "block"
+              }
+            ],
+            "conditions": [
+              {
+                "kind": "distance",
+                "left": "tower",
+                "right": "near",
+                "operator": "lte",
+                "value": 6
+              },
+              {
+                "kind": "distance",
+                "left": "tower",
+                "right": "mid",
+                "operator": "gte",
+                "value": 8
+              },
+              {
+                "kind": "distance",
+                "left": "tower",
+                "right": "mid",
+                "operator": "lte",
+                "value": 16
+              },
+              {
+                "kind": "distance",
+                "left": "tower",
+                "right": "outside",
+                "operator": "gte",
+                "value": 24
+              },
+              {
+                "kind": "compare",
+                "left": "near",
+                "field": "temperature",
+                "right": "mid",
+                "operator": "gt"
+              },
+              {
+                "kind": "compare",
+                "left": "mid",
+                "field": "temperature",
+                "right": "outside",
+                "operator": "gt"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "logging",
+      "title": "knowledge.the_winter_rescue.heat_field_survey.logging.title",
+      "method": "knowledge.the_winter_rescue.heat_field_survey.logging.method",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "tower_logging",
+            "type": "experiment",
+            "title": "knowledge.the_winter_rescue.heat_field_survey.tower_logging",
+            "duration": 24000,
+            "materials": [
+              {
+                "item": "minecraft:paper",
+                "count": 8
+              },
+              {
+                "item": "frostedheart:mercury_body_thermometer",
+                "count": 1,
+                "return_on_complete": true
+              }
+            ],
+            "space": {
+              "site": {
+                "size": 9,
+                "height": 6
+              },
+              "blocks": [
+                {
+                  "block": "frostedheart:generator_t1",
+                  "count": 1
+                }
+              ],
+              "researchers": {
+                "count": 1,
+                "education": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "analysis",
+      "title": "knowledge.the_winter_rescue.heat_field_survey.analysis.title",
+      "method": "knowledge.the_winter_rescue.heat_field_survey.analysis.method",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "boundary_analysis",
+            "type": "calculation",
+            "title": "knowledge.the_winter_rescue.heat_field_survey.boundary_analysis",
+            "level": 1,
+            "count": 2,
+            "labor": {
+              "required": true,
+              "workers": 2,
+              "days": 2,
+              "education": 1,
+              "items": [
+                {
+                  "item": "minecraft:paper",
+                  "count": 2
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

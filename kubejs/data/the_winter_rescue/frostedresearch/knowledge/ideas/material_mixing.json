@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.material_mixing.idea.title",
   "body": "knowledge.the_winter_rescue.material_mixing.idea.body",
+  "icon": ["minecraft:clay_ball", "minecraft:sand"],
   "projects": [
     "the_winter_rescue:material_mixing"
   ],

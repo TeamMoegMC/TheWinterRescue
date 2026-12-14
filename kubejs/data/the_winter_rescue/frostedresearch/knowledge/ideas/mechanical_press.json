@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.mechanical_press.idea.title",
   "body": "knowledge.the_winter_rescue.mechanical_press.idea.body",
+  "icon": ["minecraft:iron_ingot", "minecraft:anvil"],
   "projects": [
     "the_winter_rescue:mechanical_press"
   ],

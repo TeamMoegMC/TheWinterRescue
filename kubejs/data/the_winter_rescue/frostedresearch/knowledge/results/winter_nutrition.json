@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.winter_nutrition.title",
+  "body": "knowledge.the_winter_rescue.winter_nutrition.body",
+  "icon": "minecraft:bread",
+  "result": {
+    "type": "finding",
+    "id": "the_winter_rescue:winter_nutrition",
+    "views": [
+      "frostedheart:food_nutrition"
+    ]
+  }
+}

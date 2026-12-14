@@ -1,6 +1,7 @@
 {
   "title": "knowledge.the_winter_rescue.earthen_smelter.construction.title",
   "body": "knowledge.the_winter_rescue.earthen_smelter.construction.body",
+  "icon": "immersiveengineering:alloybrick",
   "understanding": [],
   "result": {
     "type": "construction",

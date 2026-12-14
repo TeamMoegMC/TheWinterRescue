@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.radar_forecast.title",
+  "body": "knowledge.the_winter_rescue.radar_forecast.body",
+  "icon": "frostedheart:weather_radar",
+  "result": {
+    "type": "finding",
+    "id": "the_winter_rescue:radar_forecast",
+    "views": [
+      "frostedheart:weather_forecast/days_1"
+    ]
+  }
+}

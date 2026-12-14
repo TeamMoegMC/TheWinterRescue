@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.plant_hardiness.title",
+  "body": "knowledge.the_winter_rescue.plant_hardiness.body",
+  "icon": "minecraft:oak_sapling",
+  "result": {
+    "type": "finding",
+    "id": "the_winter_rescue:plant_hardiness",
+    "views": [
+      "frostedheart:crop_temperature"
+    ]
+  }
+}
