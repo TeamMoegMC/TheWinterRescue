@@ -10,7 +10,7 @@
         "event": "frostedresearch:water_collected"
       },
       {
-        "event": "frostedresearch:boiler_filled"
+        "event": "frostedresearch:water_poured"
       }
     ],
     "chance": 0.05,
