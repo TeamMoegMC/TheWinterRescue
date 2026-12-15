@@ -1,0 +1,49 @@
+{
+  "inputs": [
+    {
+      "name": "pot",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "context.stew_pot",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "boiling_water"
+          }
+        }
+      ],
+      "observation_type": "block",
+      "title": "knowledge.the_winter_rescue.steam_powerd.pot"
+    },
+    {
+      "name": "tower",
+      "kind": "result",
+      "definition": "the_winter_rescue:generator_t1_construction",
+      "title": "knowledge.the_winter_rescue.generator_t1.construction.title"
+    }
+  ],
+  "optional_knowledge": [
+    {
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "steampowered:cast_iron_boiler"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.generator_t2.boiler"
+    }
+  ],
+  "hints": [
+    "knowledge.the_winter_rescue.generator_t2.hint1",
+    "knowledge.the_winter_rescue.generator_t2.hint2"
+  ],
+  "output": "the_winter_rescue:generator_t2"
+}

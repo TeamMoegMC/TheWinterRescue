@@ -110,5 +110,11 @@
   "kubejs.ponder.transport_station_structure.text_4": "物流设备搬得越快、运得越远，需要的运力就越多。",
   "kubejs.ponder.transport_station_structure.text_5": "运力不够时，可以给货运站增派工人，或降低设备的搬运速度。",
   "frostedheart.ponder.tag.town_ponder": "城镇管理",
-  "frostedheart.ponder.tag.town_ponder.description": "城镇建筑、居民、仓储与生产"
+  "frostedheart.ponder.tag.town_ponder.description": "城镇建筑、居民、仓储与生产",
+  "kubejs.ponder.tower_steam_heat.header": "蒸汽输热实验",
+  "kubejs.ponder.tower_steam_heat.text_1": "面向实验台。在台前紧邻的一排留出七格，实验台对准中间一格。",
+  "kubejs.ponder.tower_steam_heat.text_2": "左起放燃烧室和营火，上方分别放铸铁锅炉和试验换热管。加水、添燃料并点火。",
+  "kubejs.ponder.tower_steam_heat.text_3": "用四根直管接到另一只换热管，在它上面放温度传感器。",
+  "kubejs.ponder.tower_steam_heat.text_4": "在实验台开始实验。先关阀测温，提示开阀后空手右击营火上方的换热管。",
+  "kubejs.ponder.tower_steam_heat.text_5": "温升达到 5℃ 并保持 10 秒即可。也能在主实验台授权研究员从镇仓领料，代做两次测温。"
 }

@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.generator_t2.generator_t2_construction",
+  "body": "knowledge.the_winter_rescue.generator_t2.generator_t2_construction.body",
+  "icon": "frostedheart:generator_core_t1",
+  "result": {
+    "type": "construction",
+    "id": "the_winter_rescue:generator_t2_construction",
+    "multiblocks": [
+      "frostedheart:multiblocks/generator_t2"
+    ]
+  }
+}

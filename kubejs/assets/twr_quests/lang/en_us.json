@@ -377,7 +377,7 @@
 	"quest.twr.2B0D00CB09B96703.description.1": "A cage with a protective lining can transport small animals and young animals.",
 	"quest.twr.2B0D00CB09B96703.subtitle": "Circus",
 	"quest.twr.2B7F0BC152947862.7B9DBDDB767EF8CC.title": "Deep Frozen Ocean",
-	"quest.twr.2D570AD59FE2D6E1.description.1": "Ponder on the &6&lInvar Block&r to view the construction structure. &b&lIf the structure diagram doesn't fit on top, reduce \"Video Settings\" - \"GUI Scale\"&r",
+	"quest.twr.2D570AD59FE2D6E1.description.1": "Observe boiling water in a stew pot, then your team’s burning first-tier generator, or link the water observation with its construction plans. Research ordinary refractory bricks, the crude blast furnace and the first-tier generator first. Keep the tower running during the experiment. Ponder an invar block for the new layout.",
 	"quest.twr.2D570AD59FE2D6E1.description.2": "The Redstone signal interface is used to switch states. It maintains the state when no signal is provided. 1-5 turns off the Generator, 6-10 turns on the Generator, and above 11 turns on the Generator and overloads it. You may need IE's &credstone wire cable&r to control it.",
 	"quest.twr.2D570AD59FE2D6E1.description.3": "The blue interface is for &3fluid input&r, and the orange interface is for &6energy output&r. Items can be input and output from any location on the Generator.",
 	"quest.twr.2D570AD59FE2D6E1.subtitle": "Energy Supply",

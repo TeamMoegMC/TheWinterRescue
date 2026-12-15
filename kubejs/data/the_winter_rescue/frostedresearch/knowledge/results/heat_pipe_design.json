@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.generator_t2.heat_pipe_design",
+  "body": "knowledge.the_winter_rescue.generator_t2.heat_pipe_design.body",
+  "icon": "frostedheart:heat_pipe",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:heat_pipe_design",
+    "recipes": [
+      "the_winter_rescue:research/heat_pipe"
+    ]
+  }
+}

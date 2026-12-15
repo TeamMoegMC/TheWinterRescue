@@ -1243,7 +1243,8 @@ ServerEvents.recipes((event) => {
 
         // Remove old recipes
         event.remove({output: output, type: "minecraft:crafting_shaped"})
-        event.remove({output: output, type: "minecraft:crafting_shapeless"})
+        // The spent furnace recovery is a second researched recipe for blast bricks.
+        event.remove({output: output, type: "minecraft:crafting_shapeless", not: {id: "the_winter_rescue:research/recover_blast_bricks"}})
 
         // Add new Recipes
         const researchRecipe = researchRecipeIds[recipe[0]]

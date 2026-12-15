@@ -45,15 +45,6 @@
                 "kind": "observation",
                 "conditions": [
                   {
-                    "field": "context.multiblock",
-                    "operator": "eq",
-                    "value": {
-                      "state": "known",
-                      "type": "string",
-                      "text": "frostedheart:multiblocks/generator"
-                    }
-                  },
-                  {
                     "field": "context.generator",
                     "operator": "eq",
                     "value": {
@@ -170,7 +161,7 @@
               },
               "blocks": [
                 {
-                  "block": "frostedheart:generator_t1",
+                  "tag": "the_winter_rescue:heat_towers",
                   "count": 1
                 }
               ],

@@ -1,0 +1,334 @@
+{
+  "title": "knowledge.the_winter_rescue.generator_t2.title",
+  "body": "knowledge.the_winter_rescue.generator_t2.body",
+  "icon": "frostedheart:invar_block",
+  "results": [
+    "the_winter_rescue:generator_t2_construction",
+    "the_winter_rescue:heat_pipe_design",
+    "the_winter_rescue:charger_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:generator_t2",
+        "title": "knowledge.the_winter_rescue.generator_t2.idea"
+      },
+      "tower": {
+        "kind": "result",
+        "definition": "the_winter_rescue:generator_t1_construction",
+        "title": "knowledge.the_winter_rescue.generator_t1.construction.title"
+      },
+      "bricks": {
+        "kind": "result",
+        "definition": "the_winter_rescue:controlled_refractory_production"
+      },
+      "furnace": {
+        "kind": "result",
+        "definition": "the_winter_rescue:blast_furnace_construction"
+      }
+    },
+    "start_all": [
+      "idea",
+      "tower",
+      "bricks",
+      "furnace"
+    ],
+    "groups": [
+      {
+        "id": "open",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "tower",
+          "bricks",
+          "furnace"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "generator_T2",
+    "effects": {
+      "5c48befb1df4af1": "the_winter_rescue:generator_t2_construction",
+      "2416a9bba39e4e5e": "the_winter_rescue:heat_pipe_design",
+      "ac97c8c704e24f71": "the_winter_rescue:charger_design"
+    },
+    "partial_idea": "the_winter_rescue:generator_t2"
+  },
+  "stages": [
+    {
+      "id": "prepare",
+      "title": "knowledge.the_winter_rescue.generator_t2.prepare",
+      "method": "knowledge.the_winter_rescue.generator_t2.prepare.method",
+      "completion_recipes": [
+        "the_winter_rescue:research/trial_exchanger"
+      ]
+    },
+    {
+      "id": "transfer",
+      "title": "knowledge.the_winter_rescue.generator_t2.transfer",
+      "method": "knowledge.the_winter_rescue.generator_t2.transfer.method",
+      "conclusion": "knowledge.the_winter_rescue.generator_t2.transfer.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "title": "knowledge.the_winter_rescue.generator_t2.measure",
+            "id": "steam_heat",
+            "type": "observation",
+            "apparatus": {
+              "placements": [
+                {
+                  "role": "burner",
+                  "offset": [
+                    -3,
+                    0,
+                    1
+                  ],
+                  "item": "steampowered:cast_iron_burner",
+                  "state": {
+                    "Name": "steampowered:cast_iron_burner",
+                    "Properties": {
+                      "facing": "north",
+                      "lit": "false",
+                      "redstone_locked": "false"
+                    }
+                  }
+                },
+                {
+                  "role": "boiler",
+                  "offset": [
+                    -3,
+                    1,
+                    1
+                  ],
+                  "item": "steampowered:cast_iron_boiler",
+                  "state": {
+                    "Name": "steampowered:cast_iron_boiler"
+                  }
+                },
+                {
+                  "role": "fire",
+                  "offset": [
+                    -2,
+                    0,
+                    1
+                  ],
+                  "item": "minecraft:campfire",
+                  "state": {
+                    "Name": "minecraft:campfire",
+                    "Properties": {
+                      "facing": "north",
+                      "lit": "true",
+                      "signal_fire": "false",
+                      "waterlogged": "false"
+                    }
+                  }
+                },
+                {
+                  "role": "inlet",
+                  "offset": [
+                    -2,
+                    1,
+                    1
+                  ],
+                  "item": "frostedresearch:trial_exchanger",
+                  "state": {
+                    "Name": "frostedresearch:trial_exchanger",
+                    "Properties": {
+                      "open": "false"
+                    }
+                  }
+                },
+                {
+                  "role": "outlet",
+                  "offset": [
+                    3,
+                    1,
+                    1
+                  ],
+                  "item": "frostedresearch:trial_exchanger",
+                  "state": {
+                    "Name": "frostedresearch:trial_exchanger",
+                    "Properties": {
+                      "open": "false"
+                    }
+                  }
+                },
+                {
+                  "role": "pipe1",
+                  "offset": [
+                    -1,
+                    1,
+                    1
+                  ],
+                  "item": "create:fluid_pipe",
+                  "state": {
+                    "Name": "create:fluid_pipe",
+                    "Properties": {
+                      "east": "true",
+                      "west": "true",
+                      "up": "false",
+                      "down": "false",
+                      "north": "false",
+                      "south": "false",
+                      "waterlogged": "false"
+                    }
+                  }
+                },
+                {
+                  "role": "pipe2",
+                  "offset": [
+                    0,
+                    1,
+                    1
+                  ],
+                  "item": "create:fluid_pipe",
+                  "state": {
+                    "Name": "create:fluid_pipe",
+                    "Properties": {
+                      "east": "true",
+                      "west": "true",
+                      "up": "false",
+                      "down": "false",
+                      "north": "false",
+                      "south": "false",
+                      "waterlogged": "false"
+                    }
+                  }
+                },
+                {
+                  "role": "pipe3",
+                  "offset": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "item": "create:fluid_pipe",
+                  "state": {
+                    "Name": "create:fluid_pipe",
+                    "Properties": {
+                      "east": "true",
+                      "west": "true",
+                      "up": "false",
+                      "down": "false",
+                      "north": "false",
+                      "south": "false",
+                      "waterlogged": "false"
+                    }
+                  }
+                },
+                {
+                  "role": "pipe4",
+                  "offset": [
+                    2,
+                    1,
+                    1
+                  ],
+                  "item": "create:fluid_pipe",
+                  "state": {
+                    "Name": "create:fluid_pipe",
+                    "Properties": {
+                      "east": "true",
+                      "west": "true",
+                      "up": "false",
+                      "down": "false",
+                      "north": "false",
+                      "south": "false",
+                      "waterlogged": "false"
+                    }
+                  }
+                },
+                {
+                  "role": "sensor",
+                  "offset": [
+                    3,
+                    2,
+                    1
+                  ],
+                  "item": "frostedheart:temperature_sensor",
+                  "state": {
+                    "Name": "frostedheart:temperature_sensor",
+                    "Properties": {
+                      "facing": "north",
+                      "powered": "false"
+                    }
+                  }
+                }
+              ],
+              "steps": [
+                {
+                  "type": "steam_heat",
+                  "id": "steam_heat"
+                }
+              ]
+            },
+            "space": {
+              "site": {
+                "size": 7,
+                "height": 5
+              },
+              "researchers": {
+                "count": 1
+              }
+            },
+            "observation": {
+              "team_current_run": true,
+              "experiment": "frostedresearch:steam_heat",
+              "condition": {
+                "kind": "observation",
+                "conditions": [
+                  {
+                    "field": "object",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "frostedheart:temperature_sensor"
+                    }
+                  }
+                ],
+                "observation_type": "block"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "title": "knowledge.the_winter_rescue.generator_t2.layout",
+      "method": "knowledge.the_winter_rescue.generator_t2.layout.method",
+      "conclusion": "knowledge.the_winter_rescue.generator_t2.layout.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "layout",
+            "type": "minigame",
+            "title": "knowledge.the_winter_rescue.generator_t2.layout",
+            "game": "frostedresearch:nesting_fill"
+          }
+        }
+      ]
+    },
+    {
+      "id": "heat_path",
+      "title": "knowledge.the_winter_rescue.generator_t2.heat_path",
+      "method": "knowledge.the_winter_rescue.generator_t2.heat_path.method",
+      "conclusion": "knowledge.the_winter_rescue.generator_t2.heat_path.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "heat_path",
+            "type": "minigame",
+            "title": "knowledge.the_winter_rescue.generator_t2.heat_path",
+            "game": "frostedresearch:foldline",
+            "level": 3
+          }
+        }
+      ]
+    }
+  ]
+}

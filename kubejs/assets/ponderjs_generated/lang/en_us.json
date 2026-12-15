@@ -109,5 +109,11 @@
   "kubejs.ponder.transport_station_structure.text_2": "Use the Mayor's Seal to assign workers and choose which jobs take priority.",
   "kubejs.ponder.transport_station_structure.text_3": "Your workers provide transport capacity each day. Experienced workers can move more supplies.",
   "kubejs.ponder.transport_station_structure.text_4": "Faster transfers and longer journeys need more transport capacity.",
-  "kubejs.ponder.transport_station_structure.text_5": "When transport capacity runs low, add workers or lower your devices' transfer speeds."
+  "kubejs.ponder.transport_station_structure.text_5": "When transport capacity runs low, add workers or lower your devices' transfer speeds.",
+  "kubejs.ponder.tower_steam_heat.header": "Steam heat transfer",
+  "kubejs.ponder.tower_steam_heat.text_1": "Face the experiment table. Leave a seven-block row directly in front of it.",
+  "kubejs.ponder.tower_steam_heat.text_2": "Supply the boiler with water. Fuel the burner and light the campfire under the first exchanger.",
+  "kubejs.ponder.tower_steam_heat.text_3": "Connect four straight pipes to the second exchanger. Put the sensor on top.",
+  "kubejs.ponder.tower_steam_heat.text_4": "Start at the table with the valve shut. After the reference reading, use the inlet with an empty hand.",
+  "kubejs.ponder.tower_steam_heat.text_5": "The sensor must stay at least 5°C warmer for 10 seconds. Researchers can run both trials with warehouse supplies."
 }

@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.generator_t2.charger_design",
+  "body": "knowledge.the_winter_rescue.generator_t2.charger_design.body",
+  "icon": "frostedheart:charger",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:charger_design",
+    "recipes": [
+      "the_winter_rescue:research/charger"
+    ]
+  }
+}

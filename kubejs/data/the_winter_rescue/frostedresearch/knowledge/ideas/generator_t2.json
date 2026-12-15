@@ -1,0 +1,73 @@
+{
+  "title": "knowledge.the_winter_rescue.generator_t2.idea",
+  "body": "knowledge.the_winter_rescue.generator_t2.idea.body",
+  "icon": [
+    "frostedheart:generator_core_t1",
+    "steampowered:cast_iron_boiler"
+  ],
+  "projects": [
+    "the_winter_rescue:generator_t2"
+  ],
+  "hints": [
+    "knowledge.the_winter_rescue.generator_t2.hint1"
+  ],
+  "acquisition": {
+    "required": [
+      {
+        "kind": "observation",
+        "conditions": [
+          {
+            "field": "context.stew_pot",
+            "operator": "eq",
+            "value": {
+              "state": "known",
+              "type": "string",
+              "text": "boiling_water"
+            }
+          }
+        ],
+        "observation_type": "block",
+        "title": "knowledge.the_winter_rescue.steam_powerd.pot"
+      }
+    ],
+    "chance": 1.0,
+    "triggers": [
+      {
+        "event": "frostedresearch:observation_completed",
+        "subject": {
+          "kind": "observation",
+          "conditions": [
+            {
+              "field": "context.multiblock",
+              "operator": "eq",
+              "value": {
+                "state": "known",
+                "type": "string",
+                "text": "frostedheart:multiblocks/generator"
+              }
+            },
+            {
+              "field": "context.generator",
+              "operator": "eq",
+              "value": {
+                "state": "known",
+                "type": "string",
+                "text": "burning"
+              }
+            },
+            {
+              "field": "context.multiblock_owner",
+              "operator": "eq",
+              "value": {
+                "state": "known",
+                "type": "string",
+                "text": "own"
+              }
+            }
+          ],
+          "observation_type": "block"
+        }
+      }
+    ]
+  }
+}
