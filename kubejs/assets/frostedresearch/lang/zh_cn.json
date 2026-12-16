@@ -514,7 +514,7 @@
   "knowledge.the_winter_rescue.generator_t2.layout.method": "填满凹槽，盘里的零件可以有剩余。",
   "knowledge.the_winter_rescue.generator_t2.layout.conclusion": "锅炉放在下方，给上方的管道留下空间。",
   "knowledge.the_winter_rescue.generator_t2.heat_path": "蒸汽管受热图",
-  "knowledge.the_winter_rescue.generator_t2.heat_path.method": "转动镜片，让塔芯向两侧放出的热量穿过 U 形管。至少照到六段中的四段。",
+  "knowledge.the_winter_rescue.generator_t2.heat_path.method": "用至多十面镜子引导底部射线，让 U 形管的六段全部受热，最后接通顶部中央的出口。",
   "knowledge.the_winter_rescue.generator_t2.heat_path.conclusion": "让蒸汽经过核心周围的管道，再把热量送到塔外。",
   "knowledge.the_winter_rescue.generator_t2.generator_t2_construction": "二级能量塔建造设计",
   "knowledge.the_winter_rescue.generator_t2.generator_t2_construction.body": "可以用工程师锤搭建二级能量塔。对殷钢块进行思索查看结构。",

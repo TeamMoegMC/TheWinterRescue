@@ -514,7 +514,7 @@
   "knowledge.the_winter_rescue.generator_t2.layout.method": "Fill every space in the recess. Spare pieces may remain.",
   "knowledge.the_winter_rescue.generator_t2.layout.conclusion": "With the boilers below, there is room for pipes above.",
   "knowledge.the_winter_rescue.generator_t2.heat_path": "Heating the steam line",
-  "knowledge.the_winter_rescue.generator_t2.heat_path.method": "Turn the mirrors to direct heat from both sides of the core through at least four of the six sections of the U-shaped pipe.",
+  "knowledge.the_winter_rescue.generator_t2.heat_path.method": "Use up to ten mirrors to guide the ray from below through all six sections of the U-shaped pipe and out through the top center.",
   "knowledge.the_winter_rescue.generator_t2.heat_path.conclusion": "Steam can pick up heat around the core and carry it beyond the tower.",
   "knowledge.the_winter_rescue.generator_t2.generator_t2_construction": "Tier two generator plans",
   "knowledge.the_winter_rescue.generator_t2.generator_t2_construction.body": "Form a tier two generator with an engineer's hammer. Ponder an invar block to see the layout.",
