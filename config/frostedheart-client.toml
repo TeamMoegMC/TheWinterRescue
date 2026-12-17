@@ -121,3 +121,366 @@
 	#Range: 0 ~ 128
 	maxDetailedCitizenEntities = 64
 
+[firearms]
+
+	[firearms."frostedheart:bolt_action_rifle"]
+		#Hide the crosshair above this ADS weight. Set 1 to always show it.
+		#Range: 0.0 ~ 1.0
+		hideCrosshairAbove = 0.08
+
+[CalculatedSky]
+	#Draws the overworld sky from light scattered by air, titanium dioxide nanobots, and ice crystals. Off when a shader pack is active.
+	enabled = true
+	#Display exposure of the calculated sky by day.
+	#Range: 0.5 ~ 50.0
+	exposure = 6.0
+	#Lets the exposure adapt to the sky's brightness as the eye does, rising from exposure at dusk to nightExposure at night. Off keeps exposure under the sun and nightExposure under the moon.
+	exposureAdapts = true
+	#Display exposure of the calculated sky at night, the eye's limit of adaptation in the dark. With the moon at its real brightness it sets how bright moonlit nights look.
+	#Range: 1000.0 ~ 1000000.0
+	nightExposure = 30000.0
+	#Luminance of the sky in candela per square meter above which the exposure stays at exposure. 800 is a clear sky with the sun at the horizon.
+	#Range: 1.0 ~ 100000.0
+	adaptationDayLuminance = 800.0
+	#Luminance of the sky in candela per square meter below which the exposure is nightExposure. A full moon high in clear air gives a little more, so it lowers the exposure a little.
+	#Range: 1.0E-4 ~ 10.0
+	adaptationNightLuminance = 0.058
+	#Vertical optical depth of the nanobot layer at 550 nm. 0.25 is about 30 megatons worldwide at the default size.
+	#Range: 0.0 ~ 4.0
+	nanobotOpticalDepth = 0.25
+	#Median nanobot diameter in nanometers.
+	#Range: 50.0 ~ 1000.0
+	nanobotMedianNanometers = 100.0
+	#Geometric standard deviation of nanobot diameter. Narrow sizes give colored skies, wide sizes give white haze.
+	#Range: 1.05 ~ 3.0
+	nanobotSpread = 1.75
+	#Vertical optical depth of the ice crystal layer, which also draws the halos, sun dogs, and arcs. Used while iceFollowsWeather is off.
+	#Range: 0.0 ~ 3.0
+	iceOpticalDepth = 0.1
+	#Lets the ice crystal layer follow the weather, thin on clear days and thickening over the day before snow.
+	iceFollowsWeather = true
+	#Extinction per kilometer of the diamond dust near the ground, the ice crystals in the clear air after snow. Used while dustFollowsWeather is off.
+	#Range: 0.0 ~ 3.0
+	dustExtinction = 0.0
+	#Lets the diamond dust follow the weather, forming after each snow and gone a climate day later.
+	dustFollowsWeather = true
+	#Irradiance of the full moon as a share of the sun's, with which the moon lights the sky at night. Other phases are dimmer. The real full moon gives 0.0000025.
+	#Range: 0.0 ~ 1.0E-4
+	moonlightBrightness = 2.5E-6
+	#Color of moonlight, from the moon's own faintly red light at 0 to the blue that eyes adapted to the dark see at 1.
+	#Range: 0.0 ~ 1.0
+	moonlightBlueShift = 0.5
+	#Sun elevation in degrees below which the moon lights the sky instead of the sun. The sun's light fades out over the 3 degrees above it.
+	#Range: -18.0 ~ -2.0
+	moonlightSwitchDegrees = -15.0
+	#Degrees the sun sinks below moonlightSwitchDegrees while the moon's light fades in, and rises before dawn while it fades out.
+	#Range: 0.0 ~ 30.0
+	moonlightFadeDegrees = 1.0
+	#Displayed brightness of a sky with no light at all, such as a night without a moon, in the sky and the fog, tinted like moonlight. It stands for the gray that eyes see in complete darkness, since the night sky's own glow is too faint to show. Lighter skies take less of it. 0 leaves the night black.
+	#Range: 0.0 ~ 0.25
+	nightSkyFloor = 0.04
+	#Displayed brightness of the sky overhead at which the stars are gone. Stars fade as the sky overhead grows brighter toward it, at dusk and a little under a full moon.
+	#Range: 0.01 ~ 1.0
+	starTwilightDisplay = 0.25
+	#Brightness of light pillars, as a factor on their calibrated brightness.
+	#Range: 0.0 ~ 10.0
+	pillarBrightness = 0.3
+	#Distance in blocks from the eye beyond which ice crystals fully show light pillars. Nearer crystals fade out down to a quarter of it, since too few of them line up to show a smooth pillar. 0 shows them all.
+	#Range: 0.0 ~ 64.0
+	pillarNearFade = 8.0
+	#Diameter in micrometers of the plate crystals that show light pillars. Each pixel of a pillar shows only the crystals that line up in it, so near pillars glitter and far ones look smooth. Larger crystals are fewer and glitter more. 0 draws smooth pillars.
+	#Range: 0.0 ~ 1000.0
+	pillarCrystalSize = 65.0
+	#Seconds over which the glittering crystals of light pillars change while the eye stands still. Moving the eye changes them faster.
+	#Range: 0.02 ~ 5.0
+	pillarTwinkleSeconds = 0.25
+	#Size in degrees of the square cells that light pillars are drawn in. Each pillar has its own grid standing on its light, so the cells stay on the pillar as the eye moves. 0 draws pillars per pixel.
+	#Range: 0.0 ~ 2.0
+	pillarTexelDegrees = 0.25
+	#Height of the fade in at the bottom of light pillars, in standard deviations of the tilt of their plate crystals, so pillars of wobbling plates fade in over a longer way. 0 starts them on a line.
+	#Range: 0.0 ~ 8.0
+	pillarFadeInSigmas = 2.0
+	#Share of their light that light pillars show at the bottom of their fade in, rising to all of it at its top, on top of the fade in itself.
+	#Range: 0.0 ~ 1.0
+	pillarBaseShare = 0.5
+	#Distance in blocks on each side of a light over which the scene in front of it hides its light pillar. Nearer scene hides the pillar, farther scene shows it.
+	#Range: 0.0 ~ 4.0
+	pillarDepthBand = 0.5
+	#Brightness of the glints of diamond dust near the eye, as a factor on their calibrated brightness. 0 draws none.
+	#Range: 0.0 ~ 10.0
+	dustGlitterBrightness = 2.0
+	#Share of the glints of diamond dust that show in directions away from the halos. On the 22 degree halo, the sun dogs, and the pillars all of them show.
+	#Range: 0.0 ~ 1.0
+	dustGlitterPlainShare = 0.2
+	#Speed in blocks per second at which the glints of diamond dust fall, give or take 30%, each within 30 degrees of straight down.
+	#Range: 0.0 ~ 3.0
+	dustGlitterFallSpeed = 2.0
+	#Points drawn for the glints of diamond dust in a cube of 32 blocks around the eye. Each lights a falling crystal for a moment once a life, in a new place each time. Those within 16 blocks show where the dust is dense. 0 draws none.
+	#Range: 0.0 ~ 65536.0
+	dustGlitterCount = 32768.0
+	#Width in pixels at half its peak of the core of a glint of diamond dust 6 blocks away, in a window 1080 pixels high. Larger windows scale it. Bright glints saturate and show wider.
+	#Range: 0.5 ~ 8.0
+	dustGlitterSize = 3.5
+	#How much glints of diamond dust grow nearer the eye and shrink farther away. Their width goes as 6 blocks over their distance to this power, from a quarter to 4 times dustGlitterSize, with their light spread over it. 0 draws all at the same size.
+	#Range: 0.0 ~ 2.0
+	dustGlitterSizeSpread = 1.5
+	#Median time in seconds a glint of diamond dust stays lit. Lit times spread from 0.6 to 3.5 times it, and each crystal's life lasts 5 to 10 times it.
+	#Range: 0.2 ~ 4.0
+	dustGlitterLitSeconds = 1.0
+	#Shows glints of diamond dust only where their crystals could have fallen, so none show under roofs, glass, or trees, or in caves.
+	dustGlitterOpenAir = true
+	#Brightness of the glints of diamond dust that torches, lamps, and other blocks giving light make, at full block light, in vanilla's block light color. They show day and night within 16 blocks, as many as dustGlitterPlainShare. 0 draws none.
+	#Range: 0.0 ~ 10.0
+	dustLampGlitter = 1.0
+	#Size of the sky's square texels in degrees. They are fixed to the sky like the sun's texture. 0 draws a smooth sky.
+	#Range: 0.0 ~ 5.0
+	texelDegrees = 0.5
+	#Draws volumetric clouds above the world with the calculated sky, in place of vanilla clouds. Respects the Clouds video setting and turns off while a shader pack is active.
+	cloudsEnabled = true
+	#Base altitude of the volumetric cloud deck in blocks above sea level, kept strictly above world build height.
+	#Range: 320.0 ~ 2500.0
+	cloudBaseAltitude = 800.0
+	#Vertical thickness of the volumetric cloud deck in blocks.
+	#Range: 120.0 ~ 1500.0
+	cloudThickness = 550.0
+	#Curvature radius in blocks of the cloud shell above the horizon.
+	#Range: 10000.0 ~ 100000.0
+	cloudCurvatureRadius = 40000.0
+	#Share of horizontal camera motion applied to the cloud deck. 1 gives full world-anchored parallax and 0 locks the deck overhead like a sky dome.
+	#Range: 0.0 ~ 1.0
+	cloudParallaxScale = 1.0
+	#Multiplier on the weather wind speed added to the cloud deck's base drift speed.
+	#Range: 0.0 ~ 10.0
+	cloudWindSpeedScale = 2.5
+	#Forward Henyey-Greenstein asymmetry g0 for cloud silver linings.
+	#Range: 0.0 ~ 0.95
+	cloudForwardScatter = 0.8
+	#Backward Henyey-Greenstein asymmetry g1 for anti-solar cloud shaping.
+	#Range: -0.8 ~ 0.0
+	cloudBackScatter = -0.25
+	#Blend weight of the backward lobe in the dual-lobe cloud phase function.
+	#Range: 0.0 ~ 1.0
+	cloudBackScatterWeight = 0.35
+	#Strength of in-scattering crevice darkening on shadowed and anti-solar cloud edges.
+	#Range: 0.0 ~ 1.0
+	cloudPowderStrength = 0.55
+	#Weight of upward snow-pack bounce radiance on cloud undersides.
+	#Range: 0.0 ~ 1.0
+	cloudGroundBounceWeight = 0.45
+	#Maximum share by which a full overcast cloud deck dims terrain daylight. 0 disables cloud daylight dimming.
+	#Range: 0.0 ~ 0.85
+	cloudDaylightDimming = 0.6
+	#Strength of horizon fog desaturation and overcast blending under heavy cloud cover. 0 disables cloud horizon modulation.
+	#Range: 0.0 ~ 1.0
+	cloudHorizonOvercast = 0.75
+	#Resolution per edge of each cloud cubemap face, snapped to 192, 256, 384, or 512.
+	#Range: 192.0 ~ 512.0
+	cloudFaceSize = 384.0
+	#Number of spatial slices used to amortize each cloud cubemap update across frames, snapped to 1, 6, 12, or 16.
+	#Range: 1.0 ~ 16.0
+	cloudSliceCount = 12.0
+	#Fine ray-march step count through the cloud layer.
+	#Range: 24.0 ~ 64.0
+	cloudViewSteps = 48.0
+	#Light-march tap count toward the sun or moon per cloud sample (3 to 5).
+	#Range: 3.0 ~ 5.0
+	cloudLightSteps = 4.0
+	#Draws the falling snow near the eye with the weather fog, in place of vanilla's snow. It draws only while the weather fog draws.
+	snowEnabled = true
+	#Share of the fog's extinction at the eye that the snowflakes near the eye cover, which sets how many draw. They follow the snowfall, the storm and the height as the fog does.
+	#Range: 0.0 ~ 1.0
+	snowFlakeShare = 0.5
+	#Mean width in blocks of a round snowflake that blocks as much light as one flake, whose lacy shape draws wider. Larger flakes are fewer at the same share. This is the width at -30 C in light wind, and colder snow and strong wind draw finer flakes, warmer snow coarser ones.
+	#Range: 0.01 ~ 0.5
+	snowFlakeSize = 0.08
+	#Median speed in blocks per second at which snowflakes fall in plain snowfall, give or take a third. This is the speed at -30 C in light wind, and colder snow and strong wind fall slower, warmer snow faster.
+	#Range: 0.05 ~ 5.0
+	snowFallSpeed = 0.6
+	#Median speed in blocks per second at which snowflakes fall in a full blizzard at -30 C in light wind. Plain snowfall uses snowFallSpeed and blends toward this as the storm grows, and the temperature and the wind scale both alike.
+	#Range: 0.05 ~ 5.0
+	snowBlizzardFallSpeed = 1.8
+	#Share of the wind speed that snowflakes and the lee map follow, while the fog keeps the full wind.
+	#Range: 0.0 ~ 1.0
+	snowWindShare = 0.5
+	#Most blocks that snowflakes drift sideways for each block of base fall in plain snowfall. Drift rises smoothly with the wind toward this limit without turning ordinary snowfall horizontal. 0 makes flakes fall straight.
+	#Range: 0.0 ~ 10.0
+	snowMaxDrift = 4.0
+	#Most blocks that snowflakes drift sideways for each block of base fall in a full blizzard. Plain snowfall uses snowMaxDrift and blends toward this as the storm grows. 0 makes blizzard flakes fall straight.
+	#Range: 0.0 ~ 20.0
+	snowBlizzardMaxDrift = 10.0
+	#Mean radius in blocks of the circles that snowflakes trace while they fall. 0 makes them fall straight.
+	#Range: 0.0 ~ 1.0
+	snowFlutter = 0.15
+	#Seconds of motion that a snowflake is smeared over, like a camera's shutter, at most its own radius once its shape shows. 0 does not smear.
+	#Range: 0.0 ~ 0.2
+	snowStreakSeconds = 0.02
+	#Brightness of snowflakes as a factor on the fog's color. Above 1 they show against the fog.
+	#Range: 0.0 ~ 4.0
+	snowFlakeBrightness = 1.0
+	#Distance in blocks from the eye out to which snowflakes are drawn. Larger draws more flakes at the same share.
+	#Range: 8.0 ~ 32.0
+	snowNearRadius = 18.0
+	#Active cap on near falling and blowing snowflake slots inside the fixed 131072 buffers, snapped to multiples of 512. Smaller costs less GPU time.
+	#Range: 16384.0 ~ 131072.0
+	snowMaxFlakes = 98304.0
+	#Shrinks the snowflake box around the eye in discrete steps when fine cold snow or blizzards would exceed the flake limit, keeping near snow dense. Off keeps twice snowNearRadius.
+	snowAdaptiveBox = true
+	#Draws nested world-anchored snowfall shells beyond the near flake box so snow continues seamlessly across open terrain and outside distant openings.
+	snowFarField = true
+	#Number of nested far-field snowfall shells drawn beyond the near flake box, from 1 to 3. Fewer costs less GPU time and ends far snow closer to the eye.
+	#Range: 1.0 ~ 3.0
+	snowFarShells = 3.0
+	#Multiplier on each far-field shell's flake budget before density compensation. Smaller costs less GPU time.
+	#Range: 0.25 ~ 1.5
+	snowFarBudgetScale = 0.65
+	#Stops snowflakes at the blocks they hit. A stopped flake shows again only after it leaves the space around the eye. Off lets flakes fall through blocks.
+	snowCollision = true
+	#Seconds that a snowflake stopped by a block shows as a splat on it, fading over the second half. 0 leaves no splats.
+	#Range: 0.0 ~ 10.0
+	snowSplatSeconds = 1.5
+	#Holds falling snow out of the lee behind walls, buildings and ridges along the wind, and pulls flakes down into it. Ignores leaves and obstacles narrower than 3 blocks across the wind.
+	snowLee = true
+	#Extra downward slope added to the lee surface behind obstacles, in blocks dropped per block downwind, setting how quickly snow curls back down into a lee. 0 keeps straight flake paths.
+	#Range: 0.0 ~ 2.0
+	snowLeeFill = 0.15
+	#Height in blocks above the lee surface over which falling snow fades back in. 0 gives a sharp edge.
+	#Range: 0.0 ~ 16.0
+	snowLeeBand = 3.0
+	#Depth in blocks below a ravine or street's braking ceiling over which horizontal snowflake wind eases down smoothly. 0 brakes right at the ceiling.
+	#Range: 0.0 ~ 16.0
+	snowCavityBrakeLength = 2.0
+	#Blocks by which the circles that snowflakes trace grow below a ravine or street's braking ceiling, so braked flakes swirl instead of falling straight. 0 keeps the usual circles.
+	#Range: 0.0 ~ 4.0
+	snowCavitySwirl = 0.25
+	#Share of the wind that braking takes from snowflakes below a ravine or street's braking ceiling that pulls them down instead, so they fall faster there and fewer show in the air at once. 0 lets them fall at their own speed.
+	#Range: 0.0 ~ 1.0
+	snowCavityDowndraft = 0.5
+	#Scales how slowly snowflakes adjust to changing wind and gusts. 1 uses each crystal type's physical response time, and 0 turns inertia off.
+	#Range: 0.0 ~ 4.0
+	snowInertia = 1.0
+	#Strength of 3D swirling turbulence and gusts in falling snow, as a multiple of the flakes' mean horizontal drift. 0 turns turbulence off.
+	#Range: 0.0 ~ 3.0
+	snowTurbulence = 0.5
+	#Scale multiplier on the 64-block and 41-block 3D turbulence tiles, at least 1 so both tiles stay larger than the snowflake box.
+	#Range: 1.0 ~ 4.0
+	snowTurbulenceScale = 1.0
+	#Draws the fog of snow and blizzards with the calculated sky, thicker in valleys and thinner on hills, and as far at every render distance. Off keeps the older fog, which is a share of the render distance.
+	fogEnabled = true
+	#Distance in blocks at sea level at which terrain fades into the fog of snowfall, keeping 2% of its contrast. The fog thins above sea level and thickens below it, as fogHeightScale sets.
+	#Range: 8.0 ~ 2048.0
+	fogSnowVisibility = 300.0
+	#Distance in blocks at sea level at which terrain fades into the fog of a blizzard, keeping 2% of its contrast.
+	#Range: 4.0 ~ 2048.0
+	fogBlizzardVisibility = 80.0
+	#Height in blocks over which the fog of snow and blizzards thins by a factor of about 2.7 going up from sea level, and thickens by the same factor going down.
+	#Range: 16.0 ~ 1024.0
+	fogHeightScale = 128.0
+	#Share of a face that leaves let falling snow and its fog through, so fog thins under a canopy. 0 makes leaves as closed as stone, and 1 as open as air.
+	#Range: 0.0 ~ 1.0
+	fogLeafPorosity = 0.3
+	#Microseconds per frame spent reading blocks and finding where snow reaches, for the fog's shelter. More makes the fog settle sooner after a teleport and keep up in fast flight, at a cost in frame time.
+	#Range: 50.0 ~ 5000.0
+	fogFieldBudgetMicros = 500.0
+	#Microseconds per frame spent reading the block light of lamps for the light they give the fog, the snow, and diamond dust. More makes far lamps show sooner after a teleport and keep up in fast flight, at a cost in frame time.
+	#Range: 50.0 ~ 5000.0
+	lampFieldBudgetMicros = 500.0
+	#Distance in blocks over which the fog of snowfall thins going under cover, by a factor of about 2.7. Larger lets snow fog reach deeper under porches and canopies.
+	#Range: 0.25 ~ 4.3
+	fogSnowDecayLength = 1.5
+	#The same for a blizzard, whose wind drives the snow deeper under cover.
+	#Range: 0.25 ~ 4.3
+	fogBlizzardDecayLength = 4.0
+	#Distance in blocks around the eye within which the fog follows every block of shelter. Beyond it, the fog follows the height of the highest block of each column. More costs GPU time.
+	#Range: 12.0 ~ 40.0
+	fogFieldRadius = 28.0
+	#Pixels per side of the columns that the weather fog is walked in. Larger costs less GPU time and blurs the fog of thin shelters; smaller costs more. The fog of open air stays exact at every value.
+	#Range: 4.0 ~ 16.0
+	fogFroxelDivisor = 10.0
+	#Depth slices of the fog's grid from the eye out to fogFroxelRange, rounded to a multiple of 8. More keeps the fog's depth profile sharper through structures and costs a little GPU time.
+	#Range: 32.0 ~ 64.0
+	fogFroxelSlices = 32.0
+	#Distance in blocks out to which the fog's grid is walked. Beyond it the fog counts as open air, and cover that far away is ignored.
+	#Range: 64.0 ~ 512.0
+	fogFroxelRange = 160.0
+	#Share of the fog of snowfall that gathers into moving structures, with the rest spread thin as clear air between them. 0 draws fog of an even density, and the mean visibility is the same at every share.
+	#Range: 0.0 ~ 1.0
+	fogSnowStructureShare = 0.3
+	#The same for a blizzard.
+	#Range: 0.0 ~ 1.0
+	fogBlizzardStructureShare = 0.2
+	#Share of space that the fog structures fill. Smaller gives fewer and denser structures with more clear air between them.
+	#Range: 0.05 ~ 1.0
+	fogStructureCoverage = 0.25
+	#Spacing in blocks of the fog structures across the wind. Their wisps are about an eighth of this.
+	#Range: 16.0 ~ 512.0
+	fogStructureSize = 16.0
+	#How many times longer the fog structures are along the wind than across it.
+	#Range: 1.0 ~ 6.0
+	fogStructureStretch = 1.5
+	#How much a fine pattern eats the edges of the fog structures into wisps, near the eye only. 0 leaves smooth edges.
+	#Range: 0.0 ~ 0.9
+	fogStructureErosion = 0.5
+	#Distance in blocks out to which the fog shows structures. Beyond it the fog has its mean density. More costs GPU time.
+	#Range: 32.0 ~ 160.0
+	fogStructureRange = 80.0
+	#Wind speed in blocks per second at the wind level 100, which sets how fast the structures of the fog drift along with it.
+	#Range: 0.0 ~ 40.0
+	fogWindScale = 12.0
+	#Lowest fog density share deep inside a narrow open-sky ravine or walled cavity in windy weather, while falling snow still enters it. 1 turns cavity thinning off.
+	#Range: 0.0 ~ 1.0
+	fogCavityShare = 0.0
+	#Strength of the glow that lamps give the weather fog around them. 1 lights the fog as vanilla lights a white block at the same block light, and 0 turns the glow off.
+	#Range: 0.0 ~ 4.0
+	fogLampLight = 1.0
+	#Pixels per side of the pixels that the lamp glow of the weather fog is marched in. Larger costs less GPU time and softens the glow's edges at walls and trees.
+	#Range: 1.0 ~ 8.0
+	fogLampDivisor = 4.0
+	#Cascade cell stride of the lamp fog 3D DDA march, snapped to 1, 2, or 4. Larger costs less GPU time and softens close lamp glow transitions.
+	#Range: 1.0 ~ 4.0
+	fogLampStepCells = 4.0
+	#Draws the low drifting and blowing snow fog layer above open snow in strong wind. Off leaves only falling snow fog.
+	weatherBlowingEnabled = true
+	#Visibility in blocks right at the snow surface at full blowing snow, keeping 2% of its contrast. The layer thins quickly with height above the ground.
+	#Range: 4.0 ~ 512.0
+	weatherBlowingVisibility = 32.0
+	#Draws near-ground blowing snow grains while strong wind lifts snow off the ground. Off leaves only the blowing snow fog layer.
+	weatherBlowingGrains = true
+	#Draws calm humid valley fog from after sunset until after sunrise. Off turns fog days off.
+	fogDayEnabled = true
+	#Visibility in blocks inside a full fog day valley layer, keeping 2% of its contrast. Higher makes valley fog thinner.
+	#Range: 8.0 ~ 512.0
+	fogDayVisibility = 48.0
+	#Height in blocks above sea level where the valley fog layer ends. Hills above this height stay clear.
+	#Range: -32.0 ~ 128.0
+	fogDayTopAboveSea = 16.0
+
+[WeatherSound]
+	#Enables procedural spatial winter storm audio in the Overworld when Weather.windSounds is also enabled.
+	enabled = true
+	#Master gain multiplier for procedural weather sound, applied alongside Minecraft's Weather volume slider.
+	#Range: 0.0 ~ 2.0
+	masterGain = 1.0
+	#Gain multiplier for the 6-lobe octahedral broadband wind turbulence bed.
+	#Range: 0.0 ~ 2.0
+	bedGain = 1.0
+	#Gain multiplier for geometry-gated Aeolian edge howls and cavity draft moan.
+	#Range: 0.0 ~ 2.0
+	aeroGain = 1.0
+	#Gain multiplier for blowing and saltating snow grain hiss.
+	#Range: 0.0 ~ 2.0
+	snowHissGain = 1.0
+	#Gain multiplier for procedural conifer and leaf canopy wind rustle.
+	#Range: 0.0 ~ 2.0
+	foliageGain = 1.0
+	#Wet level multiplier for the 4-line Hadamard FDN interior and cave coloration.
+	#Range: 0.0 ~ 2.0
+	reverbWet = 1.0
+	#Gain multiplier for headwind ear buffeting when facing into exposed wind.
+	#Range: 0.0 ~ 2.0
+	buffetGain = 1.0
+	#Gain multiplier for the narrow-aperture mono spot emitter.
+	#Range: 0.0 ~ 2.0
+	spotGain = 1.0
+	#Forces the stereo fallback decoder even when OpenAL B-Format extensions are available.
+	forceStereoFallback = false
+
