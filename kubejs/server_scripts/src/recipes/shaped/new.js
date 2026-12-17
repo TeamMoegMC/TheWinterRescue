@@ -1602,6 +1602,17 @@ ServerEvents.recipes((event) => {
             }
         ],
         [
+            'frostedheart:labor_dispatch', [
+                "BAB",
+                "ACA",
+                "BAB"
+            ], {
+                A: "#minecraft:planks",
+                B: "minecraft:stone_bricks",
+                C: "frostedheart:wardrobe"
+            }
+        ],
+        [
             'frostedheart:warehouse', [
                 "BAB",
                 "ACA",
