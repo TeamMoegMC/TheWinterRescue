@@ -1613,6 +1613,49 @@ ServerEvents.recipes((event) => {
             }
         ],
         [
+            'frostedheart:town_pattern', [
+                " A ",
+                "ABA",
+                " A "
+            ], {
+                A: "#forge:rods/wooden",
+                B: "minecraft:paper"
+            }
+        ],
+        [
+            'frostedheart:pattern_workbench', [
+                "BAB",
+                "ACA",
+                "BAB"
+            ], {
+                A: "#minecraft:planks",
+                B: "minecraft:stone_bricks",
+                C: "frostedheart:town_pattern"
+            }
+        ],
+        [
+            'frostedheart:crafting_workshop', [
+                "BAB",
+                "ACA",
+                "BAB"
+            ], {
+                A: "#minecraft:planks",
+                B: "minecraft:stone_bricks",
+                C: "minecraft:crafting_table"
+            }
+        ],
+        [
+            'frostedheart:blacksmith', [
+                "BAB",
+                "ACA",
+                "BAB"
+            ], {
+                A: "#minecraft:planks",
+                B: "minecraft:stone_bricks",
+                C: "minecraft:furnace"
+            }
+        ],
+        [
             'frostedheart:mine', [
                 "BAB",
                 "ACA",
