@@ -623,6 +623,11 @@
 		}
 		{
 			dependencies: ["4600CF7553C26ED0"]
+			description: [
+				"{quest.twr.279DA3B6F5DE7753.description.1}"
+				"{quest.twr.279DA3B6F5DE7753.description.2}"
+				"{quest.twr.279DA3B6F5DE7753.description.3}"
+			]
 			id: "279DA3B6F5DE7753"
 			shape: "gear"
 			subtitle: "{quest.twr.279DA3B6F5DE7753.subtitle}"
@@ -662,6 +667,12 @@
 		}
 		{
 			dependencies: ["279DA3B6F5DE7753"]
+			description: [
+				"{quest.twr.1F94471C5310ECFA.description.1}"
+				"{quest.twr.1F94471C5310ECFA.description.2}"
+				"{quest.twr.1F94471C5310ECFA.description.3}"
+				"{quest.twr.1F94471C5310ECFA.description.4}"
+			]
 			id: "1F94471C5310ECFA"
 			rewards: [{
 				id: "48D32802764ED057"
@@ -803,7 +814,10 @@
 		}
 		{
 			dependencies: ["17F033FB5ACAACFB"]
-			description: ["{quest.twr.4845A9B7B7B2B4A5.description.1}"]
+			description: [
+				"{quest.twr.4845A9B7B7B2B4A5.description.2}"
+				"{quest.twr.4845A9B7B7B2B4A5.description.1}"
+			]
 			hide_until_deps_visible: false
 			id: "4845A9B7B7B2B4A5"
 			rewards: [{

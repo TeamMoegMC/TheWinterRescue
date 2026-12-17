@@ -1,0 +1,83 @@
+{
+  "title": "knowledge.the_winter_rescue.rose_quartz.project.title",
+  "body": "knowledge.the_winter_rescue.rose_quartz.project.body",
+  "icon": "create:polished_rose_quartz",
+  "results": [
+    "the_winter_rescue:redstone_miniaturization"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:rose_quartz",
+        "title": "knowledge.the_winter_rescue.rose_quartz.idea.title"
+      },
+      "millstone": {
+        "kind": "result",
+        "definition": "the_winter_rescue:powered_millstone_design",
+        "title": "knowledge.the_winter_rescue.powered_millstone_design.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "millstone"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "millstone"
+        ]
+      }
+    ]
+  },
+  "stages": [
+    {
+      "id": "compare",
+      "title": "knowledge.the_winter_rescue.rose_quartz.compare.title",
+      "method": "knowledge.the_winter_rescue.rose_quartz.compare.method",
+      "conclusion": "knowledge.the_winter_rescue.rose_quartz.compare.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "compare",
+            "title": "knowledge.the_winter_rescue.rose_quartz.compare.title",
+            "type": "experiment",
+            "duration": 200,
+            "materials": [
+              {
+                "item": "minecraft:redstone",
+                "count": 1
+              },
+              {
+                "item": "minecraft:quartz",
+                "count": 1
+              },
+              {
+                "item": "create:polished_rose_quartz",
+                "count": 1,
+                "return_on_complete": true
+              },
+              {
+                "tag": "create:sandpaper",
+                "count": 1,
+                "return_on_complete": true
+              }
+            ],
+            "space": {
+              "site": {
+                "size": 5,
+                "height": 5
+              },
+              "exposure": "enclosed"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

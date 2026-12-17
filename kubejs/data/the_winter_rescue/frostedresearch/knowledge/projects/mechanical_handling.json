@@ -1,0 +1,91 @@
+{
+  "title": "knowledge.the_winter_rescue.mechanical_handling.project.title",
+  "body": "knowledge.the_winter_rescue.mechanical_handling.project.body",
+  "icon": "create:deployer",
+  "results": [
+    "the_winter_rescue:deployer_design",
+    "the_winter_rescue:mechanical_arm_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:mechanical_handling",
+        "title": "knowledge.the_winter_rescue.mechanical_handling.idea.title"
+      },
+      "tube": {
+        "kind": "result",
+        "definition": "the_winter_rescue:electron_tube_design",
+        "title": "knowledge.the_winter_rescue.electron_tube_design.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "tube"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "tube"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "electron_tube",
+    "effects": {
+      "7f09f15f3749468c": "the_winter_rescue:deployer_design",
+      "41c6c03849954567": "the_winter_rescue:mechanical_arm_design"
+    },
+    "partial_idea": "the_winter_rescue:rose_quartz",
+    "import_only": true
+  },
+  "stages": [
+    {
+      "id": "assemble",
+      "title": "knowledge.the_winter_rescue.mechanical_handling.assemble.title",
+      "method": "knowledge.the_winter_rescue.mechanical_handling.assemble.method",
+      "conclusion": "knowledge.the_winter_rescue.mechanical_handling.assemble.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "assemble",
+            "title": "knowledge.the_winter_rescue.mechanical_handling.assemble.title",
+            "type": "experiment",
+            "duration": 200,
+            "materials": [
+              {
+                "item": "create:electron_tube",
+                "count": 1
+              },
+              {
+                "item": "create:andesite_casing",
+                "count": 1
+              },
+              {
+                "item": "create:brass_hand",
+                "count": 1
+              }
+            ],
+            "space": {
+              "site": {
+                "size": 5,
+                "height": 5
+              },
+              "exposure": "enclosed"
+            },
+            "result": {
+              "item": "create:deployer",
+              "count": 1
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "title": "knowledge.the_winter_rescue.redstone_miniaturization.title",
+  "body": "knowledge.the_winter_rescue.redstone_miniaturization.body",
+  "icon": "create:polished_rose_quartz",
+  "result": {
+    "type": "finding",
+    "id": "the_winter_rescue:redstone_miniaturization"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "title": "knowledge.the_winter_rescue.electron_tube.idea.title",
+  "body": "knowledge.the_winter_rescue.electron_tube.idea.body",
+  "icon": [
+    "create:polished_rose_quartz",
+    "minecraft:redstone_lamp"
+  ],
+  "projects": [
+    "the_winter_rescue:electron_tube"
+  ],
+  "hints": [
+    "knowledge.the_winter_rescue.electron_tube.idea.hint"
+  ],
+  "acquisition": {
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:redstone_miniaturization",
+        "title": "knowledge.the_winter_rescue.redstone_miniaturization.title"
+      }
+    ],
+    "chance": 1,
+    "triggers": [
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:redstone_miniaturization",
+          "title": "knowledge.the_winter_rescue.redstone_miniaturization.title"
+        }
+      }
+    ]
+  }
+}

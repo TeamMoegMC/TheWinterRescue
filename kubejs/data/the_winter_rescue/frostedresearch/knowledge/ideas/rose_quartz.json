@@ -1,0 +1,44 @@
+{
+  "title": "knowledge.the_winter_rescue.rose_quartz.idea.title",
+  "body": "knowledge.the_winter_rescue.rose_quartz.idea.body",
+  "icon": [
+    "minecraft:redstone",
+    "minecraft:quartz"
+  ],
+  "projects": [
+    "the_winter_rescue:rose_quartz"
+  ],
+  "hints": [
+    "knowledge.the_winter_rescue.rose_quartz.idea.hint"
+  ],
+  "acquisition": {
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:powered_millstone_design",
+        "title": "knowledge.the_winter_rescue.powered_millstone_design.title"
+      }
+    ],
+    "chance": 1,
+    "triggers": [
+      {
+        "event": "frostedresearch:item_obtained",
+        "subject": {
+          "kind": "observation",
+          "observation_type": "item",
+          "conditions": [
+            {
+              "field": "object",
+              "operator": "eq",
+              "value": {
+                "state": "known",
+                "type": "string",
+                "text": "create:polished_rose_quartz"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

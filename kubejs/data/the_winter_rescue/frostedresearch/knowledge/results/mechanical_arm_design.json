@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.mechanical_arm_design.title",
+  "body": "knowledge.the_winter_rescue.mechanical_arm_design.body",
+  "icon": "create:mechanical_arm",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:mechanical_arm_design",
+    "recipes": [
+      "create:crafting/kinetics/mechanical_arm"
+    ]
+  }
+}

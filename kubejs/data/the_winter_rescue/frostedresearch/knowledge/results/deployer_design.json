@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.deployer_design.title",
+  "body": "knowledge.the_winter_rescue.deployer_design.body",
+  "icon": "create:deployer",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:deployer_design",
+    "recipes": [
+      "create:crafting/kinetics/deployer"
+    ]
+  }
+}

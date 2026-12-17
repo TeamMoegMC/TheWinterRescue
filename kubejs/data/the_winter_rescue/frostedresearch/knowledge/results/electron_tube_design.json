@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.electron_tube_design.title",
+  "body": "knowledge.the_winter_rescue.electron_tube_design.body",
+  "icon": "create:electron_tube",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:electron_tube_design",
+    "recipes": [
+      "create:crafting/materials/electron_tube"
+    ]
+  }
+}

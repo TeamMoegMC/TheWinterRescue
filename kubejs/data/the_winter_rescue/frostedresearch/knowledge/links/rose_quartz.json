@@ -1,0 +1,83 @@
+{
+  "inputs": [
+    {
+      "name": "redstone",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "minecraft:redstone_wire"
+          }
+        }
+      ]
+    },
+    {
+      "name": "quartz",
+      "kind": "observation",
+      "observation_type": "item",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "minecraft:quartz"
+          }
+        }
+      ]
+    }
+  ],
+  "optional_knowledge": [
+    {
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "tag",
+          "tag": "the_winter_rescue:research/redstone_torches"
+        }
+      ],
+      "title": "block.minecraft.redstone_torch"
+    },
+    {
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "minecraft:repeater"
+          }
+        }
+      ],
+      "title": "block.minecraft.repeater"
+    },
+    {
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "minecraft:comparator"
+          }
+        }
+      ],
+      "title": "block.minecraft.comparator"
+    }
+  ],
+  "hints": [
+    "knowledge.the_winter_rescue.rose_quartz.link.hint1",
+    "knowledge.the_winter_rescue.rose_quartz.link.hint2"
+  ],
+  "output": "the_winter_rescue:rose_quartz"
+}

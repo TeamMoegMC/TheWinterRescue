@@ -1,0 +1,141 @@
+{
+  "title": "knowledge.the_winter_rescue.electron_tube.project.title",
+  "body": "knowledge.the_winter_rescue.electron_tube.project.body",
+  "icon": "create:electron_tube",
+  "results": [
+    "the_winter_rescue:electron_tube_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:electron_tube",
+        "title": "knowledge.the_winter_rescue.electron_tube.idea.title"
+      },
+      "miniaturization": {
+        "kind": "result",
+        "definition": "the_winter_rescue:redstone_miniaturization",
+        "title": "knowledge.the_winter_rescue.redstone_miniaturization.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "miniaturization"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "miniaturization"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "electron_tube",
+    "effects": {
+      "b57d5551a07844b1": "the_winter_rescue:electron_tube_design"
+    },
+    "partial_idea": "the_winter_rescue:rose_quartz"
+  },
+  "stages": [
+    {
+      "id": "circuits",
+      "title": "knowledge.the_winter_rescue.electron_tube.circuits.title",
+      "method": "knowledge.the_winter_rescue.electron_tube.circuits.method",
+      "conclusion": "knowledge.the_winter_rescue.electron_tube.circuits.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "circuits",
+            "title": "knowledge.the_winter_rescue.electron_tube.circuits.title",
+            "type": "observation",
+            "apparatus": {
+              "placements": [],
+              "steps": [
+                {
+                  "type": "redstone",
+                  "id": "circuits",
+                  "deadlines": [
+                    7,
+                    6,
+                    8
+                  ]
+                }
+              ]
+            },
+            "space": {
+              "site": {
+                "size": 9,
+                "height": 5
+              },
+              "researchers": {
+                "count": 1
+              }
+            },
+            "observation": {
+              "team_current_run": true,
+              "experiment": "frostedresearch:redstone",
+              "condition": {
+                "kind": "observation",
+                "observation_type": "block",
+                "conditions": [
+                  {
+                    "field": "object",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "minecraft:redstone_lamp"
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "assemble",
+      "title": "knowledge.the_winter_rescue.electron_tube.assemble.title",
+      "method": "knowledge.the_winter_rescue.electron_tube.assemble.method",
+      "conclusion": "knowledge.the_winter_rescue.electron_tube.assemble.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "assemble",
+            "title": "knowledge.the_winter_rescue.electron_tube.assemble.title",
+            "type": "experiment",
+            "duration": 200,
+            "materials": [
+              {
+                "item": "create:polished_rose_quartz",
+                "count": 1
+              },
+              {
+                "tag": "forge:plates/iron",
+                "count": 1
+              }
+            ],
+            "space": {
+              "site": {
+                "size": 5,
+                "height": 5
+              },
+              "exposure": "enclosed"
+            },
+            "result": {
+              "item": "create:electron_tube",
+              "count": 1
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
