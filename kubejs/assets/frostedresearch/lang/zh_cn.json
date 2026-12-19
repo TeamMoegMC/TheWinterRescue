@@ -145,7 +145,7 @@
   "knowledge.the_winter_rescue.earthen_smelter.observe.sand_rich": "观察沙偏多（1:3）的烧后样品",
   "knowledge.the_winter_rescue.earthen_smelter.observe.balanced": "观察均衡配比（2:2）的烧后样品",
   "knowledge.the_winter_rescue.earthen_smelter.trial.title": "试烧三种配比",
-  "knowledge.the_winter_rescue.earthen_smelter.trial.method": "将下面三种小炉分别放下，手持熔炉燃料右键逐件投入，累计达到四根木棍的燃烧值就会自动起烧，20秒后空手右键收取样品。按样品提示辨认配比，再逐一观察。",
+  "knowledge.the_winter_rescue.earthen_smelter.trial.method": "放置三种小炉，手持燃料右键各点一次。每座需四根木棍或等量的熔炉燃料，不足时可补充。试烧约 20 秒后，对准每座小炉按观察键或用放大镜观察。也可空手右键收取后观察试样。",
   "knowledge.the_winter_rescue.earthen_smelter.trial.clay_rich": "用3个黏土球和1个沙子，随身合成【未烧小炉（黏土:沙 3:1）】。",
   "knowledge.the_winter_rescue.earthen_smelter.trial.sand_rich": "用1个黏土球和3个沙子，随身合成【未烧小炉（黏土:沙 1:3）】。",
   "knowledge.the_winter_rescue.earthen_smelter.trial.balanced": "用2个黏土球和2个沙子，随身合成【未烧小炉（黏土:沙 2:2）】。",
