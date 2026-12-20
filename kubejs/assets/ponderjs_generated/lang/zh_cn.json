@@ -112,9 +112,16 @@
   "frostedheart.ponder.tag.town_ponder": "城镇管理",
   "frostedheart.ponder.tag.town_ponder.description": "城镇建筑、居民、仓储与生产",
   "kubejs.ponder.tower_steam_heat.header": "蒸汽输热实验",
-  "kubejs.ponder.tower_steam_heat.text_1": "面向实验台。在台前紧邻的一排留出七格，实验台对准中间一格。",
+  "kubejs.ponder.tower_steam_heat.text_1": "留出一排七格，用来搭建蒸汽管路。",
   "kubejs.ponder.tower_steam_heat.text_2": "左起放燃烧室和营火，上方分别放铸铁锅炉和试验换热管。加水、添燃料并点火。",
   "kubejs.ponder.tower_steam_heat.text_3": "用四根直管接到另一只换热管，在它上面放温度传感器。",
-  "kubejs.ponder.tower_steam_heat.text_4": "在实验台开始实验。先关阀测温，提示开阀后空手右击营火上方的换热管。",
-  "kubejs.ponder.tower_steam_heat.text_5": "温升达到 5℃ 并保持 10 秒即可。也能在主实验台授权研究员从镇仓领料，代做两次测温。"
+  "kubejs.ponder.tower_steam_heat.text_4": "用实验记录本右击营火上方的换热管。保持阀门关闭，等传感器测完五次。",
+  "kubejs.ponder.tower_steam_heat.text_5": "收到提示后，空手右击同一只换热管开阀。",
+  "kubejs.ponder.tower_steam_heat.text_6": "远端连续十次测得至少 5℃ 的温升，实验完成，阀门自动关闭。",
+  "kubejs.ponder.fluid_transport_trial.header": "试验流体运输",
+  "kubejs.ponder.fluid_transport_trial.text_1": "向供水木桶倒入一桶水，留一只空木桶接水。",
+  "kubejs.ponder.fluid_transport_trial.text_2": "在泵的两侧各接一根直管。泵上的箭头要指向接水木桶。",
+  "kubejs.ponder.fluid_transport_trial.text_3": "让小齿轮与动力泵啮合，再把手摇曲柄接到小齿轮的轴上。",
+  "kubejs.ponder.fluid_transport_trial.text_4": "用实验记录本先登记供水木桶，再登记接水木桶。",
+  "kubejs.ponder.fluid_transport_trial.text_5": "转动曲柄，直到实验记录本显示已送达 1,000 mB。"
 }

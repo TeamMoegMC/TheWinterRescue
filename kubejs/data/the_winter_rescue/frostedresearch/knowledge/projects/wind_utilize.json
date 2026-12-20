@@ -91,7 +91,9 @@
             ]
           },
           "method": "knowledge.the_winter_rescue.wind_utilize.assembly.method.theory",
-          "completion_recipes": ["the_winter_rescue:research/vawt_prototype_two_direct"]
+          "completion_recipes": [
+            "the_winter_rescue:research/vawt_direct_trial"
+          ]
         },
         {
           "id": "default"
@@ -159,9 +161,6 @@
           }
         }
       ],
-      "completion_recipes": [
-        "the_winter_rescue:research/vawt_prototype_two"
-      ],
       "variants": [
         {
           "id": "mechanical_design",
@@ -185,10 +184,10 @@
         {
           "requirement": {
             "type": "observation",
-            "id": "observe_turbine",
-            "title": "knowledge.the_winter_rescue.wind_utilize.observe_turbine.title",
+            "id": "test_improved",
+            "title": "knowledge.the_winter_rescue.wind_utilize.test_improved.title",
             "observation": {
-              "experiment": "the_winter_rescue:vawt_trial_two",
+              "experiment": "the_winter_rescue:vawt_trial_improved",
               "team_current_run": true,
               "condition": {
                 "kind": "observation",
@@ -207,6 +206,52 @@
               }
             }
           }
+        },
+        {
+          "requirement": {
+            "type": "observation",
+            "id": "test_direct",
+            "title": "knowledge.the_winter_rescue.wind_utilize.test_direct.title",
+            "observation": {
+              "experiment": "the_winter_rescue:vawt_trial_direct",
+              "team_current_run": true,
+              "condition": {
+                "kind": "observation",
+                "observation_type": "block",
+                "conditions": [
+                  {
+                    "field": "object",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "frostedheart:fabric_vawt"
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "id": "mechanical_design",
+          "when": {
+            "variants_all": {
+              "assembly": "mechanical_design"
+            }
+          },
+          "method": "knowledge.the_winter_rescue.wind_utilize.confirmation.method.theory",
+          "omit_tasks": [
+            "test_improved"
+          ]
+        },
+        {
+          "id": "default",
+          "omit_tasks": [
+            "test_direct"
+          ]
         }
       ]
     }

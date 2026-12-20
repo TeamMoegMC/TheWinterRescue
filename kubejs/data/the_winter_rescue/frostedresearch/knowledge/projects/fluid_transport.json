@@ -102,22 +102,18 @@
       "title": "knowledge.the_winter_rescue.fluid_transport.pump_assembly.title",
       "method": "knowledge.the_winter_rescue.fluid_transport.pump_assembly.method",
       "completion_recipes": [
-        "the_winter_rescue:research/prototype_pump"
+        "create:crafting/kinetics/mechanical_pump"
       ],
       "tasks": [
         {
           "requirement": {
-            "id": "assemble_prototype_pump",
+            "id": "assemble_mechanical_pump",
             "type": "experiment",
             "title": "knowledge.the_winter_rescue.fluid_transport.pump_assembly.title",
             "duration": 200,
             "materials": [
               {
-                "tag": "forge:plates/copper",
-                "count": 3
-              },
-              {
-                "tag": "forge:ingots/copper",
+                "item": "create:fluid_pipe",
                 "count": 1
               },
               {
@@ -126,7 +122,7 @@
               }
             ],
             "result": {
-              "item": "frostedresearch:prototype_pump"
+              "item": "create:mechanical_pump"
             },
             "space": {
               "site": {
@@ -167,11 +163,10 @@
                     0,
                     -1
                   ],
-                  "item": "frostedresearch:prototype_pump",
+                  "item": "create:mechanical_pump",
                   "state": {
-                    "Name": "frostedresearch:fluid_prototype",
+                    "Name": "create:mechanical_pump",
                     "Properties": {
-                      "pump": "true",
                       "facing": "east"
                     }
                   }
@@ -179,31 +174,88 @@
                 {
                   "role": "source",
                   "offset": [
-                    -1,
+                    -2,
                     0,
                     -1
                   ],
-                  "item": "frostedresearch:experiment_tank",
+                  "item": "charcoal_pit:barrel",
                   "state": {
-                    "Name": "frostedresearch:experiment_tank"
+                    "Name": "charcoal_pit:barrel"
                   }
                 },
                 {
                   "role": "receiver",
                   "offset": [
+                    2,
+                    0,
+                    -1
+                  ],
+                  "item": "charcoal_pit:barrel",
+                  "state": {
+                    "Name": "charcoal_pit:barrel"
+                  }
+                },
+                {
+                  "role": "input_pipe",
+                  "offset": [
+                    -1,
+                    0,
+                    -1
+                  ],
+                  "item": "create:fluid_pipe",
+                  "state": {
+                    "Name": "create:fluid_pipe",
+                    "Properties": {
+                      "west": "true",
+                      "east": "true",
+                      "north": "false",
+                      "south": "false",
+                      "up": "false",
+                      "down": "false",
+                      "waterlogged": "false"
+                    }
+                  }
+                },
+                {
+                  "role": "output_pipe",
+                  "offset": [
                     1,
                     0,
                     -1
                   ],
-                  "item": "frostedresearch:experiment_tank",
+                  "item": "create:fluid_pipe",
                   "state": {
-                    "Name": "frostedresearch:experiment_tank"
+                    "Name": "create:fluid_pipe",
+                    "Properties": {
+                      "west": "true",
+                      "east": "true",
+                      "north": "false",
+                      "south": "false",
+                      "up": "false",
+                      "down": "false",
+                      "waterlogged": "false"
+                    }
+                  }
+                },
+                {
+                  "role": "cog",
+                  "offset": [
+                    0,
+                    0,
+                    -2
+                  ],
+                  "item": "steampowered:bronze_cogwheel",
+                  "state": {
+                    "Name": "steampowered:bronze_cogwheel",
+                    "Properties": {
+                      "axis": "x"
+                    }
                   }
                 },
                 {
                   "role": "crank",
                   "offset": [
-                    0,
+                    1,
                     0,
                     -2
                   ],
@@ -211,7 +263,7 @@
                   "state": {
                     "Name": "create:hand_crank",
                     "Properties": {
-                      "facing": "north"
+                      "facing": "east"
                     }
                   }
                 }

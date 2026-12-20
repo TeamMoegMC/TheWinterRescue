@@ -1,19 +1,19 @@
 {
-  "id": "vawt_prototype_two",
+  "id": "vawt_direct_trial",
   "category": "tips.frostedheart.category.machine",
   "display": {
     "onceOnly": true,
     "displayTime": 14000,
     "displayItems": [
       {
-        "id": "frostedheart:vawt_prototype_two",
+        "id": "frostedheart:fabric_vawt",
         "Count": 1
       }
     ]
   },
   "contents": [
-    "tips.the_winter_rescue.vawt_prototype_two.title",
+    "tips.the_winter_rescue.vawt_direct_trial.title",
     "tips.the_winter_rescue.vawt_prototype.setup",
-    "tips.the_winter_rescue.vawt_prototype_two.result"
+    "tips.the_winter_rescue.vawt_direct_trial.result"
   ]
 }

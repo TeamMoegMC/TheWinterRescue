@@ -16,6 +16,9 @@
     }
   },
   "result": {
-    "item": "frostedheart:vawt_prototype_two"
+    "item": "frostedheart:fabric_vawt",
+    "nbt": {
+      "WindDirectTrial": true
+    }
   }
 }

@@ -1224,7 +1224,10 @@
 		}
 		{
 			dependencies: ["3E8F565DE61309B2"]
-			description: ["{tips.frostedheart.vawt.desc1}"]
+			description: [
+				"{tips.frostedheart.vawt.desc1}"
+				"{quest.twr.5D968D01427EC48A.wind_study}"
+			]
 			id: "5D968D01427EC48A"
 			rewards: [{
 				auto: "invisible"

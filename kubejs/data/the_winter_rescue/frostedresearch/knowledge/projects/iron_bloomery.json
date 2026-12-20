@@ -43,44 +43,6 @@
             "game": "frostedresearch:airflow"
           }
         }
-      ],
-      "completion_recipes": [
-        "the_winter_rescue:research/prototype_tuyere"
-      ]
-    },
-    {
-      "id": "trial",
-      "title": "knowledge.the_winter_rescue.iron_bloomery.trial.title",
-      "objective": "knowledge.the_winter_rescue.iron_bloomery.trial.objective",
-      "method": "knowledge.the_winter_rescue.iron_bloomery.trial.method",
-      "conclusion": "knowledge.the_winter_rescue.iron_bloomery.trial.conclusion",
-      "tasks": [
-        {
-          "requirement": {
-            "id": "observe_tuyere",
-            "type": "observation",
-            "title": "knowledge.the_winter_rescue.iron_bloomery.trial.task",
-            "observation": {
-              "experiment": "frostedresearch:tuyere_trial",
-              "team_current_run": true,
-              "condition": {
-                "kind": "observation",
-                "observation_type": "block",
-                "conditions": [
-                  {
-                    "field": "object",
-                    "operator": "eq",
-                    "value": {
-                      "state": "known",
-                      "type": "string",
-                      "text": "charcoal_pit:sandy_tuyere"
-                    }
-                  }
-                ]
-              }
-            }
-          }
-        }
       ]
     }
   ],
