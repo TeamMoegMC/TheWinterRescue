@@ -1,0 +1,29 @@
+{
+  "name": "{item.frostedheart.makeshift_knife}",
+  "category": "{scenario.twr.chapter}",
+  "team": true,
+  "ftb_quest": "14D7D98FC5264B03",
+  "participant_flag": "twr_guided",
+  "icon": "frostedheart:makeshift_knife",
+  "description": "{quest.twr.14D7D98FC5264B03.description.1}",
+  "visible_when": {"type": "quest_ready"},
+  "initial": "survival",
+  "stages": {
+    "survival": {
+      "triggers": [
+        {
+          "id": "complete",
+          "name": "{scenario.twr.knife}",
+          "condition": {"type": "quest_complete"}
+        },
+        {
+          "id": "narrate",
+          "visible": false,
+          "mode": "event",
+          "condition": {"type": "delay", "ticks": 1},
+          "script": "chapter1_act2#knife"
+        }
+      ]
+    }
+  }
+}

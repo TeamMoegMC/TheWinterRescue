@@ -1,0 +1,29 @@
+{
+  "name": "{quest.twr.7E3F0C805E2BBB9F.title}",
+  "category": "{scenario.twr.chapter}",
+  "team": true,
+  "ftb_quest": "7E3F0C805E2BBB9F",
+  "participant_flag": "twr_guided",
+  "icon": "stone_age:tree_stump",
+  "description": "{quest.twr.7E3F0C805E2BBB9F.description.1}",
+  "visible_when": {"type": "quest_ready"},
+  "initial": "survival",
+  "stages": {
+    "survival": {
+      "triggers": [
+        {
+          "id": "complete",
+          "name": "{scenario.twr.stump}",
+          "condition": {"type": "quest_complete"}
+        },
+        {
+          "id": "narrate",
+          "visible": false,
+          "mode": "event",
+          "condition": {"type": "delay", "ticks": 1},
+          "script": "chapter1_act2#stump"
+        }
+      ]
+    }
+  }
+}

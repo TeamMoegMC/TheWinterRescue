@@ -1,13 +1,19 @@
-
-@actTitle t="霜星迫降" st="完成剧情"
+*awakening
+@speed v=1
 @showTitle t="第一章 第一节" st="霜星迫降"
 @delay t=60
+@getCookie k=preloguePlayed
+@requestCookie
+@eval exp="returning = global.client.preloguePlayed || 0"
 
-@if exp="client.preloguePlayed"
+@if exp="returning"
+@hudDialog show=1
 @displayTip id="scenario_tip"
-是否跳过序章剧情？[r]
-[link l=*intitle][&e跳过&r][endlink][r]
-[link l=*beginprelogue][&e观看&r][endlink][r]
+@nowait
+是否观看序章剧情？按 \[T\] 打开聊天栏，点击选项。[r]
+[link l=*beginprelogue]&e观看序章&r[endlink][r]
+[link l=*intitle]&e跳过序章&r[endlink]
+@endnowait
 @wa
 @endif
 
@@ -15,23 +21,22 @@
 @er
 @setCookie k="preloguePlayed" exp="1"
 @sendCookie
-*begintext
+@fullScreenDialog show=1
 @mobEffect e="frostedheart:insulation" a=0 t=3600 hide=1
 @stopbgm
 头好疼，这是，哪里？我怎么会在这里？[l][er]
 这里是...飞船船舱，我是...[delay t=20]我是...[l][er]
 
-*tesst
+@save name=orbit
 @fullScreenDialog show=1
 @startLayer
-@FillRect n=bg clr=0xFFFFFF z=-999
+@FillRect n=bg clr=0xFFFFFFFF z=-999
 @showLayer t=20 trans=fadein
 @wr
 @bgm n="frostedheart:the_fall_of_arcana"
 @wtr
 
 @startLayer
-@FillRect n=bg clr=0xFFFFFF z=-999
 @TextLayer n=tl text="&0我是…&r" resize=72 x=916 y=540 clr=0xFF000000
 @showLayer t=20 trans=fadein
 
@@ -39,7 +44,7 @@
 @speed v=0.7
 @startLayer
 @freeLayer n=tl
-@showLayer t=20 trans=fadein
+@showLayer t=20 trans=fadeout
 @wtr
 
 @startLayer
@@ -55,10 +60,11 @@
 @er
 @startLayer
 @ImageLayer n=layer1 s=twr_scenario:2.jpg
-@showLayer t=20 trans=fadeout
+@showLayer t=20 trans=fadein
 @wr
 
 这颗曾经蔚蓝的行星上空环绕着哥伦比亚特[l]——我与其他百万人的住所。这是一座自给自足、规模睥睨其他空间站的太空城。[l]
+@wtr
 @startLayer
 @ImageLayer n=layer1 s=twr_scenario:3.jpg
 @FillRect n=overlay clr=0xFF000000 w=1024 x=1024
@@ -72,7 +78,7 @@
 @wr
 如今它只是少数人的港湾，冷漠地俯瞰着这片冰结的地狱，任由其上数十亿人的命运如风中残烛。[l]
 @startLayer
-@ImageLayer n=layer1 s=twr_scenario:4.jpg tw=1024 th=1024 uw=2048 uh=1170
+@ImageLayer n=layer1 s=twr_scenario:4.jpg
 @showLayer t=40 trans=left
 @wr
 @er
@@ -86,15 +92,16 @@
 @ImageLayer n=layer1 s=twr_scenario:5.jpg
 @FillRect n=overlay1 clr=0xFF000000 w=578
 @FillRect n=overlay2 clr=0xFF000000 w=734 x=1314
-@showLayer t=40 trans=fadeout
+@showLayer t=40 trans=fadein
 @wr
 
-这于我又是何等残酷。[wc]
+这于我又是何等残酷。[l]
+@wtr
 @startLayer
 @freeLayer n=overlay1
 @showLayer t=40 trans=overdown
 @wr
-我的所有至亲消逝在那场严寒中，[wc]
+我的所有至亲消逝在那场严寒中，[l]
 @startLayer
 @freeLayer n=overlay2
 @showLayer t=40 trans=overup
@@ -116,18 +123,20 @@
 @TextLayer n=tl text="何况希望还未消逝，" resize=36 y=558 x=772
 @showLayer t=20 trans=fadein
 @wtr
-@delay t=20 
+@delay t=20
 @startLayer
 @TextLayer n=tl text="何况希望还未消逝，虽然微茫。" resize=36 y=558 x=772
 @showLayer t=20 trans=fadein
 @wtr
-@delay t=40 
+@delay t=40
 
 @startLayer
 @freeLayer n=tl
-@showLayer t=20 trans=fadein
+@showLayer t=20 trans=fadeout
 @wtr
 *midhalf
+@fullScreenDialog show=1
+@speed v=0.7
 @startLayer
 @ImageLayer n=layer1 s=twr_scenario:6.jpg
 @showLayer t=80 trans=overup
@@ -136,56 +145,66 @@
 @startLayer
 @ImageLayer n=layer1 s=twr_scenario:7.jpg
 @FillRect n=overlay1 clr=0xFF000000 w=566
-@FillRect n=overlay2 clr=0xFF000000 x=1306 w=736
+@FillRect n=overlay2 clr=0xFF000000 x=1312 w=736
 @FillRect n=overlay3 clr=0xFF000000 x=566 w=746
-@showLayer t=20 trans=fadeout
+@showLayer t=20 trans=overdown
 @wr
 @er
-他们想要解决危机、[wc]
+他们想要解决危机、[l]
+@wtr
 @startLayer
 @freeLayer n=overlay1
 @showLayer t=20 trans=fadeout
 @wr
-找出一切的祸根。[wc]
+找出一切的祸根。[l]
+@wtr
 @startLayer
 @freeLayer n=overlay2
 @showLayer t=20 trans=fadeout
 @wr
-他们化悲恸为雄心离开；[wc]
+他们化悲恸为雄心离开；[l]
+@wtr
 @startLayer
 @freeLayer n=overlay3
 @showLayer t=20 trans=fadeout
 @wr
 可在留下来的我们之间，日久天长，雄心发酵成了绝望。[l]
+@wtr
 
 @startLayer
 @ImageLayer n=layer1 s=twr_scenario:8.jpg
-@FillRect n=overlay1 clr=0xFF000000       y=572 w=964  h=598
-@FillRect n=overlay2 clr=0xFF000000 x=964 y=572 w=1084 h=598
+@FillRect n=overlay1 clr=0xFF000000       y=572 w=964  h=580
+@FillRect n=overlay2 clr=0xFF000000 x=964 y=572 w=1084 h=580
 @FillRect n=overlay3 clr=0xFF000000 x=964 w=1084 h=572
-@showLayer t=40 trans=fadein
+@showLayer t=40 trans=overright
 @wr
 @er
-「奇迹」不是像我这样的科学家该相信的东西，[wc]
+「奇迹」不是像我这样的科学家该相信的东西，[l]
+@wtr
 @startLayer
 @freeLayer n=overlay1
 @showLayer t=20 trans=fadeout
 @wr
 但就是发生了，调制在区域气温的起伏消长上，[l]
+@wtr
 @startLayer
 @freeLayer n=overlay2
 @showLayer t=20 trans=fadeout
 @wr
-那是一串以摩斯电码编码的ASCII字符。[wc]
+那是一串以摩斯电码编码的ASCII字符。[l]
+@wtr
 @startLayer
 @freeLayer n=overlay3
 @showLayer t=20 trans=fadeout
 @wr
 不过是一个词而已，但世上只剩两个人知道。那是我的小名。[l]
+@wtr
 *half
+@fullScreenDialog show=1
+@speed v=0.7
 @startLayer
 @ImageLayer n=layer1 s=twr_scenario:9.jpg
-@showLayer t=60 trans=fadein
+@showLayer t=60 trans=overup
 @wr
 @er
 是她在叫我。为此我已等了二十年。[l]
@@ -231,119 +250,120 @@
 @fullScreenDialog show=0
 @stopbgm
 @speed v=1
-*endcutsence
+@end
+
+*diagnostics
+@hudDialog show=1
 @delay t=20
 [NoWait]：[EndNoWait]您终于醒来了。@p
 [NoWait]我：[EndNoWait]是谁？@p
 [NoWait]：[EndNoWait]我是您的嵌入式智能助手（IIA），检测到您刚刚遇到了坠机，是否要进行坠机检查表？@p
 [NoWait]我：[EndNoWait]执行@p
 *chk
+@hudDialog show=1
 [NoWait]IIA：[EndNoWait]推进器：[delay t=20][NoWait]&c无响应&r[EndNoWait]，导航：[delay t=20][NoWait]&c无响应&r[EndNoWait]
 ，反应堆：[delay t=20][NoWait]&c无响应&r[EndNoWait]，无线电：[delay t=20][NoWait]&c无响应&r[EndNoWait]，雷达：[delay t=20][NoWait]&e基本可用&r[EndNoWait].@p
-[link l=*sel1]&e[点击再次检查][endlink][r]
-[link l=*sel2]&c[点击弃船][endlink]
+[link l=*sel1]&e点击再次检查[endlink][r]
+[link l=*sel2]&c点击弃船[endlink]
 @displayTip id="scenario_tip_2"
 @wa
 *sel1
+@hudDialog show=1
 @p
 [NoWait]IIA：[EndNoWait]正在重新执行坠机检查表...@p
 @jump l=*chk
 *sel2
+@hudDialog show=1
 @p
-[NoWait]我：[EndNoWait]好吧，我们只能弃船了，把还能用的雷达拆下来吧，它应该能给我们提供一个天气预报。[l]好了，打开一下。[wc][setResearchAttribute k=has_forecast v=1]@p
-[NoWait]我：[EndNoWait]天气预报接通了，似乎3天后会有一次暴风雪，接下来我应该干嘛呢？@p
+[NoWait]我：[EndNoWait]好吧，我们只能弃船了，把还能用的雷达拆下来吧，它应该能给我们提供一个天气预报。[l]好了，打开一下。[l][setResearchAttribute k=has_forecast v=1]@p
+[NoWait]我：[EndNoWait]天气预报接通了，似乎快有暴风雪了，接下来我应该干嘛呢？@p
 [NoWait]IIA：[EndNoWait]建议：设法寻求救援。@p
 [NoWait]我：[EndNoWait]没人能够救我们了，我们只能自救了。@p
 *demotemperature
 @hudDialog show=1
-@startLayer
-@DrawLine name=l1 sx="@1024+(uiScale)*16;" sy="@1152-(uiScale)*83;" dx=1224 dy=700 w="@uiScale*2;" clr=0xffeeee00
-@DrawLine name=l2 sx=1224 sy=700 dx=1324 dy=700 w="@uiScale*2;" clr=0xffeeee00
-@TextLayer n=tl text="&e体感温度" x=1330 y=684 resize=32 shadow=1
-@DrawLine name=l3 sx=1094 sy="@20*uiScale;" dx=1224 dy=250 w="@uiScale*2;" clr=0xffeeee00
-@DrawLine name=l4 sx=1224 sy=250 dx=1324 dy=250 w="@uiScale*2;" clr=0xffeeee00
-@TextLayer n=t2 text="&e最近5天天气预报" x=1330 y=234 resize=32 shadow=1
-@DrawLine name=l5 sx="@920-140*uiScale;" sy="@20*uiScale;" dx=412 dy=250 w="@uiScale*2;" clr=0xffeeee00
-@DrawLine name=l6 sx=412 sy=250 dx=320 dy=250 w="@uiScale*2;" clr=0xffeeee00
-@TextLayer n=t3 text="&e当前气温" x=172 y=234 resize=32 shadow=1 
-@DrawLine name=l7 sx="@980-100*uiScale;" sy="@20*uiScale;" dx=412 dy=296 w="@uiScale*2;" clr=0xffeeee00
-@DrawLine name=l8 sx=412 sy=296 dx=320 dy=296 w="@uiScale*2;" clr=0xffeeee00
-@TextLayer n=t4 text="&e游戏天数" x=172 y=280 resize=32 shadow=1
-@showLayer trans=overright t=40
-@delay t=40
-[link l=*cla]&e[点击以继续]&r[endlink]
-@wa
+[NoWait]IIA：[EndNoWait]那就得赶在暴风雪前找到避风处。请看屏幕上方，左边显示当前气温，旁边的数字表示今天是第几天。@p
+[NoWait]IIA：[EndNoWait]右边是未来五天的天气预报。出发前，记得先看看风雪什么时候会来。@p
+[NoWait]我：[EndNoWait]这么冷，我这身宇航服还顶得住吗？@p
+[NoWait]IIA：[EndNoWait]看屏幕下方的圆球。它显示的是您的体感温度。衣服越保暖，同样的气温下您就越不容易感到冷。@p
 *cla
+@er
 @hudDialog show=0
-@p
+@end
+
+*supplies
+@hudDialog show=1
 [NoWait]我：[EndNoWait]离开之前，我来整理一下现有的物资和装备吧。[l]
 @r
 （正在检查飞船。）
 @delay t=40
+@r
+（按 \[O\] 打开任务日志，选中「霜星迫降」，点击「领取奖励」取回物资。）
 @p
 
-# skip tutorial if wanted
-@if exp="client.preloguePlayed"
-（是否跳过教程，直接领取初始物资？）[r]
-[link l=resources][&e跳过，我是老手。&r][endlink][r]
-[link l=heat_tutorial][&e继续，我是新手。（强烈建议观看教程！）&r][endlink][r]
+@mobEffect e="frostedheart:insulation" a=0 t=6000 hide=1
+@save name=packed
+@hudDialog show=1
+@if exp="returning"
+（要跳过装备教程吗？）[r]
+[link l=ending]&e跳过，我是老手。&r[endlink][r]
+[link l=heat_tutorial]&e继续，我是新手。（强烈建议观看教程！）&r[endlink][r]
 @wa
 @endif
 
 @label name=heat_tutorial
-@mobEffect e="frostedheart:insulation" a=0 t=6000 hide=1
+@hudDialog show=1
 @p
 [NoWait]我：[EndNoWait]身上的宇航服，虽然破损严重，但是电池还在工作，足以维持五分钟的温暖。[l]
 @r
-（按下 [E] 打开背包，您已获得「极温抗性」，五分钟内不受任何温度影响。）
+（按下 \[E\] 打开背包，您已获得「极温抗性」，五分钟内不受任何温度影响。）
 @r
-[link l=water_tutorial]&e[已了解，点击继续整理物资]&r[endlink]@wa
+[link l=water_tutorial]&e已了解，点击继续整理物资&r[endlink]@wa
 
 @label name=water_tutorial
-@giveItem i=frostedheart:iron_bottle n="{Damage:0,Fluid:{FluidName:\"frostedheart:purified_water\",Amount:1000}}"
+@hudDialog show=1
 @p
 [NoWait]我：[EndNoWait]水杯也找到了，里面的水很干净，但以后怎么办呢？[l]
 @r
-（「体感温度球」右侧的蓝色半球代表了您身体中的「水分」。）
+（体感温度球右侧的蓝色半球显示你体内剩余的水分。）
 @r
 （空手潜行右击水源可以喝脏水，不过可能会中毒。）
 @r
-[link l=nutrition_tutorial]&e[已了解，点击继续整理物资]&r[endlink]@wa
+[link l=nutrition_tutorial]&e已了解，点击继续整理物资&r[endlink]@wa
 
 @label name=nutrition_tutorial
-@giveItem i=frostedheart:military_rations c=16
+@hudDialog show=1
 @p
 [NoWait]我：[EndNoWait]空间站派发的「军用口粮」虽然不好吃，但是能维持我一段时间的健康。[l]
 @r
-（按 [E] 打开背包，将鼠标移至在食品上按 [N]，查看营养内容。）
+（按 \[E\] 打开背包，将鼠标移至在食品上按 \[N\]，查看营养内容。）
 @r
 @displayTip id="wheel_menu"
-（按下 [R] 打开轮盘，选择「健康信息」，查看营养水平。）
+（按下 \[R\] 打开轮盘，选择「健康信息」，查看营养水平。）
 @r
 （营养处于健康的范围内，就能避免疾病，获得正面增益。）
 @r
-[link l=clothing_tutorial]&e[完成后，点击继续整理物资]&r[endlink]@wa
+[link l=clothing_tutorial]&e继续查看衣物&r[endlink]@wa
 
 @label name=clothing_tutorial
-@giveItem i=frostedheart:rabbit_fur_gloves c=1
+@hudDialog show=1
 @p
 [NoWait]我：[EndNoWait]这双「兔毛手套」，是我的挚友临行前送给我的礼物。[l]
 @r
-（按下 [R] 打开轮盘，选择「穿戴衣物」，将「兔毛手套」穿在双手。）
+（按下 \[R\] 打开轮盘，选择「穿戴衣物」，将「兔毛手套」穿在双手。）
 @r
-[link l=clothing_properties]&e[完成后，点击继续]&r[endlink]@wa
+[link l=clothing_properties]&e查看衣物属性&r[endlink]@wa
 
 @label name=clothing_properties
+@hudDialog show=1
 @p
 （每个身体部位上，越靠外的衣物越能体现「流体隔离性」，在遇水和遇风时更具效果。）
 @r
 （反之，越靠内的衣物越能体现「保温系数」，您应该根据不同衣物属性合理搭配。）
 @r
-[link l=tools_tutorial]&e[已了解，点击继续整理物资]&r[endlink]@wa
+[link l=tools_tutorial]&e已了解，点击继续整理物资&r[endlink]@wa
 
 @label name=tools_tutorial
-@giveItem i=minecraft:iron_shovel
-@giveItem i=frostedheart:magnesium_nugget c=3
+@hudDialog show=1
 @p
 [NoWait]我：[EndNoWait]这只「消防锹」，在飞船角落也有多时了，没想到现在能派上用场。[l]
 @r
@@ -353,19 +373,19 @@
 @r
 （「镁粒」则能和燧石配合，双手生火。）
 @r
-[link l=ending]&e[进入雪原]&r[endlink]@wa
-
-@label name=resources
-@call s=prelogue_rewards
+[link l=ending]&e进入雪原&r[endlink]@wa
 
 @label name=ending
-@completequest q=4E2B2FEBD5031A2C
-
 @er
+@hudDialog show=0
+@end
+
+*departure
+@hudDialog show=1
 @showTitle t="第一章 第一节" st="已完成"
-@actTitle t="" st=""
-您可以查看任务书度过后续剧情，也可以跟随下一幕的引导。@p
+我推开了舱门。[r]按 O 打开任务日志。未领取的物资会留在「霜星迫降」里。队伍可以从日志里打开对应的任务书页面。[l]
+@er
+@hudDialog show=0
 @displayTip id="sensible_temperature"
-@s
-# @call s="quest:744D35762CD9BD26?call"
-@p
+@flag name=twr_landed
+@end

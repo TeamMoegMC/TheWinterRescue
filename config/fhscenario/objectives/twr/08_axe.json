@@ -1,0 +1,29 @@
+{
+  "name": "{item.frostedheart.makeshift_axe}",
+  "category": "{scenario.twr.chapter}",
+  "team": true,
+  "ftb_quest": "6B7D4F59C921C1FC",
+  "participant_flag": "twr_guided",
+  "icon": "frostedheart:makeshift_axe",
+  "description": "{quest.twr.6B7D4F59C921C1FC.description.1}",
+  "visible_when": {"type": "quest_ready"},
+  "initial": "survival",
+  "stages": {
+    "survival": {
+      "triggers": [
+        {
+          "id": "complete",
+          "name": "{scenario.twr.axe}",
+          "condition": {"type": "quest_complete"}
+        },
+        {
+          "id": "narrate",
+          "visible": false,
+          "mode": "event",
+          "condition": {"type": "delay", "ticks": 1},
+          "script": "chapter1_act2#axe"
+        }
+      ]
+    }
+  }
+}

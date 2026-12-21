@@ -1,0 +1,29 @@
+{
+  "name": "{item.frostedheart.makeshift_pickaxe}",
+  "category": "{scenario.twr.chapter}",
+  "team": true,
+  "ftb_quest": "45E2EF843333B846",
+  "participant_flag": "twr_guided",
+  "icon": "frostedheart:makeshift_pickaxe",
+  "description": "{quest.twr.45E2EF843333B846.description.1}",
+  "visible_when": {"type": "quest_ready"},
+  "initial": "survival",
+  "stages": {
+    "survival": {
+      "triggers": [
+        {
+          "id": "complete",
+          "name": "{scenario.twr.pickaxe}",
+          "condition": {"type": "quest_complete"}
+        },
+        {
+          "id": "narrate",
+          "visible": false,
+          "mode": "event",
+          "condition": {"type": "delay", "ticks": 1},
+          "script": "chapter1_act2#pickaxe"
+        }
+      ]
+    }
+  }
+}

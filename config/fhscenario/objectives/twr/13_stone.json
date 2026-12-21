@@ -1,0 +1,29 @@
+{
+  "name": "{quest.twr.4BD8236FEEBD7D3A.title}",
+  "category": "{scenario.twr.chapter}",
+  "team": true,
+  "ftb_quest": "4BD8236FEEBD7D3A",
+  "participant_flag": "twr_guided",
+  "icon": "minecraft:stone",
+  "description": "{quest.twr.4BD8236FEEBD7D3A.description.1} {quest.twr.4BD8236FEEBD7D3A.description.2}",
+  "visible_when": {"type": "quest_ready"},
+  "initial": "survival",
+  "stages": {
+    "survival": {
+      "triggers": [
+        {
+          "id": "complete",
+          "name": "{scenario.twr.stone}",
+          "condition": {"type": "quest_complete"}
+        },
+        {
+          "id": "narrate",
+          "visible": false,
+          "mode": "event",
+          "condition": {"type": "delay", "ticks": 1},
+          "script": "chapter1_act2#stone"
+        }
+      ]
+    }
+  }
+}

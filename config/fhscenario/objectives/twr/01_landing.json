@@ -1,0 +1,20 @@
+{
+  "name": "{scenario.twr.landing}",
+  "category": "{scenario.twr.chapter}",
+  "team": true,
+  "ftb_quest": "4E2B2FEBD5031A2C",
+  "icon": "minecraft:snowball",
+  "visible_when": {"type": "flag", "name": "twr_landed", "scope": "personal"},
+  "initial": "landed",
+  "stages": {
+    "landed": {
+      "triggers": [
+        {
+          "id": "landed",
+          "name": "{scenario.twr.landed}",
+          "condition": {"type": "flag", "name": "twr_landed", "scope": "personal"}
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "{block.minecraft.crafting_table}",
+  "category": "{scenario.twr.chapter}",
+  "team": true,
+  "ftb_quest": "03A553EBD453466A",
+  "participant_flag": "twr_guided",
+  "icon": "minecraft:crafting_table",
+  "description": "{quest.twr.03A553EBD453466A.description.1}",
+  "visible_when": {"type": "quest_ready"},
+  "fallback": "chapter1_act2#ending",
+  "initial": "survival",
+  "stages": {
+    "survival": {
+      "triggers": [
+        {
+          "id": "complete",
+          "name": "{scenario.twr.crafting}",
+          "condition": {"type": "quest_complete"},
+          "script": "chapter1_act2#ending"
+        },
+        {
+          "id": "narrate",
+          "visible": false,
+          "mode": "event",
+          "condition": {"type": "delay", "ticks": 1},
+          "script": "chapter1_act2#crafting"
+        }
+      ]
+    }
+  }
+}

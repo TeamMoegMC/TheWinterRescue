@@ -1,0 +1,29 @@
+{
+  "name": "{quest.twr.1837531DB19C9023.title}",
+  "category": "{scenario.twr.chapter}",
+  "team": true,
+  "ftb_quest": "1837531DB19C9023",
+  "participant_flag": "twr_guided",
+  "icon": "minecraft:cobblestone",
+  "description": "{quest.twr.1837531DB19C9023.description.1}",
+  "visible_when": {"type": "quest_ready"},
+  "initial": "survival",
+  "stages": {
+    "survival": {
+      "triggers": [
+        {
+          "id": "complete",
+          "name": "{scenario.twr.cobblestone}",
+          "condition": {"type": "quest_complete"}
+        },
+        {
+          "id": "narrate",
+          "visible": false,
+          "mode": "event",
+          "condition": {"type": "delay", "ticks": 1},
+          "script": "chapter1_act2#cobblestone"
+        }
+      ]
+    }
+  }
+}

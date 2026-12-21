@@ -1,0 +1,29 @@
+{
+  "name": "{block.minecraft.campfire}",
+  "category": "{scenario.twr.chapter}",
+  "team": true,
+  "ftb_quest": "20E34B234337C28A",
+  "participant_flag": "twr_guided",
+  "icon": "minecraft:campfire",
+  "description": "{quest.twr.20E34B234337C28A.description.1}",
+  "visible_when": {"type": "quest_ready"},
+  "initial": "survival",
+  "stages": {
+    "survival": {
+      "triggers": [
+        {
+          "id": "complete",
+          "name": "{scenario.twr.campfire}",
+          "condition": {"type": "quest_complete"}
+        },
+        {
+          "id": "narrate",
+          "visible": false,
+          "mode": "event",
+          "condition": {"type": "delay", "ticks": 1},
+          "script": "chapter1_act2#campfire"
+        }
+      ]
+    }
+  }
+}

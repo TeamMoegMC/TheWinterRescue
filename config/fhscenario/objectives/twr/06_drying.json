@@ -1,0 +1,29 @@
+{
+  "name": "{block.stone_age.drying_rack}",
+  "category": "{scenario.twr.chapter}",
+  "team": true,
+  "ftb_quest": "1D7F2824DAF3BB7B",
+  "participant_flag": "twr_guided",
+  "icon": "stone_age:drying_rack",
+  "description": "{quest.twr.1D7F2824DAF3BB7B.description.1}",
+  "visible_when": {"type": "quest_ready"},
+  "initial": "survival",
+  "stages": {
+    "survival": {
+      "triggers": [
+        {
+          "id": "complete",
+          "name": "{scenario.twr.drying}",
+          "condition": {"type": "quest_complete"}
+        },
+        {
+          "id": "narrate",
+          "visible": false,
+          "mode": "event",
+          "condition": {"type": "delay", "ticks": 1},
+          "script": "chapter1_act2#drying"
+        }
+      ]
+    }
+  }
+}
