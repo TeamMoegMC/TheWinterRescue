@@ -1,6 +1,10 @@
 console.info("[KUBEJS_THE_WINTER_RESCUE] TWR Fluids Registered!")
 
 StartupEvents.registry("fluid", (event) => {
+    event.create("vegetable_juice")
+        .thinTexture(0x82A83E)
+        .bucketColor(0x82A83E)
+
     event.create("nitric_acid")
         .thinTexture(0xE5DB9E)
         .bucketColor(0xE5DB9E)
