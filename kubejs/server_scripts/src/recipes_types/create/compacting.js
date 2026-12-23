@@ -89,8 +89,18 @@ ServerEvents.recipes((event) => {
         {
             output: "5x frostedheart:compressed_biscuits",
             input: [Fluid.of("immersiveengineering:plantoil", 100), "4x create:wheat_flour"]
+        },
+        {
+            output: "2x frostedheart:vegetable_biscuits",
+            input: [Fluid.of("kubejs:vegetable_juice", 200), "2x create:wheat_flour"]
+        },
+        {
+            output: "2x frostedheart:vegetable_biscuits",
+            input: [Fluid.of("kubejs:vegetable_juice", 200), "3x frostedheart:rye_flour"]
         }
     ]
+    create.compacting("frostedheart:dried_vegetable_bar", [Fluid.of("kubejs:vegetable_juice", 500)])
+        .id("the_winter_rescue:create/compacting/dried_vegetable_bar")
     items.forEach((item, index) => {
         create.compacting(item.output, item.input)
             .id(`the_winter_rescue:create/compacting/${index}`)
