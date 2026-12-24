@@ -47,6 +47,21 @@
   },
   "stages": [
     {
+      "id": "layout",
+      "title": "knowledge.the_winter_rescue.mechanical_handling.layout.title",
+      "method": "knowledge.the_winter_rescue.mechanical_handling.layout.method",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "fit_parts",
+            "type": "minigame",
+            "title": "knowledge.the_winter_rescue.mechanical_handling.layout.title",
+            "game": "frostedresearch:nesting_pack"
+          }
+        }
+      ]
+    },
+    {
       "id": "assemble",
       "title": "knowledge.the_winter_rescue.mechanical_handling.assemble.title",
       "method": "knowledge.the_winter_rescue.mechanical_handling.assemble.method",
