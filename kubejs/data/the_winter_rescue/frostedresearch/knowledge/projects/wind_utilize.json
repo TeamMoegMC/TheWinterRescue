@@ -104,6 +104,7 @@
       "id": "field_trial",
       "title": "knowledge.the_winter_rescue.wind_utilize.field_trial.title",
       "method": "knowledge.the_winter_rescue.wind_utilize.field_trial.method",
+      "conclusion": "knowledge.the_winter_rescue.wind_utilize.field_trial.conclusion",
       "tasks": [
         {
           "requirement": {

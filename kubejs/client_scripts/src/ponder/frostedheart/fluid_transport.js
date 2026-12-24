@@ -46,11 +46,11 @@ Ponder.registry(event => {
             scene.text(85, "Mesh a small cogwheel with the pump. Attach the crank to the cogwheel's axle.", [3.5, 1.7, 3.5]).attachKeyFrame()
             scene.idle(95)
 
-            scene.text(100, "With the Experiment Notebook, register the supply barrel first and the receiving barrel second.", [1.5, 1.7, 4.5]).attachKeyFrame()
-            scene.showControls(35, [1.5, 2, 4.5], "right").withItem("frostedresearch:experiment_notebook")
-            scene.idle(45)
-            scene.showControls(35, [5.5, 2, 4.5], "right").withItem("frostedresearch:experiment_notebook")
-            scene.idle(65)
+            scene.text(120, "Use the Experiment Notebook on the supply barrel, mechanical pump and receiving barrel in order.", [1.5, 1.7, 4.5]).attachKeyFrame()
+            for (const pos of [source, pump, receiver]) {
+                scene.showControls(32, [pos[0] + 0.5, 2, 4.5], "right").withItem("frostedresearch:experiment_notebook")
+                scene.idle(42)
+            }
 
             scene.text(100, "Turn the crank until the notebook records 1,000 mB delivered.", [4.5, 1.65, 3.5]).attachKeyFrame()
             scene.showControls(50, [4.5, 2, 3.5], "right")

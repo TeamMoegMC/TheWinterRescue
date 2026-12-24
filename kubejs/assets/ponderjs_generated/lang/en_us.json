@@ -114,13 +114,13 @@
   "kubejs.ponder.tower_steam_heat.text_1": "Leave seven blocks in a straight row for the steam line.",
   "kubejs.ponder.tower_steam_heat.text_2": "Supply the boiler with water. Fuel the burner and light the campfire under the first exchanger.",
   "kubejs.ponder.tower_steam_heat.text_3": "Connect four straight pipes to the second exchanger. Put the sensor on top.",
-  "kubejs.ponder.tower_steam_heat.text_4": "Use the Experiment Notebook on the exchanger over the campfire. Keep the valve shut while the sensor takes five readings.",
+  "kubejs.ponder.tower_steam_heat.text_4": "Use the Experiment Notebook on the exchanger above the campfire, then on the temperature sensor at the far end. Keep the valve shut for five readings.",
   "kubejs.ponder.tower_steam_heat.text_5": "When prompted, use the same exchanger with an empty hand to open the valve.",
   "kubejs.ponder.tower_steam_heat.text_6": "Keep the far end at least 5°C warmer for ten consecutive readings. The valve closes when the test finishes.",
   "kubejs.ponder.fluid_transport_trial.header": "Test fluid transport",
   "kubejs.ponder.fluid_transport_trial.text_1": "Put one bucket of water in the supply barrel. Leave the receiving barrel empty.",
   "kubejs.ponder.fluid_transport_trial.text_2": "Connect one straight pipe on each side. The arrow on the pump must point toward the receiving barrel.",
   "kubejs.ponder.fluid_transport_trial.text_3": "Mesh a small cogwheel with the pump. Attach the crank to the cogwheel's axle.",
-  "kubejs.ponder.fluid_transport_trial.text_4": "With the Experiment Notebook, register the supply barrel first and the receiving barrel second.",
+  "kubejs.ponder.fluid_transport_trial.text_4": "Use the Experiment Notebook on the supply barrel, mechanical pump and receiving barrel in order.",
   "kubejs.ponder.fluid_transport_trial.text_5": "Turn the crank until the notebook records 1,000 mB delivered."
 }
