@@ -5,13 +5,18 @@ ServerEvents.recipes(event => {
     }
     vegetables.delete("frostedheart:military_rations")
     vegetables.delete("frostedheart:dried_vegetables")
+    vegetables.delete("frostedheart:dried_vegetable_bar")
+    vegetables.delete("frostedheart:raw_lichen_powder")
+    vegetables.delete("frostedheart:roasted_lichen_powder")
+    vegetables.delete("frostedheart:roasted_raw_lichen_powder")
 
     vegetables.forEach(id => {
         const stack = Item.of(id)
         const food = stack.getFoodProperties(null)
         if (!food || food.getNutrition() <= 0) return
 
-        const nutrition = food.getNutrition()
+        const efficiency = id === "frostedheart:lichen_powder" ? 0.5 : 1
+        const nutrition = food.getNutrition() * efficiency
         const path = id.replace(":", "/")
         const fluid = "kubejs:vegetable_juice"
         event.custom({

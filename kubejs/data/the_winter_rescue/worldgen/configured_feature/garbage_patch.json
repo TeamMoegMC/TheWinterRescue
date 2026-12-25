@@ -1,0 +1,43 @@
+{
+  "type": "frostedheart:garbage_patch",
+  "config": {
+    "state_provider": {
+      "rules": [],
+      "fallback": {
+        "type": "minecraft:weighted_state_provider",
+        "entries": [
+          {
+            "data": {
+              "Name": "frostedheart:garbage_pile"
+            },
+            "weight": 8
+          },
+          {
+            "data": {
+              "Name": "frostedheart:scrap_wood_pile"
+            },
+            "weight": 1
+          },
+          {
+            "data": {
+              "Name": "frostedheart:scrap_metal_pile"
+            },
+            "weight": 1
+          }
+        ]
+      }
+    },
+    "target": {
+      "type": "minecraft:matching_block_tag",
+      "tag": "frostedheart:replaceable_with_snowy_stuff"
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 3,
+        "max_inclusive": 6
+      }
+    },
+    "half_height": 1
+  }
+}
