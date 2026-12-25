@@ -8,19 +8,22 @@
         "entries": [
           {
             "data": {
-              "Name": "frostedheart:garbage_pile"
+              "Name": "frostedheart:garbage_pile",
+              "Properties": { "snowy": "true" }
             },
             "weight": 8
           },
           {
             "data": {
-              "Name": "frostedheart:scrap_wood_pile"
+              "Name": "frostedheart:scrap_wood_pile",
+              "Properties": { "snowy": "true" }
             },
             "weight": 1
           },
           {
             "data": {
-              "Name": "frostedheart:scrap_metal_pile"
+              "Name": "frostedheart:scrap_metal_pile",
+              "Properties": { "snowy": "true" }
             },
             "weight": 1
           }
@@ -34,8 +37,8 @@
     "radius": {
       "type": "minecraft:uniform",
       "value": {
-        "min_inclusive": 3,
-        "max_inclusive": 6
+        "min_inclusive": 1,
+        "max_inclusive": 2
       }
     },
     "half_height": 2
