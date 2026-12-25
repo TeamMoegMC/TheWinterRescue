@@ -17,7 +17,7 @@
             },
             "target": {
               "type": "minecraft:matching_block_tag",
-              "tag": "frostedheart:replaceable_with_snowy_stuff"
+              "tag": "the_winter_rescue:replaceable/garbage_patch"
             },
             "radius": {
               "type": "minecraft:uniform",
@@ -26,7 +26,7 @@
                 "max_inclusive": 6
               }
             },
-            "half_height": 1
+            "half_height": 2
           }
         },
         "placement": []
@@ -46,7 +46,7 @@
             },
             "target": {
               "type": "minecraft:matching_block_tag",
-              "tag": "frostedheart:replaceable_with_snowy_stuff"
+              "tag": "the_winter_rescue:replaceable/garbage_patch"
             },
             "radius": {
               "type": "minecraft:uniform",
@@ -55,7 +55,7 @@
                 "max_inclusive": 6
               }
             },
-            "half_height": 1
+            "half_height": 2
           }
         },
         "placement": []
