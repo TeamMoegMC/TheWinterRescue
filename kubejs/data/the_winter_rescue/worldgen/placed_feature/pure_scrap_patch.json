@@ -1,0 +1,19 @@
+{
+  "feature": "the_winter_rescue:pure_scrap_patch",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 400
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "OCEAN_FLOOR"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

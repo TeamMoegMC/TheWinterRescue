@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "#frostedheart:replaceable_with_snowy_stuff",
+    "#minecraft:base_stone_overworld",
+    "minecraft:calcite",
+    "minecraft:basalt",
+    "minecraft:smooth_basalt",
+    "minecraft:blackstone",
+    "minecraft:sandstone",
+    "minecraft:red_sandstone",
+    "minecraft:packed_ice",
+    "minecraft:blue_ice",
+    "frostedheart:firm_ice",
+    "minecraft:moss_block",
+    {
+      "id": "create:limestone",
+      "required": false
+    }
+  ]
+}
