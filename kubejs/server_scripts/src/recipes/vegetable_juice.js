@@ -1,22 +1,14 @@
 ServerEvents.recipes(event => {
-    const vegetables = new Set(["minecraft:carrot", "minecraft:potato", "minecraft:beetroot"])
-    for (const tag of ["#forge:vegetables", "#caupona:vegetables"]) {
-        Ingredient.of(tag).getItemIds().forEach(id => vegetables.add(String(id)))
-    }
-    vegetables.delete("frostedheart:military_rations")
-    vegetables.delete("frostedheart:dried_vegetables")
-    vegetables.delete("frostedheart:dried_vegetable_bar")
-    vegetables.delete("frostedheart:raw_lichen_powder")
-    vegetables.delete("frostedheart:roasted_lichen_powder")
-    vegetables.delete("frostedheart:roasted_raw_lichen_powder")
+    // Only the raw item is an input. The second argument can override nutrition or specify a cooked item.
+    function addJuice(id, nutritionSource, efficiency) {
+        let nutrition = nutritionSource
+        if (typeof nutritionSource !== "number") {
+            const food = Item.of(nutritionSource || id).getFoodProperties(null)
+            if (!food || food.getNutrition() <= 0) return
 
-    vegetables.forEach(id => {
-        const stack = Item.of(id)
-        const food = stack.getFoodProperties(null)
-        if (!food || food.getNutrition() <= 0) return
-
-        const efficiency = id === "frostedheart:lichen_powder" ? 0.5 : 1
-        const nutrition = food.getNutrition() * efficiency
+            nutrition = food.getNutrition()
+        }
+        nutrition *= efficiency || 1
         const path = id.replace(":", "/")
         const fluid = "kubejs:vegetable_juice"
         event.custom({
@@ -30,5 +22,12 @@ ServerEvents.recipes(event => {
             fluid: { fluid: fluid, amount: nutrition * 50 },
             energy: 12800
         }).id(`the_winter_rescue:squeezer/vegetable_juice/${path}`)
-    })
+    }
+
+    addJuice("minecraft:potato", "minecraft:baked_potato")
+    addJuice("minecraft:carrot", 5)
+    addJuice("minecraft:beetroot", 4)
+    addJuice("frostedheart:white_turnip_block", 4)
+    addJuice("caupona:fresh_wolfberry_leaves")
+    addJuice("frostedheart:lichen_powder", "frostedheart:roasted_lichen_powder", 0.5)
 })

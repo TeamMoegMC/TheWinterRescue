@@ -1,17 +1,20 @@
 ServerEvents.recipes(event => {
     const powder = "frostedheart:raw_lichen_powder"
     const materials = [
-        ["moss_block", "2x " + powder],
-        ["moss_carpet", powder],
-        ["glow_lichen", powder]
+        ["moss_block", 2],
+        ["moss_carpet", 1],
+        ["glow_lichen", 1]
     ]
-    materials.forEach(([name, output]) => {
+    materials.forEach(([name, count]) => {
         const input = "minecraft:" + name
-        event.recipes.create.milling([output], input)
+        event.recipes.create.milling([Item.of(powder, count)], input)
             .id("the_winter_rescue:create/milling/lichen_powder_from_" + name)
-        event.recipes.stone_age.millstone(output, input, powder)
-            .secondChance(0)
-            .activateCount(1)
+        event.custom({
+            type: "stone_age:millstone",
+            ingredient: { item: input },
+            result: { item: powder, count: count },
+            activateCount: 1
+        })
             .id("the_winter_rescue:stone_age/millstone/lichen_powder_from_" + name)
     })
 
