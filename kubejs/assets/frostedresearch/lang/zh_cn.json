@@ -544,7 +544,7 @@
   "knowledge.the_winter_rescue.generator_t2.prepare": "准备换热管",
   "knowledge.the_winter_rescue.generator_t2.prepare.method": "用殷钢板、铜板和流体管道做一对试验换热管。对换热管进行思索查看搭法。",
   "knowledge.the_winter_rescue.generator_t2.transfer": "蒸汽输热",
-  "knowledge.the_winter_rescue.generator_t2.transfer.method": "对试验换热管进行思索查看布局。用实验记录本先登记营火上方的换热管，再登记远端换热管上方的温度传感器，按提示测温。",
+  "knowledge.the_winter_rescue.generator_t2.transfer.method": "对试验换热管进行思索查看布局。用实验记录本先登记营火上方的换热管，再登记远端换热管上方的气温计，按提示测温。",
   "knowledge.the_winter_rescue.generator_t2.measure": "比较通汽前后的温度",
   "knowledge.the_winter_rescue.generator_t2.transfer.conclusion": "打开阀门后，远处的温度升高了。蒸汽沿管道流动，在另一端放热。",
   "knowledge.the_winter_rescue.generator_t2.layout": "方块拼图",

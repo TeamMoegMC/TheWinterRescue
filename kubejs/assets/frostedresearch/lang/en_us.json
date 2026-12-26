@@ -544,7 +544,7 @@
   "knowledge.the_winter_rescue.generator_t2.prepare": "Prepare the fittings",
   "knowledge.the_winter_rescue.generator_t2.prepare.method": "Make a pair of trial heat exchangers from invar sheets, copper sheets and a fluid pipe. Ponder a trial heat exchanger for the layout.",
   "knowledge.the_winter_rescue.generator_t2.transfer": "Carry heat with steam",
-  "knowledge.the_winter_rescue.generator_t2.transfer.method": "Ponder a trial heat exchanger for the layout. Use the Experiment Notebook on the exchanger above the campfire, then on the temperature sensor atop the far exchanger. Follow the prompts.",
+  "knowledge.the_winter_rescue.generator_t2.transfer.method": "Ponder a trial heat exchanger for the layout. Use the Experiment Notebook on the exchanger above the campfire, then on the air thermometer atop the far exchanger. Follow the prompts.",
   "knowledge.the_winter_rescue.generator_t2.measure": "Compare temperatures before and after admitting steam",
   "knowledge.the_winter_rescue.generator_t2.transfer.conclusion": "The far end warmed up when the valve opened. Steam carried heat along the line.",
   "knowledge.the_winter_rescue.generator_t2.layout": "Fitting the pieces",
