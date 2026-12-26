@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#the_winter_rescue:has_feature/clay_lowland",
+  "features": [
+    "the_winter_rescue:clay_permafrost_patch_lowland"
+  ],
+  "step": "underground_ores"
+}
