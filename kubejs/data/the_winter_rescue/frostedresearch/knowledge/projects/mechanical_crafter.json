@@ -1,0 +1,141 @@
+{
+  "title": "knowledge.the_winter_rescue.mechanical_crafter.project.title",
+  "body": "knowledge.the_winter_rescue.mechanical_crafter.project.body",
+  "icon": "create:mechanical_crafter",
+  "results": [
+    "the_winter_rescue:mechanical_crafter_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:mechanical_crafter",
+        "title": "knowledge.the_winter_rescue.mechanical_crafter.idea.title"
+      },
+      "tube": {
+        "kind": "result",
+        "definition": "the_winter_rescue:electron_tube_design",
+        "title": "knowledge.the_winter_rescue.electron_tube_design.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "tube"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "tube"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "mechanical_crafter",
+    "effects": {
+      "b9e9e9c71b7d416e": "the_winter_rescue:mechanical_crafter_design"
+    },
+    "partial_idea": "the_winter_rescue:mechanical_crafter"
+  },
+  "stages": [
+    {
+      "id": "layout",
+      "title": "knowledge.the_winter_rescue.mechanical_crafter.layout.title",
+      "method": "knowledge.the_winter_rescue.mechanical_crafter.layout.method",
+      "tasks": [
+        {
+          "requirement": {
+            "title": "knowledge.the_winter_rescue.mechanical_crafter.layout.title",
+            "id": "route",
+            "type": "minigame",
+            "game": "frostedresearch:foldline",
+            "level": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "assembly",
+      "title": "knowledge.the_winter_rescue.mechanical_crafter.assembly.title",
+      "method": "knowledge.the_winter_rescue.mechanical_crafter.assembly.method",
+      "completion_recipes": [
+        "create:crafting/kinetics/mechanical_crafter"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.mechanical_crafter.assembly.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "title": "knowledge.the_winter_rescue.mechanical_crafter.assembly.title",
+            "id": "assemble",
+            "type": "experiment",
+            "duration": 200,
+            "materials": [
+              {
+                "item": "create:electron_tube",
+                "count": 1
+              },
+              {
+                "item": "create:brass_casing",
+                "count": 1
+              },
+              {
+                "item": "minecraft:crafting_table",
+                "count": 1
+              }
+            ],
+            "space": {
+              "site": {
+                "size": 5,
+                "height": 5
+              },
+              "exposure": "enclosed"
+            },
+            "result": {
+              "item": "create:mechanical_crafter",
+              "count": 3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "knowledge.the_winter_rescue.mechanical_crafter.trial.title",
+      "method": "knowledge.the_winter_rescue.mechanical_crafter.trial.method",
+      "conclusion": "knowledge.the_winter_rescue.mechanical_crafter.trial.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "title": "knowledge.the_winter_rescue.mechanical_crafter.trial.title",
+            "id": "craft_shaft",
+            "type": "observation",
+            "observation": {
+              "team_current_run": true,
+              "experiment": "frostedresearch:mechanical_crafter_shaft",
+              "condition": {
+                "kind": "observation",
+                "observation_type": "item",
+                "conditions": [
+                  {
+                    "field": "object",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "create:shaft"
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

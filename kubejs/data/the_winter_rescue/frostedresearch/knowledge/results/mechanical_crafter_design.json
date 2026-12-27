@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.mechanical_crafter_design.title",
+  "body": "knowledge.the_winter_rescue.mechanical_crafter_design.body",
+  "icon": "create:mechanical_crafter",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:mechanical_crafter_design",
+    "recipes": [
+      "create:crafting/kinetics/mechanical_crafter"
+    ]
+  }
+}

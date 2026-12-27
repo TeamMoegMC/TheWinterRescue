@@ -1,0 +1,40 @@
+{
+  "inputs": [
+    {
+      "name": "workbench",
+      "kind": "observation",
+      "observation_type": "block",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "minecraft:crafting_table"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.mechanical_crafter.workbench"
+    },
+    {
+      "name": "gear",
+      "kind": "result",
+      "definition": "the_winter_rescue:bronze_cogwheel_design",
+      "title": "knowledge.the_winter_rescue.transmission_machinery.result.cogwheel_design.title"
+    },
+    {
+      "name": "tube",
+      "kind": "result",
+      "definition": "the_winter_rescue:electron_tube_design",
+      "title": "knowledge.the_winter_rescue.electron_tube_design.title"
+    }
+  ],
+  "optional_knowledge": [],
+  "hints": [
+    "knowledge.the_winter_rescue.mechanical_crafter.link.hint1",
+    "knowledge.the_winter_rescue.mechanical_crafter.link.hint2",
+    "knowledge.the_winter_rescue.mechanical_crafter.link.hint3"
+  ],
+  "output": "the_winter_rescue:mechanical_crafter"
+}
