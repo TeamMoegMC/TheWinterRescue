@@ -3,7 +3,7 @@
 	default_quest_shape: ""
 	filename: "a_day_of_farmer"
 	group: "7668DAE31E3EF623"
-	icon: "frostedheart:random_seeds"
+	icon: "frostedheart:frozen_seeds"
 	id: "40708938F7AB8302"
 	order_index: 3
 	quest_links: [

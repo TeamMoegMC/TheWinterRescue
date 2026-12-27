@@ -1602,6 +1602,17 @@ ServerEvents.recipes((event) => {
             }
         ],
         [
+            'frostedheart:labor_dispatch', [
+                "BAB",
+                "ACA",
+                "BAB"
+            ], {
+                A: "#minecraft:planks",
+                B: "minecraft:stone_bricks",
+                C: "frostedheart:wardrobe"
+            }
+        ],
+        [
             'frostedheart:warehouse', [
                 "BAB",
                 "ACA",
@@ -1610,6 +1621,49 @@ ServerEvents.recipes((event) => {
                 A: "#minecraft:planks",
                 B: "minecraft:stone_bricks",
                 C: "#forge:chests/wooden"
+            }
+        ],
+        [
+            'frostedheart:town_pattern', [
+                " A ",
+                "ABA",
+                " A "
+            ], {
+                A: "#forge:rods/wooden",
+                B: "minecraft:paper"
+            }
+        ],
+        [
+            'frostedheart:pattern_workbench', [
+                "BAB",
+                "ACA",
+                "BAB"
+            ], {
+                A: "#minecraft:planks",
+                B: "minecraft:stone_bricks",
+                C: "frostedheart:town_pattern"
+            }
+        ],
+        [
+            'frostedheart:crafting_workshop', [
+                "BAB",
+                "ACA",
+                "BAB"
+            ], {
+                A: "#minecraft:planks",
+                B: "minecraft:stone_bricks",
+                C: "minecraft:crafting_table"
+            }
+        ],
+        [
+            'frostedheart:blacksmith', [
+                "BAB",
+                "ACA",
+                "BAB"
+            ], {
+                A: "#minecraft:planks",
+                B: "minecraft:stone_bricks",
+                C: "minecraft:furnace"
             }
         ],
         [
@@ -1800,6 +1854,60 @@ ServerEvents.recipes((event) => {
                 A: "create:andesite_casing",
                 B: "supplementaries:rope",
                 C: "#forge:plates/iron"
+            }
+        ],
+        [
+            "frostedheart:iron_room_stove", [
+                "AAA",
+                "ABA",
+                "CCC"
+            ], {
+                A: "#forge:plates/cast_iron",
+                B: "minecraft:furnace",
+                C: "minecraft:bricks"
+            }
+        ],
+        [
+            "frostedheart:stratadrill", [
+                " BB",
+                "AAC",
+                " BD"
+            ], {
+                A: "#forge:ingots/iron",
+                B: "#forge:plates/iron",
+                C: "steampowered:bronze_steam_engine",
+                D: "create:fluid_pipe"
+            }
+        ],
+        [
+            "frostedheart:requester_chest", [
+                " R ",
+                "WCW"
+            ], {
+                W: "#forge:wires/copper",
+                C: "#forge:chests/wooden",
+                R: "minecraft:redstone"
+            }
+        ],
+        [
+            "frostedheart:supplier_chest", [
+                "WCW",
+                " R "
+            ], {
+                W: "#forge:wires/copper",
+                C: "#forge:chests/wooden",
+                R: "minecraft:redstone"
+            }
+        ],
+        [
+            "frostedheart:storage_chest", [
+                " W ",
+                "RC ",
+                " W "
+            ], {
+                W: "#forge:wires/copper",
+                C: "#forge:chests/wooden",
+                R: "minecraft:redstone"
             }
         ],
     ]

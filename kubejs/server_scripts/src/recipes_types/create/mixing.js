@@ -149,6 +149,10 @@ ServerEvents.recipes((event) => {
     ]
     let heated = [
         {
+            output: ["frostedheart:saltpeter_dust"],
+            input: ["4x frostedheart:saltpeter_soil", Fluid.of("minecraft:water", 100)]
+        },
+        {
             output: [Fluid.of("frostedheart:sulfuric_acid", 1000)],
             input: ["#forge:dusts/sulfur", Fluid.of("minecraft:water", 1000)]
         },
