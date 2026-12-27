@@ -1,6 +1,8 @@
 ServerEvents.recipes((event) => {
     let {minecraft} = event.recipes
     minecraft.smoking(Item.of('frostedheart:wooden_cup_drink', '{Fluid:{FluidName:"caupona:nail_soup",Amount:250}}'), Item.of('frostedheart:wooden_cup_drink', '{Fluid:{FluidName:"minecraft:water",Amount:250}}').weakNBT())
+    // Snow takes twice as long as water (default 100)
+    minecraft.smoking(Item.of('frostedheart:wooden_cup_drink', '{Fluid:{FluidName:"caupona:nail_soup",Amount:250}}'), Item.of('frostedheart:wooden_cup_drink', '{Fluid:{FluidName:"frostedheart:snow",Amount:250}}').weakNBT()).cookingTime(200)
     minecraft.smoking('frostedheart:rye_bread', 'frostedheart:raw_rye_bread')
     minecraft.smoking('frostedheart:black_bread', 'kubejs:sawdust_rye_dough')
     minecraft.smoking('frostedheart:cooked_whale_meat', 'frostedheart:raw_whale_meat')
