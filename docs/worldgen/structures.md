@@ -1,7 +1,7 @@
 # 1.20 建筑结构与遗迹生成
 
 - 状态：已核对结构配置和模板引用。Forge GameTest 已验证中继站和两种废弃灯塔的金属板放置，未实测完整整合包自然生成。
-- 最后核对：2026-12-26 核对起始池和锈蚀金属板。其余配置沿用 2026-11-14 的 TWR `826284a7` 和 FH `4853812fa` 基线。
+- 最后核对：2026-12-26 核对起始池、锈蚀金属板，以及雪屋和中继站的频率。其余配置沿用 2026-11-14 的 TWR `826284a7` 和 FH `4853812fa` 基线。
 - 范围：TWR 自定义自然结构、原版结构覆盖及其与模组资源的关系，不是城镇建筑房间判定或玩家多方块搭建说明。
 - 锚点：`worldgen/structure`、`structure_set`、`template_pool`、`tags/worldgen/biome/has_structure`、`structures/*.nbt`。
 
@@ -21,9 +21,15 @@
 | beach/whale | 64 / 32 | 830331279 | #the_winter_rescue:has_structure/whale | -1 | none |
 | wood/wood | 32 / 8 | 450026132 | #the_winter_rescue:has_structure/wood | 0 | beard_box |
 | stone/stone | 32 / 8 | 771843370 | #the_winter_rescue:has_structure/stone | 0 | beard_box |
-| snow_rooms/snow_rooms | 32 / 8 | 830331279 | #the_winter_rescue:has_structure/snow_rooms | 0 | none |
+| snow_rooms/snow_rooms | 32 / 8，与原版 igloo 共用 | 14357618 | #the_winter_rescue:has_structure/snow_rooms | 0 | none |
 | observatory | 10 / 8 | 92019 | the_winter_rescue:nature/slabback_massif | -1 | beard_thin |
-| wireless_power_relay_station | 48 / 32 | 92020 | #the_winter_rescue:has_structure/snow_rooms | -4 | none |
+| wireless_power_relay_station | 68 / 16 | 92020 | #the_winter_rescue:has_structure/snow_rooms | -4 | none |
+
+雪屋没有单独的结构集。它和原版 `minecraft:igloo` 一起放在覆盖后的 [minecraft:igloos](../../kubejs/data/minecraft/worldgen/structure_set/igloos.json) 里，权重各 1，每格最多生成其中一种。
+
+spacing 与 separation 的差是候选点在每格内的随机范围。差值小时候选点集中在格子一角，世界原点附近每次都会有一座。中继站原为 48 / 32，不计群系时离原点 400 格内必有一座，改为 68 / 16 后约为 27%。
+
+`slabback_massif` 不在当前 `world_preset/normal.json` 的群系源里，观测站不会自然生成。
 
 所有结构集使用 `minecraft:random_spread`，单条结构权重为 1。spacing 是候选分布网格参数，不表示每隔相同方块距离必有建筑；separation 也不能直接当作任意两座成品边缘的最小间距。群系、高度、地形和拼图放置仍影响成功率，不能据 spacing 单独给出实测稀有度。
 
@@ -76,4 +82,4 @@ TWR 自定义 [has_structure 标签](../../kubejs/data/the_winter_rescue/tags/wo
 - 调频率：structure_set 的 spacing/separation/salt；调区域：structure 的 biomes 与标签；调变体：池元素 weight；调外形：NBT。改 salt 会改变候选布局，不只是改出现率。
 - 检查结构集引用、start_pool、fallback、processors、模板 NBT 和群系 ID；跨模组引用应在正式安装环境校验。
 - 在新生成区块中用多个种子验证自然频率，并分别检查山坡投影、埋深、基座、接缝、方块实体、战利品及模板拼接。手动放置成功不能替代自然分布验证。
-- 7 个结构集均满足 `spacing > separation`，7 个起始池直接引用的 24 份模板均可在 TWR 或 FH 中找到。Forge GameTest 对三个模板各放置两次，覆盖两套调色板并核对全部锈蚀金属板位置。完整第三方资源解析与自然分布仍需在整合包中验证。
+- 6 个自定义结构集和覆盖后的 `minecraft:igloos` 均满足 `spacing > separation`，7 个起始池直接引用的 24 份模板均可在 TWR 或 FH 中找到。Forge GameTest 对三个模板各放置两次，覆盖两套调色板并核对全部锈蚀金属板位置。完整第三方资源解析与自然分布仍需在整合包中验证。
