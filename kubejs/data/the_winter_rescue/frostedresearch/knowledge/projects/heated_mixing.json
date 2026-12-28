@@ -98,7 +98,8 @@
                 ]
               }
             }
-          }
+          },
+          "method": "knowledge.the_winter_rescue.heated_mixing.trial.note"
         }
       ]
     }

@@ -155,7 +155,10 @@
 				"19038BB5A9E42055"
 				"016B841B20166EA8"
 			]
-			description: ["{quest.twr.0019852CD6EC0354.description.1}"]
+			description: [
+				"{quest.twr.0019852CD6EC0354.description.1}"
+				"{quest.twr.0019852CD6EC0354.description.2}"
+			]
 			hide_until_deps_visible: false
 			icon: "immersiveengineering:ingot_steel"
 			id: "0019852CD6EC0354"
@@ -300,6 +303,7 @@
 				"{quest.twr.4785733C81711840.description.2}"
 				"{quest.twr.4785733C81711840.description.3}"
 				"{quest.twr.4785733C81711840.description.4}"
+				"{quest.twr.4785733C81711840.description.5}"
 			]
 			hide_until_deps_visible: false
 			id: "4785733C81711840"

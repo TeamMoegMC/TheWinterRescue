@@ -70,7 +70,7 @@
         {
           "requirement": {
             "id": "assemble",
-            "title": "knowledge.the_winter_rescue.industrial_structure.assembly.title",
+            "title": "knowledge.the_winter_rescue.industrial_structure.assembly.task",
             "type": "experiment",
             "duration": 200,
             "materials": [

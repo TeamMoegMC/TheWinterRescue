@@ -234,7 +234,6 @@
 				"{quest.twr.1F2BD4A72596B287.description.1}"
 				"{quest.twr.1F2BD4A72596B287.description.2}"
 				"{quest.twr.1F2BD4A72596B287.description.3}"
-				"{quest.twr.1F2BD4A72596B287.description.4}"
 			]
 			hide_until_deps_visible: false
 			id: "1F2BD4A72596B287"
@@ -604,7 +603,11 @@
 				"32A497C69C641D2B"
 			]
 			dependency_requirement: "one_completed"
-			description: ["{quest.twr.17F033FB5ACAACFB.description.1}"]
+			description: [
+				"{quest.twr.17F033FB5ACAACFB.description.1}"
+				"{quest.twr.17F033FB5ACAACFB.description.2}"
+				"{quest.twr.17F033FB5ACAACFB.description.3}"
+			]
 			hide_until_deps_visible: false
 			id: "17F033FB5ACAACFB"
 			rewards: [
@@ -1158,7 +1161,10 @@
 		}
 		{
 			dependencies: ["17F033FB5ACAACFB"]
-			description: ["{quest.twr.2F9F42B32CEDA8B6.description.1}"]
+			description: [
+				"{quest.twr.2F9F42B32CEDA8B6.description.1}"
+				"{quest.twr.2F9F42B32CEDA8B6.description.2}"
+			]
 			hide_until_deps_visible: false
 			id: "2F9F42B32CEDA8B6"
 			optional: true
@@ -1204,13 +1210,11 @@
 			description: [
 				"{quest.twr.64BD0FE7784B0BEB.description.1}"
 				"{quest.twr.64BD0FE7784B0BEB.description.2}"
-				"{quest.twr.64BD0FE7784B0BEB.description.3}"
-				"{quest.twr.64BD0FE7784B0BEB.description.4}"
-				"{quest.twr.64BD0FE7784B0BEB.description.5}"
 			]
 			hide_dependency_lines: true
 			icon: "frostedresearch:mechanical_calculator"
 			id: "64BD0FE7784B0BEB"
+			optional: true
 			shape: "gear"
 			size: 1.5d
 			subtitle: "{quest.twr.64BD0FE7784B0BEB.subtitle}"

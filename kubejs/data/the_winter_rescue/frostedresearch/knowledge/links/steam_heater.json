@@ -1,0 +1,43 @@
+{
+  "inputs": [
+    {
+      "name": "boiler",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "steampowered:cast_iron_boiler"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.steam_heater.boiler"
+    },
+    {
+      "name": "pipe",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "frostedheart:heat_pipe"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.steam_heater.pipe"
+    }
+  ],
+  "optional_knowledge": [],
+  "hints": [
+    "knowledge.the_winter_rescue.steam_heater.link.hint1",
+    "knowledge.the_winter_rescue.steam_heater.link.hint2",
+    "knowledge.the_winter_rescue.steam_heater.link.hint3"
+  ],
+  "output": "the_winter_rescue:steam_heater"
+}

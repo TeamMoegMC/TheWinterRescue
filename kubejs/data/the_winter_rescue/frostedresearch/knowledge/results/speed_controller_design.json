@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.speed_controller_design.title",
+  "body": "knowledge.the_winter_rescue.speed_controller_design.body",
+  "icon": "create:rotation_speed_controller",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:speed_controller_design",
+    "recipes": [
+      "the_winter_rescue:mechanical_crafting/rotation_speed_controller"
+    ]
+  }
+}

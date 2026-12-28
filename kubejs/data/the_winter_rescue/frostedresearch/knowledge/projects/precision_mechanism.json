@@ -1,0 +1,110 @@
+{
+  "title": "knowledge.the_winter_rescue.precision_mechanism.project.title",
+  "body": "knowledge.the_winter_rescue.precision_mechanism.project.body",
+  "icon": "create:precision_mechanism",
+  "results": [
+    "the_winter_rescue:precision_mechanism_design",
+    "the_winter_rescue:speed_controller_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:precision_mechanism",
+        "title": "knowledge.the_winter_rescue.precision_mechanism.idea.title"
+      },
+      "deployer": {
+        "kind": "result",
+        "definition": "the_winter_rescue:deployer_design",
+        "title": "knowledge.the_winter_rescue.deployer_design.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "deployer"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "deployer"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "precision_mechanism",
+    "effects": {
+      "a342be80757547d6": "the_winter_rescue:precision_mechanism_design",
+      "d0ec6c32ebb544e0": "the_winter_rescue:speed_controller_design"
+    },
+    "partial_idea": "the_winter_rescue:precision_mechanism"
+  },
+  "stages": [
+    {
+      "id": "layout",
+      "title": "knowledge.the_winter_rescue.precision_mechanism.layout.title",
+      "method": "knowledge.the_winter_rescue.precision_mechanism.layout.method",
+      "conclusion": "knowledge.the_winter_rescue.precision_mechanism.layout.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "fit_parts",
+            "title": "knowledge.the_winter_rescue.precision_mechanism.layout.title",
+            "type": "minigame",
+            "game": "frostedresearch:nesting_pack"
+          }
+        }
+      ]
+    },
+    {
+      "id": "assembly",
+      "title": "knowledge.the_winter_rescue.precision_mechanism.assembly.title",
+      "method": "knowledge.the_winter_rescue.precision_mechanism.assembly.method",
+      "conclusion": "knowledge.the_winter_rescue.precision_mechanism.assembly.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "assemble",
+            "title": "knowledge.the_winter_rescue.precision_mechanism.assembly.task",
+            "type": "experiment",
+            "duration": 200,
+            "materials": [
+              {
+                "tag": "forge:plates/brass",
+                "count": 1
+              },
+              {
+                "item": "create:electron_tube",
+                "count": 1
+              },
+              {
+                "item": "create:shaft",
+                "count": 1
+              },
+              {
+                "tag": "the_winter_rescue:cogwheels",
+                "count": 2
+              }
+            ],
+            "space": {
+              "site": {
+                "size": 5,
+                "height": 5
+              },
+              "exposure": "enclosed"
+            },
+            "result": {
+              "item": "create:precision_mechanism",
+              "count": 1
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

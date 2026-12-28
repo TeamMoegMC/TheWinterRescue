@@ -1958,6 +1958,7 @@ ServerEvents.recipes((event) => {
         if (recipe[0] === "frostedheart:charger") id = "the_winter_rescue:research/charger"
         if (recipe[0] === "kubejs:pcb_base") id = "the_winter_rescue:research/pcb_base"
         if (recipe[0] === "kubejs:motor") id = "the_winter_rescue:research/motor"
+        if (recipe[0] === "create:precision_mechanism") id = "the_winter_rescue:research/precision_mechanism"
         if (recipe[0] === "immersiveengineering:rs_engineering") id = "the_winter_rescue:research/rs_engineering"
         const prospectingTool = /^frostedheart:((?:copper|iron|steel)_(?:core_spade|geologists_hammer)|(?:iron|steel)_pro_pick)$/.exec(recipe[0])
         if (prospectingTool) id = "the_winter_rescue:research/" + prospectingTool[1]

@@ -126,14 +126,16 @@ ServerEvents.recipes((event) => {
             C: "#forge:stone"
         })
     ]
+    // Research designs and trial permissions refer to these recipes by id.
+    const researched = /^(steampowered:((bronze|cast_iron|steel)_(flywheel|steam_engine)|alternator)|create:(blaze_burner|crushing_wheel|rotation_speed_controller)|immersiveindustry:electrolyzer)$/
+    const craft = (recipe) => {
+        const created = create.mechanical_crafting(recipe)
+        const item = String(Item.of(recipe.result).id)
+        if (researched.test(item)) created.id("the_winter_rescue:mechanical_crafting/" + item.split(":")[1])
+    }
     recipes.forEach((recipe) => {
         event.remove({output: recipe.result, type: "create:mechanical_crafting"});
-        const created = create.mechanical_crafting(recipe)
-        // Research designs and trial permissions refer to these recipes by id.
-        const item = String(Item.of(recipe.result).id)
-        if (/^(steampowered:((bronze|cast_iron|steel)_(flywheel|steam_engine)|alternator)|create:(blaze_burner|crushing_wheel)|immersiveindustry:electrolyzer)$/.test(item)) {
-            created.id("the_winter_rescue:mechanical_crafting/" + item.split(":")[1])
-        }
+        craft(recipe)
     })
 
     let workbench_recipes = [
@@ -152,6 +154,6 @@ ServerEvents.recipes((event) => {
     ]
     workbench_recipes.forEach((recipe) => {
         event.remove({output: recipe.result, type: "minecraft:crafting_shaped"});
-        create.mechanical_crafting(recipe)
+        craft(recipe)
     })
 })

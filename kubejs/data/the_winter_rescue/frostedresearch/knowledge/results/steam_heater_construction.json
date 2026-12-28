@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.steam_heater_construction.title",
+  "body": "knowledge.the_winter_rescue.steam_heater_construction.body",
+  "icon": "frostedheart:radiator",
+  "result": {
+    "type": "construction",
+    "id": "the_winter_rescue:steam_heater_construction",
+    "multiblocks": [
+      "frostedheart:multiblocks/heat_radiator"
+    ]
+  }
+}

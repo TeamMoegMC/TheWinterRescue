@@ -75,7 +75,7 @@
         {
           "requirement": {
             "id": "assemble",
-            "title": "knowledge.the_winter_rescue.crushing_wheel.assembly.title",
+            "title": "knowledge.the_winter_rescue.crushing_wheel.assembly.task",
             "type": "experiment",
             "duration": 200,
             "materials": [

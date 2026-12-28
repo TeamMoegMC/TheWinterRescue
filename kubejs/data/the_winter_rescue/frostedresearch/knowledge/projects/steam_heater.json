@@ -1,0 +1,169 @@
+{
+  "title": "knowledge.the_winter_rescue.steam_heater.project.title",
+  "body": "knowledge.the_winter_rescue.steam_heater.project.body",
+  "icon": "frostedheart:radiator",
+  "results": [
+    "the_winter_rescue:steam_heater_construction"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:steam_heater",
+        "title": "knowledge.the_winter_rescue.steam_heater.idea.title"
+      },
+      "pipe": {
+        "kind": "result",
+        "definition": "the_winter_rescue:heat_pipe_design",
+        "title": "knowledge.the_winter_rescue.generator_t2.heat_pipe_design"
+      }
+    },
+    "start_all": [
+      "idea",
+      "pipe"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "pipe"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "steam_heater",
+    "effects": {
+      "6931e12b7a594fea": "the_winter_rescue:steam_heater_construction"
+    },
+    "partial_idea": "the_winter_rescue:steam_heater"
+  },
+  "stages": [
+    {
+      "id": "budget",
+      "title": "knowledge.the_winter_rescue.steam_heater.budget.title",
+      "method": "knowledge.the_winter_rescue.steam_heater.budget.method",
+      "completion_multiblocks": [
+        "frostedheart:multiblocks/heat_radiator"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.steam_heater.budget.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "share_steam",
+            "title": "knowledge.the_winter_rescue.steam_heater.budget.title",
+            "type": "calculation",
+            "level": 3,
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "knowledge.the_winter_rescue.steam_heater.trial.title",
+      "method": "knowledge.the_winter_rescue.steam_heater.trial.method",
+      "conclusion": "knowledge.the_winter_rescue.steam_heater.trial.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "before_and_after",
+            "type": "evidence",
+            "title": "knowledge.the_winter_rescue.steam_heater.trial.task",
+            "inputs": [
+              {
+                "name": "before",
+                "kind": "observation",
+                "conditions": [
+                  {
+                    "field": "context.multiblock",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "frostedheart:multiblocks/heat_radiator"
+                    }
+                  },
+                  {
+                    "field": "context.multiblock_owner",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "own"
+                    }
+                  },
+                  {
+                    "field": "context.heating",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "idle"
+                    }
+                  }
+                ],
+                "observation_type": "block"
+              },
+              {
+                "name": "after",
+                "kind": "observation",
+                "conditions": [
+                  {
+                    "field": "context.multiblock",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "frostedheart:multiblocks/heat_radiator"
+                    }
+                  },
+                  {
+                    "field": "context.multiblock_owner",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "own"
+                    }
+                  },
+                  {
+                    "field": "context.heating",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "active"
+                    }
+                  }
+                ],
+                "observation_type": "block"
+              }
+            ],
+            "conditions": [
+              {
+                "kind": "distance",
+                "left": "before",
+                "right": "after",
+                "operator": "lte",
+                "value": 4
+              },
+              {
+                "kind": "compare",
+                "left": "after",
+                "field": "temperature",
+                "right": "before",
+                "operator": "gt"
+              }
+            ]
+          },
+          "method": "knowledge.the_winter_rescue.steam_heater.trial.note"
+        }
+      ]
+    }
+  ]
+}

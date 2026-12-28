@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.precision_mechanism_design.title",
+  "body": "knowledge.the_winter_rescue.precision_mechanism_design.body",
+  "icon": "create:precision_mechanism",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:precision_mechanism_design",
+    "recipes": [
+      "the_winter_rescue:research/precision_mechanism"
+    ]
+  }
+}
