@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.advanced_thermos_design.title",
+  "body": "knowledge.the_winter_rescue.advanced_thermos_design.body",
+  "icon": "frostedheart:advanced_thermos",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:advanced_thermos_design",
+    "recipes": [
+      "the_winter_rescue:research/advanced_thermos"
+    ]
+  }
+}

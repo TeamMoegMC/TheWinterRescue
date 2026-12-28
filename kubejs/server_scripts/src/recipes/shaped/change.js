@@ -1225,7 +1225,10 @@ ServerEvents.recipes((event) => {
         "immersiveengineering:light_engineering": "light_engineering",
         "immersiveengineering:heavy_engineering": "heavy_engineering",
         "immersiveengineering:fluid_pump": "fluid_pump",
-        "frostedheart:steam_core": "steam_core"
+        "frostedheart:steam_core": "steam_core",
+        "supplementaries:cage": "cage",
+        "create:gantry_shaft": "gantry_shaft",
+        "create:piston_extension_pole": "piston_extension_pole"
     }
     changeShapedRecipes.forEach((recipe, index) => {
         let [

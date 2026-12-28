@@ -1,0 +1,115 @@
+{
+  "title": "knowledge.the_winter_rescue.advanced_thermos.project.title",
+  "body": "knowledge.the_winter_rescue.advanced_thermos.project.body",
+  "icon": "frostedheart:advanced_thermos",
+  "results": [
+    "the_winter_rescue:advanced_thermos_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:advanced_thermos",
+        "title": "knowledge.the_winter_rescue.advanced_thermos.idea.title"
+      },
+      "thermos": {
+        "kind": "result",
+        "definition": "the_winter_rescue:thermos_design",
+        "title": "knowledge.the_winter_rescue.thermos.result.title"
+      },
+      "aluminum": {
+        "kind": "result",
+        "definition": "the_winter_rescue:electrolyzer_design",
+        "title": "knowledge.the_winter_rescue.electrolyzer_design.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "thermos",
+      "aluminum"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "thermos",
+          "aluminum"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "thermos_T2",
+    "effects": {
+      "2859cb96ccf842e2": "the_winter_rescue:advanced_thermos_design"
+    },
+    "partial_idea": "the_winter_rescue:advanced_thermos"
+  },
+  "stages": [
+    {
+      "id": "nest",
+      "title": "knowledge.the_winter_rescue.advanced_thermos.nest.title",
+      "method": "knowledge.the_winter_rescue.advanced_thermos.nest.method",
+      "completion_recipes": [
+        "the_winter_rescue:research/advanced_thermos"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.advanced_thermos.nest.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "nest_the_cups",
+            "title": "knowledge.the_winter_rescue.advanced_thermos.nest.title",
+            "type": "minigame",
+            "game": "frostedresearch:nesting_pack"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fill",
+      "title": "knowledge.the_winter_rescue.advanced_thermos.fill.title",
+      "method": "knowledge.the_winter_rescue.advanced_thermos.fill.method",
+      "conclusion": "knowledge.the_winter_rescue.advanced_thermos.fill.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.advanced_thermos.fill.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "item",
+                "title": "knowledge.the_winter_rescue.advanced_thermos.fill.target",
+                "conditions": [
+                  {
+                    "field": "object",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "frostedheart:advanced_thermos"
+                    }
+                  },
+                  {
+                    "field": "item.filled_container",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "true"
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

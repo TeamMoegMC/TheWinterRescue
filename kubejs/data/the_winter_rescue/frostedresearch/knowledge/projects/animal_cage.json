@@ -1,0 +1,109 @@
+{
+  "title": "knowledge.the_winter_rescue.animal_cage.project.title",
+  "body": "knowledge.the_winter_rescue.animal_cage.project.body",
+  "icon": "supplementaries:cage",
+  "results": [
+    "the_winter_rescue:animal_cage_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:animal_cage",
+        "title": "knowledge.the_winter_rescue.animal_cage.idea.title"
+      },
+      "steel": {
+        "kind": "result",
+        "definition": "the_winter_rescue:burning_chamber_design",
+        "title": "knowledge.the_winter_rescue.burning_chamber_design.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "steel"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "steel"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "animal_cage",
+    "effects": {
+      "5acc6356a60b4822": "the_winter_rescue:animal_cage_design"
+    },
+    "partial_idea": "the_winter_rescue:animal_cage"
+  },
+  "stages": [
+    {
+      "id": "lining",
+      "title": "knowledge.the_winter_rescue.animal_cage.lining.title",
+      "method": "knowledge.the_winter_rescue.animal_cage.lining.method",
+      "completion_recipes": [
+        "the_winter_rescue:research/cage"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.animal_cage.lining.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "line_the_cage",
+            "title": "knowledge.the_winter_rescue.animal_cage.lining.title",
+            "type": "minigame",
+            "game": "frostedresearch:nesting_fill"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ride",
+      "title": "knowledge.the_winter_rescue.animal_cage.ride.title",
+      "method": "knowledge.the_winter_rescue.animal_cage.ride.method",
+      "conclusion": "knowledge.the_winter_rescue.animal_cage.ride.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.animal_cage.ride.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "item",
+                "title": "knowledge.the_winter_rescue.animal_cage.ride.target",
+                "conditions": [
+                  {
+                    "field": "object",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "supplementaries:cage"
+                    }
+                  },
+                  {
+                    "field": "item.caged_animal",
+                    "operator": "ne",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "none"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.animal_cage.ride.note"
+        }
+      ]
+    }
+  ]
+}

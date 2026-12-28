@@ -1,0 +1,135 @@
+{
+  "title": "knowledge.the_winter_rescue.moving_structures.sheet.title",
+  "dimensions": "48 × 48 / 4 × R3",
+  "extent": 32,
+  "datums": [
+    [
+      -24,
+      24
+    ],
+    [
+      24,
+      24
+    ],
+    [
+      -24,
+      -24
+    ],
+    [
+      24,
+      -24
+    ],
+    [
+      -20,
+      24
+    ],
+    [
+      20,
+      24
+    ],
+    [
+      -20,
+      0
+    ],
+    [
+      20,
+      0
+    ],
+    [
+      -20,
+      -24
+    ],
+    [
+      20,
+      -24
+    ],
+    [
+      0,
+      12
+    ],
+    [
+      0,
+      -12
+    ]
+  ],
+  "targets": [
+    [
+      -24,
+      24,
+      24,
+      24
+    ],
+    [
+      -24,
+      -24,
+      24,
+      -24
+    ],
+    [
+      -20,
+      24,
+      20,
+      0
+    ],
+    [
+      20,
+      24,
+      -20,
+      0
+    ],
+    [
+      -20,
+      0,
+      20,
+      -24
+    ],
+    [
+      20,
+      0,
+      -20,
+      -24
+    ],
+    [
+      0,
+      12,
+      3,
+      0,
+      360
+    ],
+    [
+      0,
+      -12,
+      3,
+      0,
+      360
+    ],
+    [
+      -20,
+      0,
+      3,
+      0,
+      360
+    ],
+    [
+      20,
+      0,
+      3,
+      0,
+      360
+    ]
+  ],
+  "hints": [
+    {
+      "text": "knowledge.the_winter_rescue.moving_structures.hint.decks",
+      "points": []
+    },
+    {
+      "text": "knowledge.the_winter_rescue.moving_structures.hint.arms",
+      "points": []
+    },
+    {
+      "text": "knowledge.the_winter_rescue.moving_structures.hint.pins",
+      "points": []
+    }
+  ]
+}

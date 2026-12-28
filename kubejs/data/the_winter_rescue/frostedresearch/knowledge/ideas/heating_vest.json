@@ -1,0 +1,31 @@
+{
+  "title": "knowledge.the_winter_rescue.heating_vest.idea.title",
+  "body": "knowledge.the_winter_rescue.heating_vest.idea.body",
+  "icon": [
+    "frostedheart:steam_bottle",
+    "minecraft:leather"
+  ],
+  "projects": [
+    "the_winter_rescue:heating_vest"
+  ],
+  "acquisition": {
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:charger_design",
+        "title": "knowledge.the_winter_rescue.generator_t2.charger_design"
+      },
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:burning_chamber_design",
+        "title": "knowledge.the_winter_rescue.burning_chamber_design.title"
+      }
+    ],
+    "chance": 1,
+    "triggers": [
+      {
+        "event": "frostedheart:cold_after_copper"
+      }
+    ]
+  }
+}

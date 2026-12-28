@@ -1027,7 +1027,10 @@
 		}
 		{
 			dependencies: ["32A497C69C641D2B"]
-			description: ["{quest.twr.39C5B2690D8A6DEC.description.1}"]
+			description: [
+				"{quest.twr.39C5B2690D8A6DEC.description.1}"
+				"{quest.twr.39C5B2690D8A6DEC.description.2}"
+			]
 			hide_until_deps_visible: false
 			id: "39C5B2690D8A6DEC"
 			optional: true
@@ -1111,6 +1114,7 @@
 			dependencies: ["32A497C69C641D2B"]
 			description: [
 				"{quest.twr.2659A48FDF01B1B7.description.1}"
+				"{quest.twr.2659A48FDF01B1B7.description.3}"
 				"{quest.twr.2659A48FDF01B1B7.description.2}"
 			]
 			hide_until_deps_visible: false
@@ -1134,7 +1138,10 @@
 		{
 			dependencies: ["32A497C69C641D2B"]
 			dependency_requirement: "one_completed"
-			description: ["{quest.twr.739B9AF9D9C2EC05.description.1}"]
+			description: [
+				"{quest.twr.739B9AF9D9C2EC05.description.1}"
+				"{quest.twr.739B9AF9D9C2EC05.description.2}"
+			]
 			hide_until_deps_visible: false
 			id: "739B9AF9D9C2EC05"
 			optional: true

@@ -185,7 +185,6 @@
 			description: [
 				"{quest.twr.58912971B356779C.description.1}"
 				"{quest.twr.58912971B356779C.description.2}"
-				"{quest.twr.58912971B356779C.description.3}"
 			]
 			id: "58912971B356779C"
 			rewards: [{
@@ -205,11 +204,13 @@
 			y: -12.0d
 		}
 		{
-			dependencies: ["58912971B356779C"]
+			dependencies: [
+				"58912971B356779C"
+				"0019852CD6EC0354"
+			]
 			description: [
 				"{quest.twr.2E54EBA4E016412C.description.1}"
 				"{quest.twr.2E54EBA4E016412C.description.2}"
-				"{quest.twr.2E54EBA4E016412C.description.3}"
 			]
 			id: "2E54EBA4E016412C"
 			rewards: [{
@@ -416,17 +417,6 @@
 				"{quest.twr.7627D80D3091F54C.description.4}"
 				"{quest.twr.7627D80D3091F54C.description.5}"
 				"{quest.twr.7627D80D3091F54C.description.6}"
-				"{quest.twr.7627D80D3091F54C.description.7}"
-				"{quest.twr.7627D80D3091F54C.description.8}"
-				"{quest.twr.7627D80D3091F54C.description.9}"
-				"{quest.twr.7627D80D3091F54C.description.10}"
-				"{quest.twr.7627D80D3091F54C.description.11}"
-				"{quest.twr.7627D80D3091F54C.description.12}"
-				"{quest.twr.7627D80D3091F54C.description.13}"
-				"{quest.twr.7627D80D3091F54C.description.14}"
-				"{quest.twr.7627D80D3091F54C.description.15}"
-				"{quest.twr.7627D80D3091F54C.description.16}"
-				"{quest.twr.7627D80D3091F54C.description.17}"
 			]
 			id: "7627D80D3091F54C"
 			rewards: [
@@ -479,11 +469,13 @@
 			y: -6.75d
 		}
 		{
-			dependencies: ["3EF706F5A31CDDD6"]
+			dependencies: [
+				"3EF706F5A31CDDD6"
+				"027E793362A7ECBE"
+			]
 			description: [
 				"{quest.twr.047F11A29F16A270.description.1}"
 				"{quest.twr.047F11A29F16A270.description.2}"
-				"{quest.twr.047F11A29F16A270.description.3}"
 			]
 			id: "047F11A29F16A270"
 			rewards: [{

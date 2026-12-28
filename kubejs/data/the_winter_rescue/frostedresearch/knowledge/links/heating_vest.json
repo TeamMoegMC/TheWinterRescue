@@ -1,0 +1,45 @@
+{
+  "inputs": [
+    {
+      "name": "steam",
+      "kind": "observation",
+      "observation_type": "item",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "frostedheart:steam_bottle"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.heating_vest.steam"
+    },
+    {
+      "name": "leather",
+      "kind": "observation",
+      "observation_type": "item",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "minecraft:leather"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.heating_vest.leather"
+    }
+  ],
+  "optional_knowledge": [],
+  "hints": [
+    "knowledge.the_winter_rescue.heating_vest.link.hint1",
+    "knowledge.the_winter_rescue.heating_vest.link.hint2",
+    "knowledge.the_winter_rescue.heating_vest.link.hint3"
+  ],
+  "output": "the_winter_rescue:heating_vest"
+}

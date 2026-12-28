@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.animal_cage_design.title",
+  "body": "knowledge.the_winter_rescue.animal_cage_design.body",
+  "icon": "supplementaries:cage",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:animal_cage_design",
+    "recipes": [
+      "the_winter_rescue:research/cage"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "stone_age:auroch",
+    "stone_age:mouflon",
+    "stone_age:boar",
+    "stone_age:fowl"
+  ]
+}

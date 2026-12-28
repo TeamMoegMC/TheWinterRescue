@@ -1,0 +1,41 @@
+{
+  "inputs": [
+    {
+      "name": "bed",
+      "kind": "observation",
+      "observation_type": "item",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "tag",
+          "tag": "the_winter_rescue:research/fungus_beds"
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.incubator.bed"
+    },
+    {
+      "name": "lime",
+      "kind": "observation",
+      "observation_type": "item",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "frostedheart:quicklime"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.incubator.lime"
+    }
+  ],
+  "optional_knowledge": [],
+  "hints": [
+    "knowledge.the_winter_rescue.incubator.link.hint1",
+    "knowledge.the_winter_rescue.incubator.link.hint2",
+    "knowledge.the_winter_rescue.incubator.link.hint3"
+  ],
+  "output": "the_winter_rescue:incubator"
+}

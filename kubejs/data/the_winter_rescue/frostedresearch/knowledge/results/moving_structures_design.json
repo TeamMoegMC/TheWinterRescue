@@ -1,0 +1,18 @@
+{
+  "title": "knowledge.the_winter_rescue.moving_structures_design.title",
+  "body": "knowledge.the_winter_rescue.moving_structures_design.body",
+  "icon": "create:mechanical_piston",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:moving_structures_design",
+    "recipes": [
+      "create:crafting/kinetics/super_glue",
+      "create:crafting/kinetics/clockwork_bearing",
+      "create:crafting/kinetics/gantry_carriage",
+      "the_winter_rescue:research/gantry_shaft",
+      "create:crafting/kinetics/mechanical_piston",
+      "create:crafting/kinetics/sticky_mechanical_piston",
+      "the_winter_rescue:research/piston_extension_pole"
+    ]
+  }
+}

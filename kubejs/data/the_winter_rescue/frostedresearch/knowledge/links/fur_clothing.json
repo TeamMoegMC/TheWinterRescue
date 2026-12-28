@@ -1,0 +1,37 @@
+{
+  "inputs": [
+    {
+      "name": "fur",
+      "kind": "observation",
+      "observation_type": "item",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "tag",
+          "tag": "the_winter_rescue:research/winter_furs"
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.fur_clothing.fur"
+    },
+    {
+      "name": "jacket",
+      "kind": "observation",
+      "observation_type": "item",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "tag",
+          "tag": "the_winter_rescue:research/plain_jackets"
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.fur_clothing.jacket"
+    }
+  ],
+  "optional_knowledge": [],
+  "hints": [
+    "knowledge.the_winter_rescue.fur_clothing.link.hint1",
+    "knowledge.the_winter_rescue.fur_clothing.link.hint2",
+    "knowledge.the_winter_rescue.fur_clothing.link.hint3"
+  ],
+  "output": "the_winter_rescue:fur_clothing"
+}

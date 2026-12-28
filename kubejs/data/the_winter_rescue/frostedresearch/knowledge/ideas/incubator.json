@@ -1,0 +1,37 @@
+{
+  "title": "knowledge.the_winter_rescue.incubator.idea.title",
+  "body": "knowledge.the_winter_rescue.incubator.idea.body",
+  "icon": [
+    "frostedheart:straw_briquette_brown_mushroom",
+    "frostedheart:quicklime"
+  ],
+  "projects": [
+    "the_winter_rescue:incubator"
+  ],
+  "acquisition": {
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:plant_hardiness",
+        "title": "knowledge.the_winter_rescue.plant_hardiness.title"
+      }
+    ],
+    "chance": 1,
+    "triggers": [
+      {
+        "event": "frostedresearch:item_obtained",
+        "subject": {
+          "kind": "observation",
+          "observation_type": "item",
+          "conditions": [
+            {
+              "field": "object",
+              "operator": "tag",
+              "tag": "the_winter_rescue:research/fungus_beds"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

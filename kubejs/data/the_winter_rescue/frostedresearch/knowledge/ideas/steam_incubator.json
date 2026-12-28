@@ -1,0 +1,44 @@
+{
+  "title": "knowledge.the_winter_rescue.steam_incubator.idea.title",
+  "body": "knowledge.the_winter_rescue.steam_incubator.idea.body",
+  "icon": [
+    "frostedheart:quicklime",
+    "frostedheart:heat_pipe"
+  ],
+  "projects": [
+    "the_winter_rescue:steam_incubator"
+  ],
+  "acquisition": {
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:incubator_design",
+        "title": "knowledge.the_winter_rescue.incubator_design.title"
+      },
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:generator_t2_construction",
+        "title": "knowledge.the_winter_rescue.generator_t2.generator_t2_construction"
+      }
+    ],
+    "chance": 1,
+    "triggers": [
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:incubator_design",
+          "title": "knowledge.the_winter_rescue.incubator_design.title"
+        }
+      },
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:generator_t2_construction",
+          "title": "knowledge.the_winter_rescue.generator_t2.generator_t2_construction"
+        }
+      }
+    ]
+  }
+}

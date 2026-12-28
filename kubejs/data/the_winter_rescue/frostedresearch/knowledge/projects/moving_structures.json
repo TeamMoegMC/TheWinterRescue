@@ -1,0 +1,117 @@
+{
+  "title": "knowledge.the_winter_rescue.moving_structures.project.title",
+  "body": "knowledge.the_winter_rescue.moving_structures.project.body",
+  "icon": "create:mechanical_piston",
+  "results": [
+    "the_winter_rescue:moving_structures_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:moving_structures",
+        "title": "knowledge.the_winter_rescue.moving_structures.idea.title"
+      },
+      "engine": {
+        "kind": "result",
+        "definition": "the_winter_rescue:bronze_steam_engine_design",
+        "title": "knowledge.the_winter_rescue.steam_powerd.bronze_steam_engine"
+      }
+    },
+    "start_all": [
+      "idea",
+      "engine"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "engine"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "create_structure",
+    "effects": {
+      "eae55cce82b941a4": "the_winter_rescue:moving_structures_design",
+      "668cc07c7c504f1a": "the_winter_rescue:moving_structures_design",
+      "294543cb1944798": "the_winter_rescue:moving_structures_design",
+      "d76e3f1a415f45a9": "the_winter_rescue:moving_structures_design",
+      "1286aabc95a345ea": "the_winter_rescue:moving_structures_design",
+      "f43984218b98436f": "the_winter_rescue:moving_structures_design",
+      "c16b776426974adc": "the_winter_rescue:moving_structures_design"
+    },
+    "partial_idea": "the_winter_rescue:moving_structures"
+  },
+  "stages": [
+    {
+      "id": "drawing",
+      "title": "knowledge.the_winter_rescue.moving_structures.drawing.title",
+      "method": "knowledge.the_winter_rescue.moving_structures.drawing.method",
+      "completion_recipes": [
+        "create:crafting/kinetics/super_glue",
+        "create:crafting/kinetics/clockwork_bearing",
+        "create:crafting/kinetics/gantry_carriage",
+        "the_winter_rescue:research/gantry_shaft",
+        "create:crafting/kinetics/mechanical_piston",
+        "create:crafting/kinetics/sticky_mechanical_piston",
+        "the_winter_rescue:research/piston_extension_pole"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.moving_structures.drawing.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "draw_the_lift",
+            "title": "knowledge.the_winter_rescue.moving_structures.drawing.title",
+            "type": "minigame",
+            "game": "the_winter_rescue:drafting/scissor_lift"
+          }
+        }
+      ]
+    },
+    {
+      "id": "push",
+      "title": "knowledge.the_winter_rescue.moving_structures.push.title",
+      "method": "knowledge.the_winter_rescue.moving_structures.push.method",
+      "conclusion": "knowledge.the_winter_rescue.moving_structures.push.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.moving_structures.push.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "block",
+                "title": "knowledge.the_winter_rescue.moving_structures.push.target",
+                "conditions": [
+                  {
+                    "field": "block_object",
+                    "operator": "tag",
+                    "tag": "the_winter_rescue:research/mechanical_pistons"
+                  },
+                  {
+                    "field": "block_state.state",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "extended"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.moving_structures.push.note"
+        }
+      ]
+    }
+  ]
+}

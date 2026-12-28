@@ -1962,6 +1962,8 @@ ServerEvents.recipes((event) => {
         if (recipe[0] === "immersiveengineering:rs_engineering") id = "the_winter_rescue:research/rs_engineering"
         const prospectingTool = /^frostedheart:((?:copper|iron|steel)_(?:core_spade|geologists_hammer)|(?:iron|steel)_pro_pick)$/.exec(recipe[0])
         if (prospectingTool) id = "the_winter_rescue:research/" + prospectingTool[1]
+        const survivalGear = /^frostedheart:((?:wolf|fox|polar_bear)_fur_(?:hat|jacket|pants|socks|gloves)|incubator|heat_incubator|heater_vest|sauna_vent|advanced_thermos)$/.exec(recipe[0])
+        if (survivalGear) id = "the_winter_rescue:research/" + survivalGear[1]
         kubejs.shaped(output, pattern, keys).id(id)
     })
 })

@@ -1,0 +1,109 @@
+{
+  "title": "knowledge.the_winter_rescue.incubator.project.title",
+  "body": "knowledge.the_winter_rescue.incubator.project.body",
+  "icon": "frostedheart:incubator",
+  "results": [
+    "the_winter_rescue:incubator_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:incubator",
+        "title": "knowledge.the_winter_rescue.incubator.idea.title"
+      },
+      "hardiness": {
+        "kind": "result",
+        "definition": "the_winter_rescue:plant_hardiness",
+        "title": "knowledge.the_winter_rescue.plant_hardiness.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "hardiness"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "hardiness"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "incubator",
+    "effects": {
+      "9fd1d3f9fcde4f04": "the_winter_rescue:incubator_design"
+    },
+    "partial_idea": "the_winter_rescue:incubator"
+  },
+  "stages": [
+    {
+      "id": "pack",
+      "title": "knowledge.the_winter_rescue.incubator.pack.title",
+      "method": "knowledge.the_winter_rescue.incubator.pack.method",
+      "completion_recipes": [
+        "the_winter_rescue:research/incubator"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.incubator.pack.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "fit_the_box",
+            "title": "knowledge.the_winter_rescue.incubator.pack.title",
+            "type": "minigame",
+            "game": "frostedresearch:nesting_pack"
+          }
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "title": "knowledge.the_winter_rescue.incubator.run.title",
+      "method": "knowledge.the_winter_rescue.incubator.run.method",
+      "conclusion": "knowledge.the_winter_rescue.incubator.run.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.incubator.run.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "block",
+                "title": "knowledge.the_winter_rescue.incubator.run.target",
+                "conditions": [
+                  {
+                    "field": "block_object",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "frostedheart:incubator"
+                    }
+                  },
+                  {
+                    "field": "block_state.lit",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "true"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.incubator.run.note"
+        }
+      ]
+    }
+  ]
+}

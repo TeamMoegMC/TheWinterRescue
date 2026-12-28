@@ -104,7 +104,10 @@
 		}
 		{
 			dependencies: ["19038BB5A9E42055"]
-			description: ["{quest.twr.2B0D00CB09B96703.description.1}"]
+			description: [
+				"{quest.twr.2B0D00CB09B96703.description.1}"
+				"{quest.twr.2B0D00CB09B96703.description.2}"
+			]
 			hide_until_deps_visible: false
 			id: "2B0D00CB09B96703"
 			optional: true
@@ -257,6 +260,34 @@
 				}
 			]
 			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["443AD02B85632386"]
+			description: [
+				"{quest.twr.3D5A81F06C9B27E4.description.1}"
+				"{quest.twr.3D5A81F06C9B27E4.description.2}"
+				"{quest.twr.3D5A81F06C9B27E4.description.3}"
+			]
+			hide_until_deps_visible: false
+			icon: "frostedheart:wolf_fur_jacket"
+			id: "3D5A81F06C9B27E4"
+			optional: true
+			subtitle: "{quest.twr.3D5A81F06C9B27E4.subtitle}"
+			tasks: [{
+				id: "1B7E4C90A3D85F26"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "the_winter_rescue:research/fur_clothes"
+					}
+				}
+				title: "{quest.twr.3D5A81F06C9B27E4.1B7E4C90A3D85F26.title}"
+				type: "item"
+			}]
+			title: "{quest.twr.3D5A81F06C9B27E4.title}"
+			x: 1.5d
 			y: -3.0d
 		}
 		{

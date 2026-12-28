@@ -1,0 +1,26 @@
+{
+  "title": "knowledge.the_winter_rescue.fur_clothing_design.title",
+  "body": "knowledge.the_winter_rescue.fur_clothing_design.body",
+  "icon": "frostedheart:wolf_fur_jacket",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:fur_clothing_design",
+    "recipes": [
+      "the_winter_rescue:research/wolf_fur_hat",
+      "the_winter_rescue:research/wolf_fur_jacket",
+      "the_winter_rescue:research/wolf_fur_pants",
+      "the_winter_rescue:research/wolf_fur_socks",
+      "the_winter_rescue:research/wolf_fur_gloves",
+      "the_winter_rescue:research/fox_fur_hat",
+      "the_winter_rescue:research/fox_fur_jacket",
+      "the_winter_rescue:research/fox_fur_pants",
+      "the_winter_rescue:research/fox_fur_socks",
+      "the_winter_rescue:research/fox_fur_gloves",
+      "the_winter_rescue:research/polar_bear_fur_hat",
+      "the_winter_rescue:research/polar_bear_fur_jacket",
+      "the_winter_rescue:research/polar_bear_fur_pants",
+      "the_winter_rescue:research/polar_bear_fur_socks",
+      "the_winter_rescue:research/polar_bear_fur_gloves"
+    ]
+  }
+}

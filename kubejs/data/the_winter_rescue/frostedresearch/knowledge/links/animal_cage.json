@@ -1,0 +1,37 @@
+{
+  "inputs": [
+    {
+      "name": "lead",
+      "kind": "observation",
+      "observation_type": "item",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "tag",
+          "tag": "the_winter_rescue:research/leads"
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.animal_cage.lead"
+    },
+    {
+      "name": "animal",
+      "kind": "observation",
+      "observation_type": "entity",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "tag",
+          "tag": "the_winter_rescue:research/caged_animals"
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.animal_cage.animal"
+    }
+  ],
+  "optional_knowledge": [],
+  "hints": [
+    "knowledge.the_winter_rescue.animal_cage.link.hint1",
+    "knowledge.the_winter_rescue.animal_cage.link.hint2",
+    "knowledge.the_winter_rescue.animal_cage.link.hint3"
+  ],
+  "output": "the_winter_rescue:animal_cage"
+}

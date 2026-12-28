@@ -1,0 +1,43 @@
+{
+  "inputs": [
+    {
+      "name": "box",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "frostedheart:incubator"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.steam_incubator.box"
+    },
+    {
+      "name": "pipe",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "frostedheart:heat_pipe"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.steam_incubator.pipe"
+    }
+  ],
+  "optional_knowledge": [],
+  "hints": [
+    "knowledge.the_winter_rescue.steam_incubator.link.hint1",
+    "knowledge.the_winter_rescue.steam_incubator.link.hint2",
+    "knowledge.the_winter_rescue.steam_incubator.link.hint3"
+  ],
+  "output": "the_winter_rescue:steam_incubator"
+}

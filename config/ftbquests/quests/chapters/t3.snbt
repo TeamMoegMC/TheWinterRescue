@@ -52,6 +52,24 @@
 		{
 			dependencies: ["5D52744D5382A6CA"]
 			description: [
+				"{quest.twr.5C2E97B4D1F60A38.description.1}"
+				"{quest.twr.5C2E97B4D1F60A38.description.2}"
+			]
+			hide_until_deps_visible: false
+			id: "5C2E97B4D1F60A38"
+			optional: true
+			subtitle: "{quest.twr.5C2E97B4D1F60A38.subtitle}"
+			tasks: [{
+				id: "2A9D6E0B7F43C815"
+				item: "frostedheart:advanced_thermos"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["5D52744D5382A6CA"]
+			description: [
 				"{quest.twr.6A1D3F70B2C94E58.description.1}"
 				"{quest.twr.6A1D3F70B2C94E58.description.2}"
 			]

@@ -1,0 +1,126 @@
+{
+  "title": "knowledge.the_winter_rescue.fur_clothing.project.title",
+  "body": "knowledge.the_winter_rescue.fur_clothing.project.body",
+  "icon": "frostedheart:wolf_fur_jacket",
+  "results": [
+    "the_winter_rescue:fur_clothing_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:fur_clothing",
+        "title": "knowledge.the_winter_rescue.fur_clothing.idea.title"
+      }
+    },
+    "start_all": [
+      "idea"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "lining_upgrade",
+    "effects": {
+      "a9489f7e3b024310": "the_winter_rescue:fur_clothing_design",
+      "43ea9a4bf5a748cd": "the_winter_rescue:fur_clothing_design",
+      "cd3e07c98c524353": "the_winter_rescue:fur_clothing_design",
+      "d1e9e1d529694dbf": "the_winter_rescue:fur_clothing_design",
+      "5f3fd29303f94183": "the_winter_rescue:fur_clothing_design",
+      "8ff17e5ba0ed4b06": "the_winter_rescue:fur_clothing_design",
+      "85bd439863cd4858": "the_winter_rescue:fur_clothing_design",
+      "9762207993fc4b61": "the_winter_rescue:fur_clothing_design",
+      "cb9637193ef744f0": "the_winter_rescue:fur_clothing_design",
+      "d264c7ce999043f3": "the_winter_rescue:fur_clothing_design",
+      "5f4d58094a6429d": "the_winter_rescue:fur_clothing_design",
+      "674e0097512341a9": "the_winter_rescue:fur_clothing_design",
+      "cdefe196e2cc45e3": "the_winter_rescue:fur_clothing_design",
+      "b2c97c91d39d4b7b": "the_winter_rescue:fur_clothing_design",
+      "b968d00eb8e34eab": "the_winter_rescue:fur_clothing_design"
+    },
+    "partial_idea": "the_winter_rescue:fur_clothing"
+  },
+  "stages": [
+    {
+      "id": "cut",
+      "title": "knowledge.the_winter_rescue.fur_clothing.cut.title",
+      "method": "knowledge.the_winter_rescue.fur_clothing.cut.method",
+      "completion_recipes": [
+        "the_winter_rescue:research/wolf_fur_hat",
+        "the_winter_rescue:research/wolf_fur_jacket",
+        "the_winter_rescue:research/wolf_fur_pants",
+        "the_winter_rescue:research/wolf_fur_socks",
+        "the_winter_rescue:research/wolf_fur_gloves",
+        "the_winter_rescue:research/fox_fur_hat",
+        "the_winter_rescue:research/fox_fur_jacket",
+        "the_winter_rescue:research/fox_fur_pants",
+        "the_winter_rescue:research/fox_fur_socks",
+        "the_winter_rescue:research/fox_fur_gloves",
+        "the_winter_rescue:research/polar_bear_fur_hat",
+        "the_winter_rescue:research/polar_bear_fur_jacket",
+        "the_winter_rescue:research/polar_bear_fur_pants",
+        "the_winter_rescue:research/polar_bear_fur_socks",
+        "the_winter_rescue:research/polar_bear_fur_gloves"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.fur_clothing.cut.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "cut_hides",
+            "title": "knowledge.the_winter_rescue.fur_clothing.cut.title",
+            "type": "minigame",
+            "game": "frostedresearch:nesting_fill"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wear",
+      "title": "knowledge.the_winter_rescue.fur_clothing.wear.title",
+      "method": "knowledge.the_winter_rescue.fur_clothing.wear.method",
+      "conclusion": "knowledge.the_winter_rescue.fur_clothing.wear.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.fur_clothing.wear.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "item",
+                "title": "knowledge.the_winter_rescue.fur_clothing.wear.target",
+                "conditions": [
+                  {
+                    "field": "object",
+                    "operator": "tag",
+                    "tag": "the_winter_rescue:research/fur_clothes"
+                  },
+                  {
+                    "field": "temperature",
+                    "operator": "lte",
+                    "value": {
+                      "state": "known",
+                      "type": "number",
+                      "number": -15
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.fur_clothing.wear.note"
+        }
+      ]
+    }
+  ]
+}

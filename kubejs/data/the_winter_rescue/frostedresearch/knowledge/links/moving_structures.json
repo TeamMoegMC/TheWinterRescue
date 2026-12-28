@@ -1,0 +1,43 @@
+{
+  "inputs": [
+    {
+      "name": "piston",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "minecraft:piston"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.moving_structures.piston"
+    },
+    {
+      "name": "engine",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "steampowered:bronze_steam_engine"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.moving_structures.engine"
+    }
+  ],
+  "optional_knowledge": [],
+  "hints": [
+    "knowledge.the_winter_rescue.moving_structures.link.hint1",
+    "knowledge.the_winter_rescue.moving_structures.link.hint2",
+    "knowledge.the_winter_rescue.moving_structures.link.hint3"
+  ],
+  "output": "the_winter_rescue:moving_structures"
+}

@@ -1,0 +1,31 @@
+{
+  "title": "knowledge.the_winter_rescue.fur_clothing.idea.title",
+  "body": "knowledge.the_winter_rescue.fur_clothing.idea.body",
+  "icon": [
+    "frostedheart:wolf_hide",
+    "frostedheart:hay_jacket"
+  ],
+  "projects": [
+    "the_winter_rescue:fur_clothing"
+  ],
+  "acquisition": {
+    "required": [],
+    "chance": 1,
+    "triggers": [
+      {
+        "event": "frostedresearch:item_obtained",
+        "subject": {
+          "kind": "observation",
+          "observation_type": "item",
+          "conditions": [
+            {
+              "field": "object",
+              "operator": "tag",
+              "tag": "the_winter_rescue:research/winter_furs"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

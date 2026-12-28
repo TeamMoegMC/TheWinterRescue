@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.steam_incubator_design.title",
+  "body": "knowledge.the_winter_rescue.steam_incubator_design.body",
+  "icon": "frostedheart:heat_incubator",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:steam_incubator_design",
+    "recipes": [
+      "the_winter_rescue:research/heat_incubator"
+    ]
+  }
+}

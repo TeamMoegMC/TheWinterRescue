@@ -1,0 +1,31 @@
+{
+  "title": "knowledge.the_winter_rescue.moving_structures.idea.title",
+  "body": "knowledge.the_winter_rescue.moving_structures.idea.body",
+  "icon": [
+    "minecraft:piston",
+    "steampowered:bronze_steam_engine"
+  ],
+  "projects": [
+    "the_winter_rescue:moving_structures"
+  ],
+  "acquisition": {
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:bronze_steam_engine_design",
+        "title": "knowledge.the_winter_rescue.steam_powerd.bronze_steam_engine"
+      }
+    ],
+    "chance": 1,
+    "triggers": [
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:bronze_steam_engine_design",
+          "title": "knowledge.the_winter_rescue.steam_powerd.bronze_steam_engine"
+        }
+      }
+    ]
+  }
+}

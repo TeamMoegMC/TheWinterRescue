@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.sauna_vent_design.title",
+  "body": "knowledge.the_winter_rescue.sauna_vent_design.body",
+  "icon": "frostedheart:sauna_vent",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:sauna_vent_design",
+    "recipes": [
+      "the_winter_rescue:research/sauna_vent"
+    ]
+  }
+}

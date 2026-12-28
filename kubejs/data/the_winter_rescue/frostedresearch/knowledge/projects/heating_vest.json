@@ -1,0 +1,125 @@
+{
+  "title": "knowledge.the_winter_rescue.heating_vest.project.title",
+  "body": "knowledge.the_winter_rescue.heating_vest.project.body",
+  "icon": "frostedheart:heater_vest",
+  "results": [
+    "the_winter_rescue:heating_vest_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:heating_vest",
+        "title": "knowledge.the_winter_rescue.heating_vest.idea.title"
+      },
+      "charger": {
+        "kind": "result",
+        "definition": "the_winter_rescue:charger_design",
+        "title": "knowledge.the_winter_rescue.generator_t2.charger_design"
+      },
+      "steel": {
+        "kind": "result",
+        "definition": "the_winter_rescue:burning_chamber_design",
+        "title": "knowledge.the_winter_rescue.burning_chamber_design.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "charger",
+      "steel"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "charger",
+          "steel"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "heating_vest",
+    "effects": {
+      "eede9e221b03433f": "the_winter_rescue:heating_vest_design"
+    },
+    "partial_idea": "the_winter_rescue:heating_vest"
+  },
+  "stages": [
+    {
+      "id": "pattern",
+      "title": "knowledge.the_winter_rescue.heating_vest.pattern.title",
+      "method": "knowledge.the_winter_rescue.heating_vest.pattern.method",
+      "completion_recipes": [
+        "the_winter_rescue:research/heater_vest"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.heating_vest.pattern.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "draw_the_vest",
+            "title": "knowledge.the_winter_rescue.heating_vest.pattern.title",
+            "type": "minigame",
+            "game": "the_winter_rescue:drafting/heating_vest"
+          }
+        }
+      ]
+    },
+    {
+      "id": "walk",
+      "title": "knowledge.the_winter_rescue.heating_vest.walk.title",
+      "method": "knowledge.the_winter_rescue.heating_vest.walk.method",
+      "conclusion": "knowledge.the_winter_rescue.heating_vest.walk.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.heating_vest.walk.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "item",
+                "title": "knowledge.the_winter_rescue.heating_vest.walk.target",
+                "conditions": [
+                  {
+                    "field": "object",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "frostedheart:heater_vest"
+                    }
+                  },
+                  {
+                    "field": "item.steam_charge",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "filled"
+                    }
+                  },
+                  {
+                    "field": "temperature",
+                    "operator": "lte",
+                    "value": {
+                      "state": "known",
+                      "type": "number",
+                      "number": -15
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.heating_vest.walk.note"
+        }
+      ]
+    }
+  ]
+}

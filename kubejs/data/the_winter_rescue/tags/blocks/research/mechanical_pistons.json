@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "create:mechanical_piston",
+    "create:sticky_mechanical_piston"
+  ]
+}

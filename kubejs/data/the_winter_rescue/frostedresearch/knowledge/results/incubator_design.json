@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.incubator_design.title",
+  "body": "knowledge.the_winter_rescue.incubator_design.body",
+  "icon": "frostedheart:incubator",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:incubator_design",
+    "recipes": [
+      "the_winter_rescue:research/incubator"
+    ]
+  }
+}

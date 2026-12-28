@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "frostedheart:wolf_fur_hat",
+    "frostedheart:wolf_fur_jacket",
+    "frostedheart:wolf_fur_pants",
+    "frostedheart:wolf_fur_socks",
+    "frostedheart:wolf_fur_gloves",
+    "frostedheart:fox_fur_hat",
+    "frostedheart:fox_fur_jacket",
+    "frostedheart:fox_fur_pants",
+    "frostedheart:fox_fur_socks",
+    "frostedheart:fox_fur_gloves",
+    "frostedheart:polar_bear_fur_hat",
+    "frostedheart:polar_bear_fur_jacket",
+    "frostedheart:polar_bear_fur_pants",
+    "frostedheart:polar_bear_fur_socks",
+    "frostedheart:polar_bear_fur_gloves"
+  ]
+}

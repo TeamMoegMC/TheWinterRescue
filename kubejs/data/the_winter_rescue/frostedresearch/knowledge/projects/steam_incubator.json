@@ -1,0 +1,117 @@
+{
+  "title": "knowledge.the_winter_rescue.steam_incubator.project.title",
+  "body": "knowledge.the_winter_rescue.steam_incubator.project.body",
+  "icon": "frostedheart:heat_incubator",
+  "results": [
+    "the_winter_rescue:steam_incubator_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:steam_incubator",
+        "title": "knowledge.the_winter_rescue.steam_incubator.idea.title"
+      },
+      "incubator": {
+        "kind": "result",
+        "definition": "the_winter_rescue:incubator_design",
+        "title": "knowledge.the_winter_rescue.incubator_design.title"
+      },
+      "tower": {
+        "kind": "result",
+        "definition": "the_winter_rescue:generator_t2_construction",
+        "title": "knowledge.the_winter_rescue.generator_t2.generator_t2_construction"
+      }
+    },
+    "start_all": [
+      "idea",
+      "incubator",
+      "tower"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "incubator",
+          "tower"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "heat_incubator",
+    "effects": {
+      "c2e507a8822b40d2": "the_winter_rescue:steam_incubator_design"
+    },
+    "partial_idea": "the_winter_rescue:steam_incubator"
+  },
+  "stages": [
+    {
+      "id": "share",
+      "title": "knowledge.the_winter_rescue.steam_incubator.share.title",
+      "method": "knowledge.the_winter_rescue.steam_incubator.share.method",
+      "completion_recipes": [
+        "the_winter_rescue:research/heat_incubator"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.steam_incubator.share.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "share_the_steam",
+            "title": "knowledge.the_winter_rescue.steam_incubator.share.title",
+            "type": "calculation",
+            "level": 3,
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "title": "knowledge.the_winter_rescue.steam_incubator.run.title",
+      "method": "knowledge.the_winter_rescue.steam_incubator.run.method",
+      "conclusion": "knowledge.the_winter_rescue.steam_incubator.run.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.steam_incubator.run.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "block",
+                "title": "knowledge.the_winter_rescue.steam_incubator.run.target",
+                "conditions": [
+                  {
+                    "field": "block_object",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "frostedheart:heat_incubator"
+                    }
+                  },
+                  {
+                    "field": "block_state.lit",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "true"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.steam_incubator.run.note"
+        }
+      ]
+    }
+  ]
+}

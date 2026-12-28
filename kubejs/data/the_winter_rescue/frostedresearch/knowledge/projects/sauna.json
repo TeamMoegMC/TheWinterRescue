@@ -1,0 +1,117 @@
+{
+  "title": "knowledge.the_winter_rescue.sauna.project.title",
+  "body": "knowledge.the_winter_rescue.sauna.project.body",
+  "icon": "frostedheart:sauna_vent",
+  "results": [
+    "the_winter_rescue:sauna_vent_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:sauna",
+        "title": "knowledge.the_winter_rescue.sauna.idea.title"
+      },
+      "vest": {
+        "kind": "result",
+        "definition": "the_winter_rescue:heating_vest_design",
+        "title": "knowledge.the_winter_rescue.heating_vest_design.title"
+      },
+      "heater": {
+        "kind": "result",
+        "definition": "the_winter_rescue:steam_heater_construction",
+        "title": "knowledge.the_winter_rescue.steam_heater_construction.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "vest",
+      "heater"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "vest",
+          "heater"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "sauna_vent",
+    "effects": {
+      "aa6927e4f2164989": "the_winter_rescue:sauna_vent_design"
+    },
+    "partial_idea": "the_winter_rescue:sauna"
+  },
+  "stages": [
+    {
+      "id": "degree",
+      "title": "knowledge.the_winter_rescue.sauna.degree.title",
+      "method": "knowledge.the_winter_rescue.sauna.degree.method",
+      "completion_recipes": [
+        "the_winter_rescue:research/sauna_vent"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.sauna.degree.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "settle_the_heat",
+            "title": "knowledge.the_winter_rescue.sauna.degree.title",
+            "type": "calculation",
+            "level": 4,
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "room",
+      "title": "knowledge.the_winter_rescue.sauna.room.title",
+      "method": "knowledge.the_winter_rescue.sauna.room.method",
+      "conclusion": "knowledge.the_winter_rescue.sauna.room.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.sauna.room.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "block",
+                "title": "knowledge.the_winter_rescue.sauna.room.target",
+                "conditions": [
+                  {
+                    "field": "block_object",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "frostedheart:sauna_vent"
+                    }
+                  },
+                  {
+                    "field": "block_state.lit",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "true"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.sauna.room.note"
+        }
+      ]
+    }
+  ]
+}

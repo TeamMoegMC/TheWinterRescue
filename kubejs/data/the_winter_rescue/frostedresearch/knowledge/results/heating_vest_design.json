@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.heating_vest_design.title",
+  "body": "knowledge.the_winter_rescue.heating_vest_design.body",
+  "icon": "frostedheart:heater_vest",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:heating_vest_design",
+    "recipes": [
+      "the_winter_rescue:research/heater_vest"
+    ]
+  }
+}

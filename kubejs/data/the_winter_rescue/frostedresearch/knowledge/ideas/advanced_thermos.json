@@ -1,0 +1,42 @@
+{
+  "title": "knowledge.the_winter_rescue.advanced_thermos.idea.title",
+  "body": "knowledge.the_winter_rescue.advanced_thermos.idea.body",
+  "icon": [
+    "frostedheart:thermos",
+    "frostedheart:aluminum_sheet"
+  ],
+  "projects": [
+    "the_winter_rescue:advanced_thermos"
+  ],
+  "acquisition": {
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:thermos_design",
+        "title": "knowledge.the_winter_rescue.thermos.result.title"
+      },
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:electrolyzer_design",
+        "title": "knowledge.the_winter_rescue.electrolyzer_design.title"
+      }
+    ],
+    "chance": 1,
+    "triggers": [
+      {
+        "event": "frostedresearch:item_obtained",
+        "subject": {
+          "kind": "observation",
+          "observation_type": "item",
+          "conditions": [
+            {
+              "field": "object",
+              "operator": "tag",
+              "tag": "forge:plates/aluminum"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
