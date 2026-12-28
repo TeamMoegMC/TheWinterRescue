@@ -1203,6 +1203,21 @@ ServerEvents.recipes((event) => {
                 B: ["white_wool", "immersiveengineering:hemp_fabric"]
             }
         ],
+        [
+            "frostedheart:weather_forecaster", [
+                "ABA",
+                "CDC",
+                "EFG"
+            ], {
+                A: "#forge:plates/brass",
+                B: "#forge:glass",
+                C: "#forge:wires/copper",
+                D: "frostedheart:temperature_sensor",
+                E: "create:electron_tube",
+                F: "minecraft:clock",
+                G: "create:precision_mechanism"
+            }
+        ],
 
     ]
     changeShapedRecipes.forEach((recipe, index) => {
