@@ -1,0 +1,103 @@
+{
+  "title": "knowledge.the_winter_rescue.induction_generation.sheet.title",
+  "dimensions": "R40 / R20 / R6 / R22 × 60°",
+  "extent": 45,
+  "datums": [
+    [
+      0,
+      0
+    ]
+  ],
+  "targets": [
+    [
+      0,
+      0,
+      40,
+      0,
+      360
+    ],
+    [
+      0,
+      0,
+      20,
+      0,
+      360
+    ],
+    [
+      0,
+      0,
+      6,
+      0,
+      360
+    ],
+    [
+      0,
+      0,
+      22,
+      -120,
+      60
+    ],
+    [
+      0,
+      0,
+      22,
+      60,
+      60
+    ],
+    [
+      11.0,
+      -19.052559,
+      11.0,
+      -38.457769
+    ],
+    [
+      -11.0,
+      -19.052559,
+      -11.0,
+      -38.457769
+    ],
+    [
+      11.0,
+      19.052559,
+      11.0,
+      38.457769
+    ],
+    [
+      -11.0,
+      19.052559,
+      -11.0,
+      38.457769
+    ]
+  ],
+  "hints": [
+    {
+      "text": "knowledge.the_winter_rescue.induction_generation.hint.circles",
+      "points": []
+    },
+    {
+      "text": "knowledge.the_winter_rescue.induction_generation.hint.gap",
+      "points": []
+    },
+    {
+      "text": "knowledge.the_winter_rescue.induction_generation.hint.pole",
+      "points": [
+        [
+          11.0,
+          -19.052559
+        ],
+        [
+          -11.0,
+          -19.052559
+        ],
+        [
+          11.0,
+          19.052559
+        ],
+        [
+          -11.0,
+          19.052559
+        ]
+      ]
+    }
+  ]
+}

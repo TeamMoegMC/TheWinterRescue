@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.circuit_base_design.title",
+  "body": "knowledge.the_winter_rescue.circuit_base_design.body",
+  "icon": "kubejs:pcb_base",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:circuit_base_design",
+    "recipes": [
+      "the_winter_rescue:research/pcb_base"
+    ]
+  }
+}

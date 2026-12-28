@@ -31,10 +31,10 @@ ServerEvents.recipes((event) => {
         create.deploying("kubejs:incomplete_capacitor_hv", ["kubejs:incomplete_capacitor_hv", "#forge:treated_wood"]),
     ]).transitionalItem("frostedheart:lead_sheet").loops(8)
 
+    // The line starts from the researched workbench recipe, a wire coil on a treated plank.
     create.sequenced_assembly([
         Item.of("immersiveengineering:circuit_board")
-    ], "immersiveengineering:treated_wood_horizontal", [
-        create.deploying("kubejs:pcb_base", ["kubejs:pcb_base", "immersiveengineering:wirecoil_copper"]),
+    ], "kubejs:pcb_base", [
         create.deploying("kubejs:pcb_base", ["kubejs:pcb_base", "minecraft:green_dye"]),
         create.filling("kubejs:pcb_base", ["kubejs:pcb_base", Fluid.of("frostedheart:latex", 500)]),
         create.deploying("kubejs:pcb_base", ["kubejs:pcb_base", "minecraft:gold_nugget"]),

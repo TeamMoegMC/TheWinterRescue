@@ -26,7 +26,6 @@ JEIEvents.hideItems((event) => {
         'kubejs:incomplete_capacitor_lv',
         'kubejs:incomplete_capacitor_mv',
         'kubejs:incomplete_capacitor_hv',
-        'kubejs:pcb_base',
     ]
 
     itemsToHide.forEach((disabledItem) => {

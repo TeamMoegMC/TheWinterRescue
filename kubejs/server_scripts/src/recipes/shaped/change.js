@@ -1220,7 +1220,9 @@ ServerEvents.recipes((event) => {
         "steampowered:cast_iron_cogwheel": "cast_iron_cogwheel",
         "steampowered:cast_iron_large_cogwheel": "cast_iron_large_cogwheel",
         "steampowered:steel_cogwheel": "steel_cogwheel",
-        "steampowered:steel_large_cogwheel": "steel_large_cogwheel"
+        "steampowered:steel_large_cogwheel": "steel_large_cogwheel",
+        "immersiveindustry:burning_chamber": "burning_chamber",
+        "immersiveengineering:light_engineering": "light_engineering"
     }
     changeShapedRecipes.forEach((recipe, index) => {
         let [

@@ -1,0 +1,43 @@
+{
+  "inputs": [
+    {
+      "name": "plank",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "immersiveengineering:treated_wood_horizontal"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.circuit_board.plank"
+    },
+    {
+      "name": "coil",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "immersiveengineering:wirecoil_copper"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.circuit_board.coil"
+    }
+  ],
+  "optional_knowledge": [],
+  "hints": [
+    "knowledge.the_winter_rescue.circuit_board.link.hint1",
+    "knowledge.the_winter_rescue.circuit_board.link.hint2",
+    "knowledge.the_winter_rescue.circuit_board.link.hint3"
+  ],
+  "output": "the_winter_rescue:circuit_board"
+}

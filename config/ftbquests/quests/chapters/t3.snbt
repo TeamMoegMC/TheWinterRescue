@@ -10,7 +10,12 @@
 	quests: [
 		{
 			dependencies: ["5808CFED17AE91D4"]
-			description: ["{quest.twr.5D52744D5382A6CA.description.1}"]
+			description: [
+				"{quest.twr.5D52744D5382A6CA.description.1}"
+				"{quest.twr.5D52744D5382A6CA.description.2}"
+				"{quest.twr.5D52744D5382A6CA.description.3}"
+				"{quest.twr.5D52744D5382A6CA.description.4}"
+			]
 			icon: "immersiveengineering:ingot_aluminum"
 			id: "5D52744D5382A6CA"
 			rewards: [{
@@ -47,6 +52,29 @@
 		{
 			dependencies: ["5D52744D5382A6CA"]
 			description: [
+				"{quest.twr.6A1D3F70B2C94E58.description.1}"
+				"{quest.twr.6A1D3F70B2C94E58.description.2}"
+			]
+			id: "6A1D3F70B2C94E58"
+			rewards: [{
+				id: "2D8E6B14F73A905C"
+				insight: 5
+				team_reward: true
+				type: "frostedheart:insight"
+			}]
+			shape: "gear"
+			subtitle: "{quest.twr.6A1D3F70B2C94E58.subtitle}"
+			tasks: [{
+				id: "51C7A2E9604BD83F"
+				item: "kubejs:servo_core"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6A1D3F70B2C94E58"]
+			description: [
 				"{quest.twr.4138E3A9915F811C.description.1}"
 				"{quest.twr.4138E3A9915F811C.description.2}"
 				"{quest.twr.4138E3A9915F811C.description.3}"
@@ -75,12 +103,35 @@
 				type: "item"
 			}]
 			title: "{quest.twr.4138E3A9915F811C.title}"
-			x: 4.5d
+			x: 6.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["4138E3A9915F811C"]
+			description: ["{quest.twr.3E9B5C2817F04AD6.description.1}"]
+			id: "3E9B5C2817F04AD6"
+			rewards: [{
+				id: "1B74E8C52A9F6D30"
+				insight: 5
+				team_reward: true
+				type: "frostedheart:insight"
+			}]
+			shape: "gear"
+			subtitle: "{quest.twr.3E9B5C2817F04AD6.subtitle}"
+			tasks: [{
+				id: "4FA06D93C15B27E8"
+				item: "immersiveengineering:rs_engineering"
+				type: "item"
+			}]
+			x: 7.5d
 			y: -5.0d
 		}
 		{
 			dependencies: ["4785733C81711840"]
-			description: ["{quest.twr.5808CFED17AE91D4.description.1}"]
+			description: [
+				"{quest.twr.5808CFED17AE91D4.description.1}"
+				"{quest.twr.5808CFED17AE91D4.description.2}"
+			]
 			hide_until_deps_visible: false
 			id: "5808CFED17AE91D4"
 			rewards: [{
@@ -104,11 +155,7 @@
 				"19038BB5A9E42055"
 				"016B841B20166EA8"
 			]
-			description: [
-				"{quest.twr.0019852CD6EC0354.description.1}"
-				"{quest.twr.0019852CD6EC0354.description.2}"
-				"{quest.twr.0019852CD6EC0354.description.3}"
-			]
+			description: ["{quest.twr.0019852CD6EC0354.description.1}"]
 			hide_until_deps_visible: false
 			icon: "immersiveengineering:ingot_steel"
 			id: "0019852CD6EC0354"
@@ -239,7 +286,7 @@
 				type: "item"
 			}]
 			title: "{quest.twr.66A550B05F529CD5.title}"
-			x: 6.0d
+			x: 7.5d
 			y: -3.5d
 		}
 		{
@@ -303,7 +350,7 @@
 				item: "immersiveengineering:manual"
 				type: "item"
 			}]
-			x: 6.0d
+			x: 7.5d
 			y: -6.5d
 		}
 		{
@@ -328,7 +375,7 @@
 				type: "item"
 			}]
 			title: "{quest.twr.45FBD9AC4E48BF09.title}"
-			x: 4.5d
+			x: 6.0d
 			y: -8.0d
 		}
 		{
@@ -348,7 +395,7 @@
 				type: "advancement"
 			}]
 			title: "{block.immersiveengineering.metal_press}"
-			x: 4.5d
+			x: 6.0d
 			y: -6.5d
 		}
 		{
@@ -369,7 +416,7 @@
 				type: "item"
 			}]
 			title: "{quest.twr.0430A33A91D78414.title}"
-			x: 4.5d
+			x: 6.0d
 			y: -3.5d
 		}
 		{
@@ -390,7 +437,7 @@
 				type: "item"
 			}]
 			title: "{quest.twr.144F3D2FC5F7F034.title}"
-			x: 4.5d
+			x: 6.0d
 			y: -2.0d
 		}
 		{
@@ -404,7 +451,7 @@
 				item: "frostedheart:gas_vent"
 				type: "item"
 			}]
-			x: 3.0d
+			x: 4.5d
 			y: -6.5d
 		}
 		{

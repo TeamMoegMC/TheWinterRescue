@@ -1,0 +1,108 @@
+{
+  "title": "knowledge.the_winter_rescue.circuit_board.project.title",
+  "body": "knowledge.the_winter_rescue.circuit_board.project.body",
+  "icon": "immersiveengineering:circuit_board",
+  "results": [
+    "the_winter_rescue:circuit_base_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:circuit_board",
+        "title": "knowledge.the_winter_rescue.circuit_board.idea.title"
+      },
+      "deployer": {
+        "kind": "result",
+        "definition": "the_winter_rescue:deployer_design",
+        "title": "knowledge.the_winter_rescue.deployer_design.title"
+      },
+      "burner": {
+        "kind": "result",
+        "definition": "the_winter_rescue:blaze_burner_design",
+        "title": "knowledge.the_winter_rescue.blaze_burner_design.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "deployer",
+      "burner"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "deployer",
+          "burner"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "assembly_line",
+    "effects": {
+      "ebf7580a48194e65": "the_winter_rescue:circuit_base_design"
+    },
+    "partial_idea": "the_winter_rescue:circuit_board"
+  },
+  "stages": [
+    {
+      "id": "wiring",
+      "title": "knowledge.the_winter_rescue.circuit_board.wiring.title",
+      "method": "knowledge.the_winter_rescue.circuit_board.wiring.method",
+      "completion_recipes": [
+        "the_winter_rescue:research/pcb_base"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.circuit_board.wiring.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "route",
+            "title": "knowledge.the_winter_rescue.circuit_board.wiring.title",
+            "type": "minigame",
+            "game": "frostedresearch:foldline",
+            "level": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "knowledge.the_winter_rescue.circuit_board.trial.title",
+      "method": "knowledge.the_winter_rescue.circuit_board.trial.method",
+      "conclusion": "knowledge.the_winter_rescue.circuit_board.trial.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.circuit_board.trial.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "item",
+                "title": "knowledge.the_winter_rescue.circuit_board.trial.target",
+                "conditions": [
+                  {
+                    "field": "object",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "immersiveengineering:circuit_board"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.circuit_board.trial.note"
+        }
+      ]
+    }
+  ]
+}

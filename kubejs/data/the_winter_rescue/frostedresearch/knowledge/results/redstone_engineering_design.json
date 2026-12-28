@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.redstone_engineering_design.title",
+  "body": "knowledge.the_winter_rescue.redstone_engineering_design.body",
+  "icon": "immersiveengineering:rs_engineering",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:redstone_engineering_design",
+    "recipes": [
+      "the_winter_rescue:research/rs_engineering"
+    ]
+  }
+}

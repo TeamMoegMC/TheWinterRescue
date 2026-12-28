@@ -1,0 +1,116 @@
+{
+  "title": "knowledge.the_winter_rescue.induction_generation.project.title",
+  "body": "knowledge.the_winter_rescue.induction_generation.project.body",
+  "icon": "steampowered:alternator",
+  "results": [
+    "the_winter_rescue:alternator_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:induction_generation",
+        "title": "knowledge.the_winter_rescue.induction_generation.idea.title"
+      },
+      "engine": {
+        "kind": "result",
+        "definition": "the_winter_rescue:bronze_steam_engine_design",
+        "title": "knowledge.the_winter_rescue.steam_powerd.bronze_steam_engine"
+      },
+      "crafter": {
+        "kind": "result",
+        "definition": "the_winter_rescue:mechanical_crafter_design",
+        "title": "knowledge.the_winter_rescue.mechanical_crafter_design.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "engine",
+      "crafter"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "engine",
+          "crafter"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "electromagnetics",
+    "effects": {
+      "33b90660c1b843e6": "the_winter_rescue:alternator_design"
+    },
+    "partial_idea": "the_winter_rescue:induction_generation"
+  },
+  "stages": [
+    {
+      "id": "drawing",
+      "title": "knowledge.the_winter_rescue.induction_generation.drawing.title",
+      "method": "knowledge.the_winter_rescue.induction_generation.drawing.method",
+      "completion_recipes": [
+        "the_winter_rescue:mechanical_crafting/alternator"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.induction_generation.drawing.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "draw_section",
+            "title": "knowledge.the_winter_rescue.induction_generation.drawing.title",
+            "type": "minigame",
+            "game": "the_winter_rescue:drafting/alternator_section"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "knowledge.the_winter_rescue.induction_generation.trial.title",
+      "method": "knowledge.the_winter_rescue.induction_generation.trial.method",
+      "conclusion": "knowledge.the_winter_rescue.induction_generation.trial.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.induction_generation.trial.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "block",
+                "title": "knowledge.the_winter_rescue.induction_generation.trial.target",
+                "conditions": [
+                  {
+                    "field": "object",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "immersiveengineering:furnace_heater"
+                    }
+                  },
+                  {
+                    "field": "block_state.active",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "true"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.induction_generation.trial.note"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "title": "knowledge.the_winter_rescue.electrolysis.project.title",
+  "body": "knowledge.the_winter_rescue.electrolysis.project.body",
+  "icon": "immersiveindustry:electrolyzer",
+  "results": [
+    "the_winter_rescue:electrolyzer_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:electrolysis",
+        "title": "knowledge.the_winter_rescue.electrolysis.idea.title"
+      },
+      "chamber": {
+        "kind": "result",
+        "definition": "the_winter_rescue:burning_chamber_design",
+        "title": "knowledge.the_winter_rescue.burning_chamber_design.title"
+      },
+      "base": {
+        "kind": "result",
+        "definition": "the_winter_rescue:circuit_base_design",
+        "title": "knowledge.the_winter_rescue.circuit_base_design.title"
+      },
+      "alternator": {
+        "kind": "result",
+        "definition": "the_winter_rescue:alternator_design",
+        "title": "knowledge.the_winter_rescue.alternator_design.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "chamber",
+      "base",
+      "alternator"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "chamber",
+          "base",
+          "alternator"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "electrolyzer",
+    "effects": {
+      "3f1dfd24a4324bae": "the_winter_rescue:electrolyzer_design"
+    },
+    "partial_idea": "the_winter_rescue:electrolysis"
+  },
+  "stages": [
+    {
+      "id": "estimate",
+      "title": "knowledge.the_winter_rescue.electrolysis.estimate.title",
+      "method": "knowledge.the_winter_rescue.electrolysis.estimate.method",
+      "completion_recipes": [
+        "the_winter_rescue:mechanical_crafting/electrolyzer"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.electrolysis.estimate.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "work_out",
+            "title": "knowledge.the_winter_rescue.electrolysis.estimate.title",
+            "type": "calculation",
+            "level": 5,
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "knowledge.the_winter_rescue.electrolysis.trial.title",
+      "method": "knowledge.the_winter_rescue.electrolysis.trial.method",
+      "conclusion": "knowledge.the_winter_rescue.electrolysis.trial.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.electrolysis.trial.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "item",
+                "title": "knowledge.the_winter_rescue.electrolysis.trial.target",
+                "conditions": [
+                  {
+                    "field": "object",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "frostedheart:sodium_hydroxide_dust"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.electrolysis.trial.note"
+        }
+      ]
+    }
+  ]
+}

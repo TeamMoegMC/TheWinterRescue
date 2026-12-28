@@ -1,0 +1,106 @@
+{
+  "title": "knowledge.the_winter_rescue.industrial_structure.project.title",
+  "body": "knowledge.the_winter_rescue.industrial_structure.project.body",
+  "icon": "immersiveengineering:light_engineering",
+  "results": [
+    "the_winter_rescue:light_engineering_design",
+    "the_winter_rescue:redstone_engineering_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:industrial_structure",
+        "title": "knowledge.the_winter_rescue.industrial_structure.idea.title"
+      },
+      "motor": {
+        "kind": "result",
+        "definition": "the_winter_rescue:small_motor_design",
+        "title": "knowledge.the_winter_rescue.small_motor_design.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "motor"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "motor"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "multiblock_structure",
+    "effects": {
+      "d16d016f4df84131": "the_winter_rescue:light_engineering_design",
+      "ee10ccb46fc6449e": "the_winter_rescue:redstone_engineering_design"
+    },
+    "partial_idea": "the_winter_rescue:industrial_structure"
+  },
+  "stages": [
+    {
+      "id": "drawing",
+      "title": "knowledge.the_winter_rescue.industrial_structure.drawing.title",
+      "method": "knowledge.the_winter_rescue.industrial_structure.drawing.method",
+      "conclusion": "knowledge.the_winter_rescue.industrial_structure.drawing.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "draw_frame",
+            "title": "knowledge.the_winter_rescue.industrial_structure.drawing.title",
+            "type": "minigame",
+            "game": "the_winter_rescue:drafting/machine_frame"
+          }
+        }
+      ]
+    },
+    {
+      "id": "assembly",
+      "title": "knowledge.the_winter_rescue.industrial_structure.assembly.title",
+      "method": "knowledge.the_winter_rescue.industrial_structure.assembly.method",
+      "conclusion": "knowledge.the_winter_rescue.industrial_structure.assembly.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "assemble",
+            "title": "knowledge.the_winter_rescue.industrial_structure.assembly.title",
+            "type": "experiment",
+            "duration": 200,
+            "materials": [
+              {
+                "tag": "forge:plates/aluminum",
+                "count": 4
+              },
+              {
+                "item": "immersiveengineering:component_iron",
+                "count": 4
+              },
+              {
+                "tag": "forge:ingots/steel",
+                "count": 1
+              }
+            ],
+            "space": {
+              "site": {
+                "size": 5,
+                "height": 5
+              },
+              "exposure": "enclosed"
+            },
+            "result": {
+              "item": "immersiveengineering:light_engineering",
+              "count": 2
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "inputs": [
+    {
+      "name": "wheel",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "steampowered:bronze_flywheel"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.induction_generation.wheel"
+    },
+    {
+      "name": "coil",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "immersiveengineering:wirecoil_copper"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.induction_generation.coil"
+    }
+  ],
+  "optional_knowledge": [],
+  "hints": [
+    "knowledge.the_winter_rescue.induction_generation.link.hint1",
+    "knowledge.the_winter_rescue.induction_generation.link.hint2",
+    "knowledge.the_winter_rescue.induction_generation.link.hint3"
+  ],
+  "output": "the_winter_rescue:induction_generation"
+}

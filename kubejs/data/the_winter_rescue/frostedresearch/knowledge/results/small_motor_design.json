@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.small_motor_design.title",
+  "body": "knowledge.the_winter_rescue.small_motor_design.body",
+  "icon": "kubejs:motor",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:small_motor_design",
+    "recipes": [
+      "the_winter_rescue:research/motor"
+    ]
+  }
+}

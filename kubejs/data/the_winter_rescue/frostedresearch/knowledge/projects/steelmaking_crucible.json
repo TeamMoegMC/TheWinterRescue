@@ -1,0 +1,110 @@
+{
+  "title": "knowledge.the_winter_rescue.steelmaking_crucible.project.title",
+  "body": "knowledge.the_winter_rescue.steelmaking_crucible.project.body",
+  "icon": "immersiveindustry:crucible",
+  "results": [
+    "the_winter_rescue:burning_chamber_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:steelmaking_crucible",
+        "title": "knowledge.the_winter_rescue.steelmaking_crucible.idea.title"
+      },
+      "burner": {
+        "kind": "result",
+        "definition": "the_winter_rescue:blaze_burner_design",
+        "title": "knowledge.the_winter_rescue.blaze_burner_design.title"
+      },
+      "alternator": {
+        "kind": "result",
+        "definition": "the_winter_rescue:alternator_design",
+        "title": "knowledge.the_winter_rescue.alternator_design.title"
+      },
+      "furnace": {
+        "kind": "result",
+        "definition": "the_winter_rescue:blast_furnace_construction",
+        "title": "knowledge.the_winter_rescue.blast_furnace.blast_furnace_construction"
+      }
+    },
+    "start_all": [
+      "idea",
+      "burner",
+      "alternator",
+      "furnace"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "burner",
+          "alternator",
+          "furnace"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "crucible",
+    "effects": {
+      "6e6cf95ee4324e31": "the_winter_rescue:burning_chamber_design"
+    },
+    "partial_idea": "the_winter_rescue:steelmaking_crucible"
+  },
+  "stages": [
+    {
+      "id": "lining",
+      "title": "knowledge.the_winter_rescue.steelmaking_crucible.lining.title",
+      "method": "knowledge.the_winter_rescue.steelmaking_crucible.lining.method",
+      "completion_recipes": [
+        "the_winter_rescue:research/burning_chamber"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.steelmaking_crucible.lining.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "fit_lining",
+            "title": "knowledge.the_winter_rescue.steelmaking_crucible.lining.title",
+            "type": "minigame",
+            "game": "frostedresearch:nesting_fill"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "knowledge.the_winter_rescue.steelmaking_crucible.trial.title",
+      "method": "knowledge.the_winter_rescue.steelmaking_crucible.trial.method",
+      "conclusion": "knowledge.the_winter_rescue.steelmaking_crucible.trial.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.steelmaking_crucible.trial.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "item",
+                "title": "knowledge.the_winter_rescue.steelmaking_crucible.trial.target",
+                "conditions": [
+                  {
+                    "field": "object",
+                    "operator": "tag",
+                    "tag": "forge:ingots/steel"
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.steelmaking_crucible.trial.note"
+        }
+      ]
+    }
+  ]
+}

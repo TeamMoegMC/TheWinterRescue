@@ -1,0 +1,44 @@
+{
+  "title": "knowledge.the_winter_rescue.induction_generation.idea.title",
+  "body": "knowledge.the_winter_rescue.induction_generation.idea.body",
+  "icon": [
+    "steampowered:bronze_flywheel",
+    "immersiveengineering:wirecoil_copper"
+  ],
+  "projects": [
+    "the_winter_rescue:induction_generation"
+  ],
+  "acquisition": {
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:bronze_steam_engine_design",
+        "title": "knowledge.the_winter_rescue.steam_powerd.bronze_steam_engine"
+      },
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:mechanical_crafter_design",
+        "title": "knowledge.the_winter_rescue.mechanical_crafter_design.title"
+      }
+    ],
+    "chance": 1,
+    "triggers": [
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:bronze_steam_engine_design",
+          "title": "knowledge.the_winter_rescue.steam_powerd.bronze_steam_engine"
+        }
+      },
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:mechanical_crafter_design",
+          "title": "knowledge.the_winter_rescue.mechanical_crafter_design.title"
+        }
+      }
+    ]
+  }
+}

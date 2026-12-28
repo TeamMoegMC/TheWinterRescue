@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.electrolyzer_design.title",
+  "body": "knowledge.the_winter_rescue.electrolyzer_design.body",
+  "icon": "immersiveindustry:electrolyzer",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:electrolyzer_design",
+    "recipes": [
+      "the_winter_rescue:mechanical_crafting/electrolyzer"
+    ]
+  }
+}

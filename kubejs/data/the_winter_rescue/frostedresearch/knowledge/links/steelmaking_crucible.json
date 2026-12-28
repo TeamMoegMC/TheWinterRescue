@@ -1,0 +1,43 @@
+{
+  "inputs": [
+    {
+      "name": "brick",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "frostedheart:high_refractory_bricks"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.steelmaking_crucible.brick"
+    },
+    {
+      "name": "preheater",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "immersiveengineering:blastfurnace_preheater"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.steelmaking_crucible.preheater"
+    }
+  ],
+  "optional_knowledge": [],
+  "hints": [
+    "knowledge.the_winter_rescue.steelmaking_crucible.link.hint1",
+    "knowledge.the_winter_rescue.steelmaking_crucible.link.hint2",
+    "knowledge.the_winter_rescue.steelmaking_crucible.link.hint3"
+  ],
+  "output": "the_winter_rescue:steelmaking_crucible"
+}

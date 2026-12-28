@@ -233,6 +233,8 @@
 			description: [
 				"{quest.twr.1F2BD4A72596B287.description.1}"
 				"{quest.twr.1F2BD4A72596B287.description.2}"
+				"{quest.twr.1F2BD4A72596B287.description.3}"
+				"{quest.twr.1F2BD4A72596B287.description.4}"
 			]
 			hide_until_deps_visible: false
 			id: "1F2BD4A72596B287"
@@ -861,6 +863,7 @@
 			description: [
 				"{quest.twr.7F84766122DC4753.description.1}"
 				"{quest.twr.7F84766122DC4753.description.2}"
+				"{quest.twr.7F84766122DC4753.description.3}"
 			]
 			id: "7F84766122DC4753"
 			rewards: [

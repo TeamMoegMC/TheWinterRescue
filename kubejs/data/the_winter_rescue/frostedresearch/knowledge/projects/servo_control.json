@@ -1,0 +1,117 @@
+{
+  "title": "knowledge.the_winter_rescue.servo_control.project.title",
+  "body": "knowledge.the_winter_rescue.servo_control.project.body",
+  "icon": "kubejs:servo_core",
+  "results": [
+    "the_winter_rescue:small_motor_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:servo_control",
+        "title": "knowledge.the_winter_rescue.servo_control.idea.title"
+      },
+      "cell": {
+        "kind": "result",
+        "definition": "the_winter_rescue:electrolyzer_design",
+        "title": "knowledge.the_winter_rescue.electrolyzer_design.title"
+      },
+      "base": {
+        "kind": "result",
+        "definition": "the_winter_rescue:circuit_base_design",
+        "title": "knowledge.the_winter_rescue.circuit_base_design.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "cell",
+      "base"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "cell",
+          "base"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": [
+    {
+      "research": "electromagnetics",
+      "effects": {
+        "deac752e9d6c4f95": "the_winter_rescue:small_motor_design"
+      },
+      "partial_idea": "the_winter_rescue:induction_generation",
+      "import_only": true
+    },
+    {
+      "research": "assembly_line",
+      "effects": {
+        "5d98e60b4c0a4a10": "the_winter_rescue:small_motor_design"
+      },
+      "partial_idea": "the_winter_rescue:circuit_board",
+      "import_only": true
+    }
+  ],
+  "stages": [
+    {
+      "id": "layout",
+      "title": "knowledge.the_winter_rescue.servo_control.layout.title",
+      "method": "knowledge.the_winter_rescue.servo_control.layout.method",
+      "completion_recipes": [
+        "the_winter_rescue:research/motor"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.servo_control.layout.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "fit_motor",
+            "title": "knowledge.the_winter_rescue.servo_control.layout.title",
+            "type": "minigame",
+            "game": "frostedresearch:nesting_pack"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "knowledge.the_winter_rescue.servo_control.trial.title",
+      "method": "knowledge.the_winter_rescue.servo_control.trial.method",
+      "conclusion": "knowledge.the_winter_rescue.servo_control.trial.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.servo_control.trial.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "item",
+                "title": "knowledge.the_winter_rescue.servo_control.trial.target",
+                "conditions": [
+                  {
+                    "field": "object",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "kubejs:servo_core"
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

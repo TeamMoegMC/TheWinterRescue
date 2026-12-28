@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.burning_chamber_design.title",
+  "body": "knowledge.the_winter_rescue.burning_chamber_design.body",
+  "icon": "immersiveindustry:burning_chamber",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:burning_chamber_design",
+    "recipes": [
+      "the_winter_rescue:research/burning_chamber"
+    ]
+  }
+}

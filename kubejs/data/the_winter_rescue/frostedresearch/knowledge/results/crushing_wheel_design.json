@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.crushing_wheel_design.title",
+  "body": "knowledge.the_winter_rescue.crushing_wheel_design.body",
+  "icon": "create:crushing_wheel",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:crushing_wheel_design",
+    "recipes": [
+      "the_winter_rescue:mechanical_crafting/crushing_wheel"
+    ]
+  }
+}

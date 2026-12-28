@@ -1,0 +1,44 @@
+{
+  "title": "knowledge.the_winter_rescue.circuit_board.idea.title",
+  "body": "knowledge.the_winter_rescue.circuit_board.idea.body",
+  "icon": [
+    "immersiveengineering:treated_wood_horizontal",
+    "immersiveengineering:wirecoil_copper"
+  ],
+  "projects": [
+    "the_winter_rescue:circuit_board"
+  ],
+  "acquisition": {
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:deployer_design",
+        "title": "knowledge.the_winter_rescue.deployer_design.title"
+      },
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:blaze_burner_design",
+        "title": "knowledge.the_winter_rescue.blaze_burner_design.title"
+      }
+    ],
+    "chance": 1,
+    "triggers": [
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:deployer_design",
+          "title": "knowledge.the_winter_rescue.deployer_design.title"
+        }
+      },
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:blaze_burner_design",
+          "title": "knowledge.the_winter_rescue.blaze_burner_design.title"
+        }
+      }
+    ]
+  }
+}

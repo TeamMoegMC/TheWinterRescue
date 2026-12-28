@@ -1910,6 +1910,15 @@ ServerEvents.recipes((event) => {
                 R: "minecraft:redstone"
             }
         ],
+        [
+            "kubejs:pcb_base", [
+                "C",
+                "W"
+            ], {
+                C: "immersiveengineering:wirecoil_copper",
+                W: "#forge:treated_wood"
+            }
+        ],
     ]
     addShapedRecipes.forEach((recipe, index) => {
         let [
@@ -1947,6 +1956,9 @@ ServerEvents.recipes((event) => {
         if (recipe[0] === "create:shaft") id = "the_winter_rescue:research/shaft_from_iron_rods"
         if (recipe[0] === "frostedheart:heat_pipe") id = "the_winter_rescue:research/heat_pipe"
         if (recipe[0] === "frostedheart:charger") id = "the_winter_rescue:research/charger"
+        if (recipe[0] === "kubejs:pcb_base") id = "the_winter_rescue:research/pcb_base"
+        if (recipe[0] === "kubejs:motor") id = "the_winter_rescue:research/motor"
+        if (recipe[0] === "immersiveengineering:rs_engineering") id = "the_winter_rescue:research/rs_engineering"
         const prospectingTool = /^frostedheart:((?:copper|iron|steel)_(?:core_spade|geologists_hammer)|(?:iron|steel)_pro_pick)$/.exec(recipe[0])
         if (prospectingTool) id = "the_winter_rescue:research/" + prospectingTool[1]
         kubejs.shaped(output, pattern, keys).id(id)

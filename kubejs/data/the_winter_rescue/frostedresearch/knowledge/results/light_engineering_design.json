@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.light_engineering_design.title",
+  "body": "knowledge.the_winter_rescue.light_engineering_design.body",
+  "icon": "immersiveengineering:light_engineering",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:light_engineering_design",
+    "recipes": [
+      "the_winter_rescue:research/light_engineering"
+    ]
+  }
+}
