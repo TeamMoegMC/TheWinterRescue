@@ -392,6 +392,30 @@
 			y: -6.0d
 		}
 		{
+			dependencies: ["4DD7D3E4613000E4"]
+			description: [
+				"{quest.twr.2D7C04E9B15A8F63.description.1}"
+				"{quest.twr.2D7C04E9B15A8F63.description.2}"
+			]
+			hide_until_deps_visible: false
+			id: "2D7C04E9B15A8F63"
+			optional: true
+			rewards: [{
+				id: "38A6F2D9510CB74E"
+				team_reward: true
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "{quest.twr.2D7C04E9B15A8F63.subtitle}"
+			tasks: [{
+				id: "74E3B8A1D06F952C"
+				item: "immersiveengineering:revolver"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -6.0d
+		}
+		{
 			description: [
 				"{quest.twr.506C01A9BE167F7F.description.1}"
 				"{quest.twr.506C01A9BE167F7F.description.2}"

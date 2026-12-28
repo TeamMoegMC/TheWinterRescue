@@ -1,0 +1,37 @@
+{
+  "inputs": [
+    {
+      "name": "refugee",
+      "kind": "observation",
+      "observation_type": "entity",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "tag",
+          "tag": "the_winter_rescue:research/refugees"
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.relief_supplies.refugee"
+    },
+    {
+      "name": "food",
+      "kind": "observation",
+      "observation_type": "item",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "tag",
+          "tag": "frostedheart:refugee_needs"
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.relief_supplies.food"
+    }
+  ],
+  "optional_knowledge": [],
+  "hints": [
+    "knowledge.the_winter_rescue.relief_supplies.link.hint1",
+    "knowledge.the_winter_rescue.relief_supplies.link.hint2",
+    "knowledge.the_winter_rescue.relief_supplies.link.hint3"
+  ],
+  "output": "the_winter_rescue:relief_supplies"
+}

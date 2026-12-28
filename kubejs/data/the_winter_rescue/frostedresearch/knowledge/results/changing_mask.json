@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.changing_mask.title",
+  "body": "knowledge.the_winter_rescue.changing_mask.body",
+  "icon": "minecraft:player_head",
+  "result": {
+    "type": "prototype",
+    "id": "the_winter_rescue:changing_mask",
+    "modifiers": {
+      "frostedheart:villager_forgiveness": 5
+    }
+  }
+}

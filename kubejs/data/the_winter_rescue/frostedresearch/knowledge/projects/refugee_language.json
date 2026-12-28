@@ -1,0 +1,160 @@
+{
+  "title": "knowledge.the_winter_rescue.refugee_language.project.title",
+  "body": "knowledge.the_winter_rescue.refugee_language.project.body",
+  "icon": "minecraft:writable_book",
+  "results": [
+    "the_winter_rescue:refugee_language"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:refugee_language",
+        "title": "knowledge.the_winter_rescue.refugee_language.idea.title"
+      }
+    },
+    "start_all": [
+      "idea"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "villager_language",
+    "effects": {
+      "eeab036539724864": "the_winter_rescue:refugee_language"
+    },
+    "partial_idea": "the_winter_rescue:refugee_language",
+    "carry_item_rewards": true,
+    "legacy_rewards_only": true
+  },
+  "stages": [
+    {
+      "id": "ask",
+      "title": "knowledge.the_winter_rescue.refugee_language.ask.title",
+      "method": "knowledge.the_winter_rescue.refugee_language.ask.method",
+      "conclusion": "knowledge.the_winter_rescue.refugee_language.ask.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "bread",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.refugee_language.ask.bread",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "entity",
+                "title": "knowledge.the_winter_rescue.refugee_language.ask.bread.target",
+                "conditions": [
+                  {
+                    "field": "object",
+                    "operator": "tag",
+                    "tag": "the_winter_rescue:research/refugees"
+                  },
+                  {
+                    "field": "context.refugee_word",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "bread"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.refugee_language.ask.bread.note"
+        },
+        {
+          "requirement": {
+            "id": "water",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.refugee_language.ask.water",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "entity",
+                "title": "knowledge.the_winter_rescue.refugee_language.ask.water.target",
+                "conditions": [
+                  {
+                    "field": "object",
+                    "operator": "tag",
+                    "tag": "the_winter_rescue:research/refugees"
+                  },
+                  {
+                    "field": "context.refugee_word",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "water"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.refugee_language.ask.water.note"
+        },
+        {
+          "requirement": {
+            "id": "fire",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.refugee_language.ask.fire",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "entity",
+                "title": "knowledge.the_winter_rescue.refugee_language.ask.fire.target",
+                "conditions": [
+                  {
+                    "field": "object",
+                    "operator": "tag",
+                    "tag": "the_winter_rescue:research/refugees"
+                  },
+                  {
+                    "field": "context.refugee_word",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "fire"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.refugee_language.ask.fire.note"
+        }
+      ]
+    },
+    {
+      "id": "cards",
+      "title": "knowledge.the_winter_rescue.refugee_language.cards.title",
+      "method": "knowledge.the_winter_rescue.refugee_language.cards.method",
+      "conclusion": "knowledge.the_winter_rescue.refugee_language.cards.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "match_the_cards",
+            "title": "knowledge.the_winter_rescue.refugee_language.cards.title",
+            "type": "calculation",
+            "level": 4,
+            "count": 1
+          }
+        }
+      ]
+    }
+  ]
+}

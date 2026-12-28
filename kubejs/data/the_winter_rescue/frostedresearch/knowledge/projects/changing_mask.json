@@ -1,0 +1,100 @@
+{
+  "title": "knowledge.the_winter_rescue.changing_mask.project.title",
+  "body": "knowledge.the_winter_rescue.changing_mask.project.body",
+  "icon": "minecraft:player_head",
+  "results": [
+    "the_winter_rescue:changing_mask"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:changing_mask",
+        "title": "knowledge.the_winter_rescue.changing_mask.idea.title"
+      },
+      "language": {
+        "kind": "result",
+        "definition": "the_winter_rescue:refugee_language",
+        "title": "knowledge.the_winter_rescue.refugee_language.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "language"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "language"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "changing_mask",
+    "effects": {
+      "bca5e148a828478b": "the_winter_rescue:changing_mask"
+    },
+    "partial_idea": "the_winter_rescue:changing_mask"
+  },
+  "stages": [
+    {
+      "id": "mirror",
+      "title": "knowledge.the_winter_rescue.changing_mask.mirror.title",
+      "method": "knowledge.the_winter_rescue.changing_mask.mirror.method",
+      "conclusion": "knowledge.the_winter_rescue.changing_mask.mirror.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "light_the_face",
+            "title": "knowledge.the_winter_rescue.changing_mask.mirror.title",
+            "type": "minigame",
+            "game": "frostedresearch:foldline",
+            "level": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "paint",
+      "title": "knowledge.the_winter_rescue.changing_mask.paint.title",
+      "method": "knowledge.the_winter_rescue.changing_mask.paint.method",
+      "conclusion": "knowledge.the_winter_rescue.changing_mask.paint.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "make_the_mask",
+            "title": "knowledge.the_winter_rescue.changing_mask.paint.task",
+            "type": "experiment",
+            "duration": 1000,
+            "materials": [
+              {
+                "item": "minecraft:leather_helmet",
+                "count": 1
+              },
+              {
+                "item": "minecraft:white_dye",
+                "count": 4
+              },
+              {
+                "item": "minecraft:red_dye",
+                "count": 4
+              }
+            ],
+            "space": {
+              "site": {
+                "size": 5,
+                "height": 5
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

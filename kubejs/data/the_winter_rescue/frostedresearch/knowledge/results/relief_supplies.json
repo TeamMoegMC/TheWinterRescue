@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.relief_supplies.title",
+  "body": "knowledge.the_winter_rescue.relief_supplies.body",
+  "icon": "frostedheart:military_rations",
+  "result": {
+    "type": "prototype",
+    "id": "the_winter_rescue:relief_supplies",
+    "modifiers": {
+      "frostedheart:villager_relationship": 10
+    }
+  }
+}

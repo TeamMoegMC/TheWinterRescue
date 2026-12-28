@@ -1,0 +1,17 @@
+{
+  "title": "knowledge.the_winter_rescue.revolver_design.title",
+  "body": "knowledge.the_winter_rescue.revolver_design.body",
+  "icon": "immersiveengineering:revolver",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:revolver_design",
+    "recipes": [
+      "immersiveengineering:crafting/revolver",
+      "immersiveengineering:crafting/gunpart_barrel",
+      "immersiveengineering:crafting/gunpart_drum",
+      "immersiveengineering:crafting/gunpart_hammer",
+      "immersiveengineering:crafting/empty_casing",
+      "twr:blueprint_bullet"
+    ]
+  }
+}

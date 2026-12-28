@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.memorial.title",
+  "body": "knowledge.the_winter_rescue.memorial.body",
+  "icon": "minecraft:chiseled_stone_bricks",
+  "result": {
+    "type": "prototype",
+    "id": "the_winter_rescue:memorial",
+    "modifiers": {
+      "frostedheart:villager_forgiveness": 5
+    }
+  }
+}

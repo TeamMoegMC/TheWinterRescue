@@ -1,0 +1,20 @@
+{
+  "title": "knowledge.the_winter_rescue.refugee_language.idea.title",
+  "body": "knowledge.the_winter_rescue.refugee_language.idea.body",
+  "icon": [
+    "minecraft:writable_book",
+    "frostedheart:rye_bread"
+  ],
+  "projects": [
+    "the_winter_rescue:refugee_language"
+  ],
+  "acquisition": {
+    "required": [],
+    "chance": 1,
+    "triggers": [
+      {
+        "event": "frostedheart:language_barrier"
+      }
+    ]
+  }
+}

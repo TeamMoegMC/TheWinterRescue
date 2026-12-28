@@ -1133,7 +1133,7 @@
 	"quest.twr.0CF09A0965515E7C.45E3A54D37452470.title": "找到流浪难民",
 	"quest.twr.0CF09A0965515E7C.title": "招募居民",
 	"quest.twr.0CF09A0965515E7C.description.1": "能量塔开启后，每天早上都有机会来一批&l流浪难民&r（通常1~3人）。他们出现在能量塔周围8~24格处，并朝能量塔聚拢。晴朗温暖的日子来得更多，寒潮和暴风雪时更少。",
-	"quest.twr.0CF09A0965515E7C.description.2": "走到难民身边右键交谈，可以选择&e与难民交易&r，或&e将难民招募至你的城镇&r。招募时要站得足够近，而且城镇里必须还有&l空余的住宅床位&r。",
+	"quest.twr.0CF09A0965515E7C.description.2": "走到难民身边右键，可以&e将难民招募至你的城镇&r。要站得足够近，城镇里还得有&l空余的住宅床位&r。想&e与难民交易&r，得先听懂他们的话。",
 	"quest.twr.0CF09A0965515E7C.description.3": "难民不会一直等下去：他们最多停留3天；如果某天早上城镇里没有空余住房，他们当天就会离开。所以，先把住宅建好再迎接他们吧。",
 	"quest.twr.0CF09A0965515E7C.description.4": "寒潮中赶来的难民有时是本领出众但身体虚弱的幸存者，招募后要好好照顾。",
 	"quest.twr.0CF09A0965515E7C.description.5": "除了被能量塔吸引来的难民，在野外也可能遇到流浪难民。",
@@ -1302,5 +1302,14 @@
 	"quest.twr.5C2E97B4D1F60A38.subtitle": "一背包变成半背包",
 	"quest.twr.5C2E97B4D1F60A38.description.1": "我不可能带一背包保温杯吧，太蠢了。",
 	"quest.twr.5C2E97B4D1F60A38.description.2": "拿到&b铝板&r，就会想到「高级保温杯」。先在绘图台完成这项研究。",
+	"quest.twr.5B8E2C71D94FA036.title": "听懂他们的话",
+	"quest.twr.5B8E2C71D94FA036.subtitle": "“Khleb”是什么？",
+	"quest.twr.5B8E2C71D94FA036.6C1A9F43E7B2D805.title": "坐下来和难民谈谈",
+	"quest.twr.5B8E2C71D94FA036.description.1": "他说了一大串，你点点头。他也点点头。谁也没听懂谁。",
+	"quest.twr.5B8E2C71D94FA036.description.2": "先在绘图台完成「听懂他们的话」研究。拿着&b吃的&r、&b喝的&r或&b能烧的&r检视难民，他会告诉你那叫什么。",
+	"quest.twr.5B8E2C71D94FA036.description.3": "听懂以后，多聊几句。后面还有人在路上。",
+	"quest.twr.2D7C04E9B15A8F63.subtitle": "以理服人",
+	"quest.twr.2D7C04E9B15A8F63.description.1": "狼不讲道理，有些人也不讲。",
+	"quest.twr.2D7C04E9B15A8F63.description.2": "&b掠夺者前哨站&r和&b灯塔&r的箱子里，偶尔能翻出一把旧左轮。先在绘图台完成「左轮手枪」研究，才造得出第二把。",
 	"quest.twr.1AE8EE4FF83DEF7F.subtitle": "长冬中的一座灯塔"
 }

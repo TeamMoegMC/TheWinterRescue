@@ -1,0 +1,41 @@
+{
+  "inputs": [
+    {
+      "name": "refugee",
+      "kind": "observation",
+      "observation_type": "entity",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "tag",
+          "tag": "the_winter_rescue:research/refugees"
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.refugee_language.refugee"
+    },
+    {
+      "name": "book",
+      "kind": "observation",
+      "observation_type": "item",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "minecraft:book"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.refugee_language.book"
+    }
+  ],
+  "optional_knowledge": [],
+  "hints": [
+    "knowledge.the_winter_rescue.refugee_language.link.hint1",
+    "knowledge.the_winter_rescue.refugee_language.link.hint2",
+    "knowledge.the_winter_rescue.refugee_language.link.hint3"
+  ],
+  "output": "the_winter_rescue:refugee_language"
+}

@@ -224,6 +224,35 @@
 		{
 			dependencies: ["0CF09A0965515E7C"]
 			description: [
+				"{quest.twr.5B8E2C71D94FA036.description.1}"
+				"{quest.twr.5B8E2C71D94FA036.description.2}"
+				"{quest.twr.5B8E2C71D94FA036.description.3}"
+			]
+			icon: "minecraft:writable_book"
+			id: "5B8E2C71D94FA036"
+			optional: true
+			rewards: [{
+				id: "1E5D7A30C4F98B26"
+				team_reward: true
+				type: "xp"
+				xp: 20
+			}]
+			subtitle: "{quest.twr.5B8E2C71D94FA036.subtitle}"
+			tasks: [{
+				icon: "frostedheart:wandering_refugee_spawn_egg"
+				id: "6C1A9F43E7B2D805"
+				stat: "minecraft:talked_to_villager"
+				title: "{quest.twr.5B8E2C71D94FA036.6C1A9F43E7B2D805.title}"
+				type: "stat"
+				value: 1
+			}]
+			title: "{quest.twr.5B8E2C71D94FA036.title}"
+			x: -3.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0CF09A0965515E7C"]
+			description: [
 				"{quest.twr.6D8A647772B35E0E.description.1}"
 				"{quest.twr.6D8A647772B35E0E.description.2}"
 				"{quest.twr.6D8A647772B35E0E.description.3}"

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:chiseled_stone_bricks",
+    "minecraft:chiseled_deepslate",
+    "minecraft:chiseled_polished_blackstone",
+    "minecraft:chiseled_sandstone",
+    "minecraft:chiseled_red_sandstone",
+    "minecraft:chiseled_quartz_block",
+    "minecraft:chiseled_nether_bricks"
+  ]
+}

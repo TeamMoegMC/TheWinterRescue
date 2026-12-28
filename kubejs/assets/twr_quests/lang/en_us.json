@@ -1133,7 +1133,7 @@
 	"quest.twr.0CF09A0965515E7C.45E3A54D37452470.title": "Find a Wandering Refugee",
 	"quest.twr.0CF09A0965515E7C.title": "Recruit Residents",
 	"quest.twr.0CF09A0965515E7C.description.1": "While your generator is running, a group of &lWandering Refugees&r (usually 1 to 3) may arrive each morning. They appear 8 to 24 blocks from the generator and gather around it. More come on warm, sunny days and fewer during cold spells and blizzards.",
-	"quest.twr.0CF09A0965515E7C.description.2": "Walk up to a refugee and right-click to talk. You can &etrade&r with them or &erecruit them to your town&r. To recruit, you must stand close enough and your town must have a &lfree place in a house&r.",
+	"quest.twr.0CF09A0965515E7C.description.2": "Walk up to a refugee and right-click to &erecruit them to your town&r. Stand close enough, and make sure your town has a &lfree place in a house&r. To &etrade&r with them, you have to understand them first.",
 	"quest.twr.0CF09A0965515E7C.description.3": "Refugees will not wait forever: they stay at most 3 days, and they leave on any morning your town has no free housing. Build houses before they arrive.",
 	"quest.twr.0CF09A0965515E7C.description.4": "Refugees who arrive during a cold spell are sometimes skilled but weakened survivors. Take good care of them after recruiting.",
 	"quest.twr.0CF09A0965515E7C.description.5": "Besides those drawn by the generator, you may also meet wandering refugees out in the wild.",
@@ -1302,5 +1302,14 @@
 	"quest.twr.5C2E97B4D1F60A38.subtitle": "From a Bagful to Half a Bagful",
 	"quest.twr.5C2E97B4D1F60A38.description.1": "I can't walk around with a bag full of thermoses. That would be silly.",
 	"quest.twr.5C2E97B4D1F60A38.description.2": "Once you have &bAluminum Plates&r, the Advanced Thermos will come to mind. Complete that research at the drawing desk first.",
+	"quest.twr.5B8E2C71D94FA036.title": "What the Refugees Say",
+	"quest.twr.5B8E2C71D94FA036.subtitle": "What Is “Khleb”?",
+	"quest.twr.5B8E2C71D94FA036.6C1A9F43E7B2D805.title": "Sit down and talk with a refugee",
+	"quest.twr.5B8E2C71D94FA036.description.1": "They say a great deal. You nod. They nod back. Nobody has understood a word.",
+	"quest.twr.5B8E2C71D94FA036.description.2": "Complete What the Refugees Say at the drawing desk first. Hold something to &beat&r, &bdrink&r or &bburn&r while you inspect a refugee, and they will tell you what it is called.",
+	"quest.twr.5B8E2C71D94FA036.description.3": "Once you understand them, stay for a chat. There are more people on the way.",
+	"quest.twr.2D7C04E9B15A8F63.subtitle": "A Convincing Argument",
+	"quest.twr.2D7C04E9B15A8F63.description.1": "Wolves don't listen to reason. Neither do some people.",
+	"quest.twr.2D7C04E9B15A8F63.description.2": "Now and then an old revolver turns up in the chests of a &bPillager Outpost&r or a &blighthouse&r. To make a second one, complete the Revolver research at the drawing desk first.",
 	"quest.twr.1AE8EE4FF83DEF7F.subtitle": "A Beacon in the Long Winter"
 }

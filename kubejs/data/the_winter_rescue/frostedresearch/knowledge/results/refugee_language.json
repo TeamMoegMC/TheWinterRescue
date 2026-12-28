@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.refugee_language.title",
+  "body": "knowledge.the_winter_rescue.refugee_language.body",
+  "icon": "minecraft:writable_book",
+  "result": {
+    "type": "finding",
+    "id": "the_winter_rescue:refugee_language",
+    "views": [
+      "frostedheart:refugee_language"
+    ]
+  }
+}

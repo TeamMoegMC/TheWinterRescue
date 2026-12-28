@@ -1,0 +1,135 @@
+{
+  "title": "knowledge.the_winter_rescue.revolver.project.title",
+  "body": "knowledge.the_winter_rescue.revolver.project.body",
+  "icon": "immersiveengineering:revolver",
+  "results": [
+    "the_winter_rescue:revolver_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:revolver",
+        "title": "knowledge.the_winter_rescue.revolver.idea.title"
+      },
+      "steel": {
+        "kind": "result",
+        "definition": "the_winter_rescue:burning_chamber_design",
+        "title": "knowledge.the_winter_rescue.burning_chamber_design.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "steel"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "steel"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "revolver",
+    "effects": {
+      "36dfee993cb46f2": "the_winter_rescue:revolver_design",
+      "437faddc4e4c404a": "the_winter_rescue:revolver_design",
+      "7841e9254adc439d": "the_winter_rescue:revolver_design",
+      "ae699bf8d0024376": "the_winter_rescue:revolver_design"
+    },
+    "partial_idea": "the_winter_rescue:revolver"
+  },
+  "stages": [
+    {
+      "id": "strip",
+      "title": "knowledge.the_winter_rescue.revolver.strip.title",
+      "method": "knowledge.the_winter_rescue.revolver.strip.method",
+      "conclusion": "knowledge.the_winter_rescue.revolver.strip.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "strip_the_gun",
+            "title": "knowledge.the_winter_rescue.revolver.strip.task",
+            "type": "experiment",
+            "duration": 1000,
+            "materials": [
+              {
+                "item": "immersiveengineering:revolver",
+                "count": 1
+              }
+            ],
+            "space": {
+              "site": {
+                "size": 5,
+                "height": 5
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "cylinder",
+      "title": "knowledge.the_winter_rescue.revolver.cylinder.title",
+      "method": "knowledge.the_winter_rescue.revolver.cylinder.method",
+      "completion_recipes": [
+        "immersiveengineering:crafting/revolver",
+        "immersiveengineering:crafting/gunpart_barrel",
+        "immersiveengineering:crafting/gunpart_drum",
+        "immersiveengineering:crafting/gunpart_hammer",
+        "immersiveengineering:crafting/empty_casing",
+        "twr:blueprint_bullet"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.revolver.cylinder.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "draw_the_cylinder",
+            "title": "knowledge.the_winter_rescue.revolver.cylinder.title",
+            "type": "minigame",
+            "game": "the_winter_rescue:drafting/revolver_cylinder"
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "title": "knowledge.the_winter_rescue.revolver.build.title",
+      "method": "knowledge.the_winter_rescue.revolver.build.method",
+      "conclusion": "knowledge.the_winter_rescue.revolver.build.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.revolver.build.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "item",
+                "title": "knowledge.the_winter_rescue.revolver.build.target",
+                "conditions": [
+                  {
+                    "field": "object",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "immersiveengineering:revolver"
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

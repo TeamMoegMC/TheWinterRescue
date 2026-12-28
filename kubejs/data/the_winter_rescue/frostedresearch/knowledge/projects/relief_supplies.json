@@ -1,0 +1,95 @@
+{
+  "title": "knowledge.the_winter_rescue.relief_supplies.project.title",
+  "body": "knowledge.the_winter_rescue.relief_supplies.project.body",
+  "icon": "frostedheart:military_rations",
+  "results": [
+    "the_winter_rescue:relief_supplies"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:relief_supplies",
+        "title": "knowledge.the_winter_rescue.relief_supplies.idea.title"
+      },
+      "language": {
+        "kind": "result",
+        "definition": "the_winter_rescue:refugee_language",
+        "title": "knowledge.the_winter_rescue.refugee_language.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "language"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "language"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "rescue_plan_initiated",
+    "effects": {
+      "64a6d42356b84621": "the_winter_rescue:relief_supplies"
+    },
+    "partial_idea": "the_winter_rescue:relief_supplies"
+  },
+  "stages": [
+    {
+      "id": "bundle",
+      "title": "knowledge.the_winter_rescue.relief_supplies.bundle.title",
+      "method": "knowledge.the_winter_rescue.relief_supplies.bundle.method",
+      "conclusion": "knowledge.the_winter_rescue.relief_supplies.bundle.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "pack_the_bundle",
+            "title": "knowledge.the_winter_rescue.relief_supplies.bundle.title",
+            "type": "minigame",
+            "game": "frostedresearch:nesting_pack"
+          }
+        }
+      ]
+    },
+    {
+      "id": "send",
+      "title": "knowledge.the_winter_rescue.relief_supplies.send.title",
+      "method": "knowledge.the_winter_rescue.relief_supplies.send.method",
+      "conclusion": "knowledge.the_winter_rescue.relief_supplies.send.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "load_the_bundles",
+            "title": "knowledge.the_winter_rescue.relief_supplies.send.task",
+            "type": "experiment",
+            "duration": 2000,
+            "materials": [
+              {
+                "tag": "frostedheart:refugee_needs",
+                "count": 32
+              },
+              {
+                "tag": "minecraft:wool",
+                "count": 8
+              }
+            ],
+            "space": {
+              "site": {
+                "size": 5,
+                "height": 5
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

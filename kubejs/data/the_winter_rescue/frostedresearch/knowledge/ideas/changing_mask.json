@@ -1,0 +1,27 @@
+{
+  "title": "knowledge.the_winter_rescue.changing_mask.idea.title",
+  "body": "knowledge.the_winter_rescue.changing_mask.idea.body",
+  "icon": [
+    "minecraft:leather_helmet",
+    "minecraft:red_dye"
+  ],
+  "projects": [
+    "the_winter_rescue:changing_mask"
+  ],
+  "acquisition": {
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:refugee_language",
+        "title": "knowledge.the_winter_rescue.refugee_language.title"
+      }
+    ],
+    "chance": 1,
+    "triggers": [
+      {
+        "event": "frostedheart:trade_refused"
+      }
+    ],
+    "hinted": false
+  }
+}

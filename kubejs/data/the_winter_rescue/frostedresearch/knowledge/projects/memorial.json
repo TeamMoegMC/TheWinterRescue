@@ -1,0 +1,92 @@
+{
+  "title": "knowledge.the_winter_rescue.memorial.project.title",
+  "body": "knowledge.the_winter_rescue.memorial.project.body",
+  "icon": "minecraft:chiseled_stone_bricks",
+  "results": [
+    "the_winter_rescue:memorial"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:memorial",
+        "title": "knowledge.the_winter_rescue.memorial.idea.title"
+      },
+      "language": {
+        "kind": "result",
+        "definition": "the_winter_rescue:refugee_language",
+        "title": "knowledge.the_winter_rescue.refugee_language.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "language"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "language"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "propaganda",
+    "effects": {
+      "62f73ac0febc4571": "the_winter_rescue:memorial"
+    },
+    "partial_idea": "the_winter_rescue:memorial"
+  },
+  "stages": [
+    {
+      "id": "names",
+      "title": "knowledge.the_winter_rescue.memorial.names.title",
+      "method": "knowledge.the_winter_rescue.memorial.names.method",
+      "conclusion": "knowledge.the_winter_rescue.memorial.names.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "place_the_names",
+            "title": "knowledge.the_winter_rescue.memorial.names.title",
+            "type": "minigame",
+            "game": "frostedresearch:nesting_fill"
+          }
+        }
+      ]
+    },
+    {
+      "id": "stand",
+      "title": "knowledge.the_winter_rescue.memorial.stand.title",
+      "method": "knowledge.the_winter_rescue.memorial.stand.method",
+      "conclusion": "knowledge.the_winter_rescue.memorial.stand.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.memorial.stand.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "block",
+                "title": "knowledge.the_winter_rescue.memorial.stand.target",
+                "conditions": [
+                  {
+                    "field": "block_object",
+                    "operator": "tag",
+                    "tag": "the_winter_rescue:research/memorial_stones"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

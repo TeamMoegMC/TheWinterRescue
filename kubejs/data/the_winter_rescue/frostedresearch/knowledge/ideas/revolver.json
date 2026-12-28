@@ -1,0 +1,39 @@
+{
+  "title": "knowledge.the_winter_rescue.revolver.idea.title",
+  "body": "knowledge.the_winter_rescue.revolver.idea.body",
+  "icon": [
+    "immersiveengineering:revolver",
+    "immersiveengineering:empty_casing"
+  ],
+  "projects": [
+    "the_winter_rescue:revolver"
+  ],
+  "acquisition": {
+    "required": [],
+    "chance": 1,
+    "triggers": [
+      {
+        "event": "frostedresearch:item_obtained",
+        "subject": {
+          "kind": "observation",
+          "observation_type": "item",
+          "conditions": [
+            {
+              "field": "object",
+              "operator": "eq",
+              "value": {
+                "state": "known",
+                "type": "string",
+                "text": "immersiveengineering:revolver"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "hints": [
+    "knowledge.the_winter_rescue.revolver.idea.hint1",
+    "knowledge.the_winter_rescue.revolver.idea.hint2"
+  ]
+}
