@@ -1,0 +1,132 @@
+{
+  "title": "knowledge.the_winter_rescue.pumping_and_bottling.project.title",
+  "body": "knowledge.the_winter_rescue.pumping_and_bottling.project.body",
+  "icon": "immersiveengineering:fluid_pump",
+  "results": [
+    "the_winter_rescue:fluid_pump_design",
+    "the_winter_rescue:bottling_machine_construction"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:pumping_and_bottling",
+        "title": "knowledge.the_winter_rescue.pumping_and_bottling.idea.title"
+      },
+      "light": {
+        "kind": "result",
+        "definition": "the_winter_rescue:light_engineering_design",
+        "title": "knowledge.the_winter_rescue.light_engineering_design.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "light"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "light"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": [
+    {
+      "research": "better_fluid_transport",
+      "effects": {
+        "a9694a53bbab41d6": "the_winter_rescue:fluid_pump_design"
+      },
+      "partial_idea": "the_winter_rescue:pumping_and_bottling"
+    },
+    {
+      "research": "bottling_machine",
+      "effects": {
+        "40400a1bba6d43bd": "the_winter_rescue:bottling_machine_construction"
+      },
+      "partial_idea": "the_winter_rescue:pumping_and_bottling"
+    }
+  ],
+  "stages": [
+    {
+      "id": "optics",
+      "title": "knowledge.the_winter_rescue.pumping_and_bottling.optics.title",
+      "method": "knowledge.the_winter_rescue.pumping_and_bottling.optics.method",
+      "completion_recipes": [
+        "the_winter_rescue:research/fluid_pump"
+      ],
+      "completion_multiblocks": [
+        "immersiveengineering:multiblocks/bottling_machine"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.pumping_and_bottling.optics.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "light_the_pipe",
+            "title": "knowledge.the_winter_rescue.pumping_and_bottling.optics.title",
+            "type": "minigame",
+            "game": "frostedresearch:foldline",
+            "level": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "knowledge.the_winter_rescue.pumping_and_bottling.trial.title",
+      "method": "knowledge.the_winter_rescue.pumping_and_bottling.trial.method",
+      "conclusion": "knowledge.the_winter_rescue.pumping_and_bottling.trial.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.pumping_and_bottling.trial.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "block",
+                "title": "knowledge.the_winter_rescue.pumping_and_bottling.trial.target",
+                "conditions": [
+                  {
+                    "field": "context.multiblock",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "immersiveengineering:multiblocks/bottling_machine"
+                    }
+                  },
+                  {
+                    "field": "context.multiblock_owner",
+                    "operator": "ne",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "other"
+                    }
+                  },
+                  {
+                    "field": "field.machine_runs",
+                    "operator": "gte",
+                    "value": {
+                      "state": "known",
+                      "type": "number",
+                      "number": 1
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.pumping_and_bottling.trial.note"
+        }
+      ]
+    }
+  ]
+}

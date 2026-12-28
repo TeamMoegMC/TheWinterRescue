@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.metal_press_construction.title",
+  "body": "knowledge.the_winter_rescue.metal_press_construction.body",
+  "icon": "immersiveengineering:metal_press",
+  "result": {
+    "type": "construction",
+    "id": "the_winter_rescue:metal_press_construction",
+    "multiblocks": [
+      "immersiveengineering:multiblocks/metal_press"
+    ]
+  }
+}

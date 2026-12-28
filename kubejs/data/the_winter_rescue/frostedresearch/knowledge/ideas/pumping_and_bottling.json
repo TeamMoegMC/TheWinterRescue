@@ -1,0 +1,41 @@
+{
+  "title": "knowledge.the_winter_rescue.pumping_and_bottling.idea.title",
+  "body": "knowledge.the_winter_rescue.pumping_and_bottling.idea.body",
+  "icon": [
+    "create:mechanical_pump",
+    "create:fluid_pipe"
+  ],
+  "projects": [
+    "the_winter_rescue:pumping_and_bottling"
+  ],
+  "acquisition": {
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:light_engineering_design",
+        "title": "knowledge.the_winter_rescue.light_engineering_design.title"
+      }
+    ],
+    "chance": 1,
+    "triggers": [
+      {
+        "event": "frostedresearch:observation_completed",
+        "subject": {
+          "kind": "observation",
+          "observation_type": "block",
+          "conditions": [
+            {
+              "field": "block_object",
+              "operator": "eq",
+              "value": {
+                "state": "known",
+                "type": "string",
+                "text": "create:mechanical_pump"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.chemical_reactor_construction.title",
+  "body": "knowledge.the_winter_rescue.chemical_reactor_construction.body",
+  "icon": "immersiveindustry:chemical_reactor",
+  "result": {
+    "type": "construction",
+    "id": "the_winter_rescue:chemical_reactor_construction",
+    "multiblocks": [
+      "immersiveindustry:multiblocks/chemical_reactor"
+    ]
+  }
+}

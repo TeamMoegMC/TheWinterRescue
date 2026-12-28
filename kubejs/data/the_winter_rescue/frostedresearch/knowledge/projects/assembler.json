@@ -1,0 +1,110 @@
+{
+  "title": "knowledge.the_winter_rescue.assembler.project.title",
+  "body": "knowledge.the_winter_rescue.assembler.project.body",
+  "icon": "immersiveengineering:assembler",
+  "results": [
+    "the_winter_rescue:assembler_construction"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:assembler",
+        "title": "knowledge.the_winter_rescue.assembler.idea.title"
+      },
+      "light": {
+        "kind": "result",
+        "definition": "the_winter_rescue:light_engineering_design",
+        "title": "knowledge.the_winter_rescue.light_engineering_design.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "light"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "light"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "assembler",
+    "effects": {
+      "a926e6d9bfeb471e": "the_winter_rescue:assembler_construction"
+    },
+    "partial_idea": "the_winter_rescue:assembler"
+  },
+  "stages": [
+    {
+      "id": "optics",
+      "title": "knowledge.the_winter_rescue.assembler.optics.title",
+      "method": "knowledge.the_winter_rescue.assembler.optics.method",
+      "completion_multiblocks": [
+        "immersiveengineering:multiblocks/assembler"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.assembler.optics.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "light_the_pattern",
+            "title": "knowledge.the_winter_rescue.assembler.optics.title",
+            "type": "minigame",
+            "game": "frostedresearch:foldline",
+            "level": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "knowledge.the_winter_rescue.assembler.trial.title",
+      "method": "knowledge.the_winter_rescue.assembler.trial.method",
+      "conclusion": "knowledge.the_winter_rescue.assembler.trial.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.assembler.trial.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "block",
+                "title": "knowledge.the_winter_rescue.assembler.trial.target",
+                "conditions": [
+                  {
+                    "field": "context.multiblock",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "immersiveengineering:multiblocks/assembler"
+                    }
+                  },
+                  {
+                    "field": "context.multiblock_owner",
+                    "operator": "ne",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "other"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.assembler.trial.note"
+        }
+      ]
+    }
+  ]
+}

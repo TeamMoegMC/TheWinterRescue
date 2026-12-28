@@ -1,0 +1,43 @@
+{
+  "inputs": [
+    {
+      "name": "coke",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "immersiveengineering:coke"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.squeezing_and_fermenting.coke"
+    },
+    {
+      "name": "wheel",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "create:crushing_wheel"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.squeezing_and_fermenting.wheel"
+    }
+  ],
+  "optional_knowledge": [],
+  "hints": [
+    "knowledge.the_winter_rescue.squeezing_and_fermenting.link.hint1",
+    "knowledge.the_winter_rescue.squeezing_and_fermenting.link.hint2",
+    "knowledge.the_winter_rescue.squeezing_and_fermenting.link.hint3"
+  ],
+  "output": "the_winter_rescue:squeezing_and_fermenting"
+}

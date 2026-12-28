@@ -1,0 +1,43 @@
+{
+  "inputs": [
+    {
+      "name": "bench",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "immersiveengineering:workbench"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.auto_workbench.bench"
+    },
+    {
+      "name": "assembler",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "immersiveengineering:assembler"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.auto_workbench.assembler"
+    }
+  ],
+  "optional_knowledge": [],
+  "hints": [
+    "knowledge.the_winter_rescue.auto_workbench.link.hint1",
+    "knowledge.the_winter_rescue.auto_workbench.link.hint2",
+    "knowledge.the_winter_rescue.auto_workbench.link.hint3"
+  ],
+  "output": "the_winter_rescue:auto_workbench"
+}

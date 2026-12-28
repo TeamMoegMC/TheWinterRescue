@@ -1,0 +1,111 @@
+{
+  "title": "knowledge.the_winter_rescue.squeezing_and_fermenting.project.title",
+  "body": "knowledge.the_winter_rescue.squeezing_and_fermenting.project.body",
+  "icon": "immersiveengineering:squeezer",
+  "results": [
+    "the_winter_rescue:squeezer_construction",
+    "the_winter_rescue:fermenter_construction"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:squeezing_and_fermenting",
+        "title": "knowledge.the_winter_rescue.squeezing_and_fermenting.idea.title"
+      },
+      "redstone": {
+        "kind": "result",
+        "definition": "the_winter_rescue:redstone_engineering_design",
+        "title": "knowledge.the_winter_rescue.redstone_engineering_design.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "redstone"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "redstone"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": [
+    {
+      "research": "squeezer",
+      "effects": {
+        "4d8ca58a1d414fb2": "the_winter_rescue:squeezer_construction"
+      },
+      "partial_idea": "the_winter_rescue:squeezing_and_fermenting"
+    },
+    {
+      "research": "fermenter",
+      "effects": {
+        "2c104e5484a04ea7": "the_winter_rescue:fermenter_construction"
+      },
+      "partial_idea": "the_winter_rescue:squeezing_and_fermenting"
+    }
+  ],
+  "stages": [
+    {
+      "id": "layout",
+      "title": "knowledge.the_winter_rescue.squeezing_and_fermenting.layout.title",
+      "method": "knowledge.the_winter_rescue.squeezing_and_fermenting.layout.method",
+      "completion_multiblocks": [
+        "immersiveengineering:multiblocks/squeezer",
+        "immersiveengineering:multiblocks/fermenter"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.squeezing_and_fermenting.layout.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "share_the_room",
+            "title": "knowledge.the_winter_rescue.squeezing_and_fermenting.layout.title",
+            "type": "minigame",
+            "game": "frostedresearch:nesting_pack"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "knowledge.the_winter_rescue.squeezing_and_fermenting.trial.title",
+      "method": "knowledge.the_winter_rescue.squeezing_and_fermenting.trial.method",
+      "conclusion": "knowledge.the_winter_rescue.squeezing_and_fermenting.trial.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.squeezing_and_fermenting.trial.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "item",
+                "title": "knowledge.the_winter_rescue.squeezing_and_fermenting.trial.target",
+                "conditions": [
+                  {
+                    "field": "object",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "immersiveengineering:ingot_hop_graphite"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.squeezing_and_fermenting.trial.note"
+        }
+      ]
+    }
+  ]
+}

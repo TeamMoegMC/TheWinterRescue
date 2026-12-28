@@ -1,0 +1,109 @@
+{
+  "title": "knowledge.the_winter_rescue.steam_turbine.project.title",
+  "body": "knowledge.the_winter_rescue.steam_turbine.project.body",
+  "icon": "immersiveindustry:steam_turbine",
+  "results": [
+    "the_winter_rescue:steam_turbine_construction"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:steam_turbine",
+        "title": "knowledge.the_winter_rescue.steam_turbine.idea.title"
+      },
+      "oil": {
+        "kind": "result",
+        "definition": "the_winter_rescue:squeezer_construction",
+        "title": "knowledge.the_winter_rescue.squeezer_construction.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "oil"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "oil"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "steam_turbine",
+    "effects": {
+      "94083d6042b43d2": "the_winter_rescue:steam_turbine_construction"
+    },
+    "partial_idea": "the_winter_rescue:steam_turbine"
+  },
+  "stages": [
+    {
+      "id": "drawing",
+      "title": "knowledge.the_winter_rescue.steam_turbine.drawing.title",
+      "method": "knowledge.the_winter_rescue.steam_turbine.drawing.method",
+      "completion_multiblocks": [
+        "immersiveindustry:multiblocks/steam_turbine"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.steam_turbine.drawing.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "draw_rotor",
+            "title": "knowledge.the_winter_rescue.steam_turbine.drawing.title",
+            "type": "minigame",
+            "game": "the_winter_rescue:drafting/turbine_rotor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "knowledge.the_winter_rescue.steam_turbine.trial.title",
+      "method": "knowledge.the_winter_rescue.steam_turbine.trial.method",
+      "conclusion": "knowledge.the_winter_rescue.steam_turbine.trial.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.steam_turbine.trial.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "block",
+                "title": "knowledge.the_winter_rescue.steam_turbine.trial.target",
+                "conditions": [
+                  {
+                    "field": "context.multiblock",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "immersiveindustry:multiblocks/steam_turbine"
+                    }
+                  },
+                  {
+                    "field": "context.multiblock_owner",
+                    "operator": "ne",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "other"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.steam_turbine.trial.note"
+        }
+      ]
+    }
+  ]
+}

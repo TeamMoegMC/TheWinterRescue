@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.crusher_construction.title",
+  "body": "knowledge.the_winter_rescue.crusher_construction.body",
+  "icon": "immersiveengineering:crusher",
+  "result": {
+    "type": "construction",
+    "id": "the_winter_rescue:crusher_construction",
+    "multiblocks": [
+      "immersiveengineering:multiblocks/crusher"
+    ]
+  }
+}

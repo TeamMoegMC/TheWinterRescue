@@ -1,0 +1,111 @@
+{
+  "title": "knowledge.the_winter_rescue.heavy_engineering.project.title",
+  "body": "knowledge.the_winter_rescue.heavy_engineering.project.body",
+  "icon": "immersiveengineering:heavy_engineering",
+  "results": [
+    "the_winter_rescue:heavy_engineering_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:heavy_engineering",
+        "title": "knowledge.the_winter_rescue.heavy_engineering.idea.title"
+      },
+      "reactor": {
+        "kind": "result",
+        "definition": "the_winter_rescue:chemical_reactor_construction",
+        "title": "knowledge.the_winter_rescue.chemical_reactor_construction.title"
+      },
+      "press": {
+        "kind": "result",
+        "definition": "the_winter_rescue:metal_press_construction",
+        "title": "knowledge.the_winter_rescue.metal_press_construction.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "reactor",
+      "press"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "reactor",
+          "press"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "heavy_engineering",
+    "effects": {
+      "dcd78218d6cd44f6": "the_winter_rescue:heavy_engineering_design"
+    },
+    "partial_idea": "the_winter_rescue:heavy_engineering"
+  },
+  "stages": [
+    {
+      "id": "layout",
+      "title": "knowledge.the_winter_rescue.heavy_engineering.layout.title",
+      "method": "knowledge.the_winter_rescue.heavy_engineering.layout.method",
+      "conclusion": "knowledge.the_winter_rescue.heavy_engineering.layout.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "fill_the_block",
+            "title": "knowledge.the_winter_rescue.heavy_engineering.layout.title",
+            "type": "minigame",
+            "game": "frostedresearch:nesting_pack"
+          }
+        }
+      ]
+    },
+    {
+      "id": "assembly",
+      "title": "knowledge.the_winter_rescue.heavy_engineering.assembly.title",
+      "method": "knowledge.the_winter_rescue.heavy_engineering.assembly.method",
+      "conclusion": "knowledge.the_winter_rescue.heavy_engineering.assembly.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "assemble",
+            "title": "knowledge.the_winter_rescue.heavy_engineering.assembly.task",
+            "type": "experiment",
+            "duration": 200,
+            "materials": [
+              {
+                "tag": "forge:plates/duralumin",
+                "count": 4
+              },
+              {
+                "item": "immersiveengineering:component_steel",
+                "count": 4
+              },
+              {
+                "tag": "forge:ingots/duralumin",
+                "count": 1
+              }
+            ],
+            "space": {
+              "site": {
+                "size": 5,
+                "height": 5
+              },
+              "exposure": "enclosed"
+            },
+            "result": {
+              "item": "immersiveengineering:heavy_engineering",
+              "count": 2
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

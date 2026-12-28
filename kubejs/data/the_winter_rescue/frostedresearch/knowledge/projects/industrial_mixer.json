@@ -1,0 +1,118 @@
+{
+  "title": "knowledge.the_winter_rescue.industrial_mixer.project.title",
+  "body": "knowledge.the_winter_rescue.industrial_mixer.project.body",
+  "icon": "immersiveengineering:mixer",
+  "results": [
+    "the_winter_rescue:mixer_construction"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:industrial_mixer",
+        "title": "knowledge.the_winter_rescue.industrial_mixer.idea.title"
+      },
+      "light": {
+        "kind": "result",
+        "definition": "the_winter_rescue:light_engineering_design",
+        "title": "knowledge.the_winter_rescue.light_engineering_design.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "light"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "light"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "big_mixer",
+    "effects": {
+      "447aa475382f4b84": "the_winter_rescue:mixer_construction"
+    },
+    "partial_idea": "the_winter_rescue:industrial_mixer"
+  },
+  "stages": [
+    {
+      "id": "layout",
+      "title": "knowledge.the_winter_rescue.industrial_mixer.layout.title",
+      "method": "knowledge.the_winter_rescue.industrial_mixer.layout.method",
+      "completion_multiblocks": [
+        "immersiveengineering:multiblocks/mixer"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.industrial_mixer.layout.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "fit_paddles",
+            "title": "knowledge.the_winter_rescue.industrial_mixer.layout.title",
+            "type": "minigame",
+            "game": "frostedresearch:nesting_pack"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "knowledge.the_winter_rescue.industrial_mixer.trial.title",
+      "method": "knowledge.the_winter_rescue.industrial_mixer.trial.method",
+      "conclusion": "knowledge.the_winter_rescue.industrial_mixer.trial.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.industrial_mixer.trial.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "block",
+                "title": "knowledge.the_winter_rescue.industrial_mixer.trial.target",
+                "conditions": [
+                  {
+                    "field": "context.multiblock",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "immersiveengineering:multiblocks/mixer"
+                    }
+                  },
+                  {
+                    "field": "context.multiblock_owner",
+                    "operator": "ne",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "other"
+                    }
+                  },
+                  {
+                    "field": "field.machine_runs",
+                    "operator": "gte",
+                    "value": {
+                      "state": "known",
+                      "type": "number",
+                      "number": 1
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.industrial_mixer.trial.note"
+        }
+      ]
+    }
+  ]
+}

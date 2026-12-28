@@ -1,0 +1,125 @@
+{
+  "title": "knowledge.the_winter_rescue.crushing_and_sawing.project.title",
+  "body": "knowledge.the_winter_rescue.crushing_and_sawing.project.body",
+  "icon": "immersiveengineering:crusher",
+  "results": [
+    "the_winter_rescue:crusher_construction",
+    "the_winter_rescue:sawmill_construction"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:crushing_and_sawing",
+        "title": "knowledge.the_winter_rescue.crushing_and_sawing.idea.title"
+      },
+      "heavy": {
+        "kind": "result",
+        "definition": "the_winter_rescue:heavy_engineering_design",
+        "title": "knowledge.the_winter_rescue.heavy_engineering_design.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "heavy"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "heavy"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": [
+    {
+      "research": "crusher",
+      "effects": {
+        "300abf6dd77f4079": "the_winter_rescue:crusher_construction"
+      },
+      "partial_idea": "the_winter_rescue:crushing_and_sawing"
+    },
+    {
+      "research": "sawmill",
+      "effects": {
+        "f18bfec4c4454459": "the_winter_rescue:sawmill_construction"
+      },
+      "partial_idea": "the_winter_rescue:crushing_and_sawing"
+    }
+  ],
+  "stages": [
+    {
+      "id": "teeth",
+      "title": "knowledge.the_winter_rescue.crushing_and_sawing.teeth.title",
+      "method": "knowledge.the_winter_rescue.crushing_and_sawing.teeth.method",
+      "completion_multiblocks": [
+        "immersiveengineering:multiblocks/crusher",
+        "immersiveengineering:multiblocks/sawmill"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.crushing_and_sawing.teeth.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "set_teeth",
+            "title": "knowledge.the_winter_rescue.crushing_and_sawing.teeth.title",
+            "type": "minigame",
+            "game": "frostedresearch:nesting_fill"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "knowledge.the_winter_rescue.crushing_and_sawing.trial.title",
+      "method": "knowledge.the_winter_rescue.crushing_and_sawing.trial.method",
+      "conclusion": "knowledge.the_winter_rescue.crushing_and_sawing.trial.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.crushing_and_sawing.trial.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "block",
+                "title": "knowledge.the_winter_rescue.crushing_and_sawing.trial.target",
+                "conditions": [
+                  {
+                    "field": "block_object",
+                    "operator": "tag",
+                    "tag": "the_winter_rescue:research/crusher_or_sawmill"
+                  },
+                  {
+                    "field": "context.multiblock_owner",
+                    "operator": "ne",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "other"
+                    }
+                  },
+                  {
+                    "field": "field.machine_runs",
+                    "operator": "gte",
+                    "value": {
+                      "state": "known",
+                      "type": "number",
+                      "number": 1
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.crushing_and_sawing.trial.note"
+        }
+      ]
+    }
+  ]
+}

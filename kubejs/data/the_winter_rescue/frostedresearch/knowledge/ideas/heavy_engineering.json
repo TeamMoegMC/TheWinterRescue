@@ -1,0 +1,44 @@
+{
+  "title": "knowledge.the_winter_rescue.heavy_engineering.idea.title",
+  "body": "knowledge.the_winter_rescue.heavy_engineering.idea.body",
+  "icon": [
+    "immersiveengineering:light_engineering",
+    "frostedheart:aluminum_ingot"
+  ],
+  "projects": [
+    "the_winter_rescue:heavy_engineering"
+  ],
+  "acquisition": {
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:chemical_reactor_construction",
+        "title": "knowledge.the_winter_rescue.chemical_reactor_construction.title"
+      },
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:metal_press_construction",
+        "title": "knowledge.the_winter_rescue.metal_press_construction.title"
+      }
+    ],
+    "chance": 1,
+    "triggers": [
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:chemical_reactor_construction",
+          "title": "knowledge.the_winter_rescue.chemical_reactor_construction.title"
+        }
+      },
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:metal_press_construction",
+          "title": "knowledge.the_winter_rescue.metal_press_construction.title"
+        }
+      }
+    ]
+  }
+}

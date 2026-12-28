@@ -1,0 +1,43 @@
+{
+  "inputs": [
+    {
+      "name": "mixer",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "create:mechanical_mixer"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.industrial_mixer.mixer"
+    },
+    {
+      "name": "barrel",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "immersiveengineering:wooden_barrel"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.industrial_mixer.barrel"
+    }
+  ],
+  "optional_knowledge": [],
+  "hints": [
+    "knowledge.the_winter_rescue.industrial_mixer.link.hint1",
+    "knowledge.the_winter_rescue.industrial_mixer.link.hint2",
+    "knowledge.the_winter_rescue.industrial_mixer.link.hint3"
+  ],
+  "output": "the_winter_rescue:industrial_mixer"
+}

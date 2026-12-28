@@ -1,0 +1,31 @@
+{
+  "title": "knowledge.the_winter_rescue.improved_blast_furnace.idea.title",
+  "body": "knowledge.the_winter_rescue.improved_blast_furnace.idea.body",
+  "icon": [
+    "immersiveengineering:blast_furnace",
+    "minecraft:hopper"
+  ],
+  "projects": [
+    "the_winter_rescue:improved_blast_furnace"
+  ],
+  "acquisition": {
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:burning_chamber_design",
+        "title": "knowledge.the_winter_rescue.burning_chamber_design.title"
+      }
+    ],
+    "chance": 1,
+    "triggers": [
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:burning_chamber_design",
+          "title": "knowledge.the_winter_rescue.burning_chamber_design.title"
+        }
+      }
+    ]
+  }
+}

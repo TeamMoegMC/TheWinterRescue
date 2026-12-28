@@ -1,0 +1,118 @@
+{
+  "title": "knowledge.the_winter_rescue.metal_press.project.title",
+  "body": "knowledge.the_winter_rescue.metal_press.project.body",
+  "icon": "immersiveengineering:metal_press",
+  "results": [
+    "the_winter_rescue:metal_press_construction"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:metal_press",
+        "title": "knowledge.the_winter_rescue.metal_press.idea.title"
+      },
+      "redstone": {
+        "kind": "result",
+        "definition": "the_winter_rescue:redstone_engineering_design",
+        "title": "knowledge.the_winter_rescue.redstone_engineering_design.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "redstone"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "redstone"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "metal_press",
+    "effects": {
+      "b8375949ae8044af": "the_winter_rescue:metal_press_construction"
+    },
+    "partial_idea": "the_winter_rescue:metal_press"
+  },
+  "stages": [
+    {
+      "id": "drawing",
+      "title": "knowledge.the_winter_rescue.metal_press.drawing.title",
+      "method": "knowledge.the_winter_rescue.metal_press.drawing.method",
+      "completion_multiblocks": [
+        "immersiveengineering:multiblocks/metal_press"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.metal_press.drawing.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "draw_mold",
+            "title": "knowledge.the_winter_rescue.metal_press.drawing.title",
+            "type": "minigame",
+            "game": "the_winter_rescue:drafting/press_mold"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "knowledge.the_winter_rescue.metal_press.trial.title",
+      "method": "knowledge.the_winter_rescue.metal_press.trial.method",
+      "conclusion": "knowledge.the_winter_rescue.metal_press.trial.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.metal_press.trial.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "block",
+                "title": "knowledge.the_winter_rescue.metal_press.trial.target",
+                "conditions": [
+                  {
+                    "field": "context.multiblock",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "immersiveengineering:multiblocks/metal_press"
+                    }
+                  },
+                  {
+                    "field": "context.multiblock_owner",
+                    "operator": "ne",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "other"
+                    }
+                  },
+                  {
+                    "field": "field.machine_runs",
+                    "operator": "gte",
+                    "value": {
+                      "state": "known",
+                      "type": "number",
+                      "number": 1
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.metal_press.trial.note"
+        }
+      ]
+    }
+  ]
+}

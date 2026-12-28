@@ -1,0 +1,125 @@
+{
+  "title": "knowledge.the_winter_rescue.industrial_kilns.project.title",
+  "body": "knowledge.the_winter_rescue.industrial_kilns.project.body",
+  "icon": "immersiveindustry:rotary_kiln",
+  "results": [
+    "the_winter_rescue:rotary_kiln_construction",
+    "the_winter_rescue:car_kiln_construction"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:industrial_kilns",
+        "title": "knowledge.the_winter_rescue.industrial_kilns.idea.title"
+      },
+      "graphite": {
+        "kind": "result",
+        "definition": "the_winter_rescue:squeezer_construction",
+        "title": "knowledge.the_winter_rescue.squeezer_construction.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "graphite"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "graphite"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": [
+    {
+      "research": "rotary_kiln",
+      "effects": {
+        "b51f3e53bee04af0": "the_winter_rescue:rotary_kiln_construction"
+      },
+      "partial_idea": "the_winter_rescue:industrial_kilns"
+    },
+    {
+      "research": "car_kiln",
+      "effects": {
+        "eb4a4d16a7a3400c": "the_winter_rescue:car_kiln_construction"
+      },
+      "partial_idea": "the_winter_rescue:industrial_kilns"
+    }
+  ],
+  "stages": [
+    {
+      "id": "walls",
+      "title": "knowledge.the_winter_rescue.industrial_kilns.walls.title",
+      "method": "knowledge.the_winter_rescue.industrial_kilns.walls.method",
+      "completion_multiblocks": [
+        "immersiveindustry:multiblocks/rotary_kiln",
+        "immersiveindustry:multiblocks/car_kiln"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.industrial_kilns.walls.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "close_walls",
+            "title": "knowledge.the_winter_rescue.industrial_kilns.walls.title",
+            "type": "minigame",
+            "game": "frostedresearch:nesting_fill"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "knowledge.the_winter_rescue.industrial_kilns.trial.title",
+      "method": "knowledge.the_winter_rescue.industrial_kilns.trial.method",
+      "conclusion": "knowledge.the_winter_rescue.industrial_kilns.trial.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.industrial_kilns.trial.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "block",
+                "title": "knowledge.the_winter_rescue.industrial_kilns.trial.target",
+                "conditions": [
+                  {
+                    "field": "block_object",
+                    "operator": "tag",
+                    "tag": "the_winter_rescue:research/industrial_kilns"
+                  },
+                  {
+                    "field": "context.multiblock_owner",
+                    "operator": "ne",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "other"
+                    }
+                  },
+                  {
+                    "field": "field.machine_runs",
+                    "operator": "gte",
+                    "value": {
+                      "state": "known",
+                      "type": "number",
+                      "number": 1
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.industrial_kilns.trial.note"
+        }
+      ]
+    }
+  ]
+}

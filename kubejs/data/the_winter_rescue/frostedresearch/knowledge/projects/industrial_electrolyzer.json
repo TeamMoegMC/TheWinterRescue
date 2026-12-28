@@ -1,0 +1,126 @@
+{
+  "title": "knowledge.the_winter_rescue.industrial_electrolyzer.project.title",
+  "body": "knowledge.the_winter_rescue.industrial_electrolyzer.project.body",
+  "icon": "immersiveindustry:industrial_electrolyzer",
+  "results": [
+    "the_winter_rescue:industrial_electrolyzer_construction"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:industrial_electrolyzer",
+        "title": "knowledge.the_winter_rescue.industrial_electrolyzer.idea.title"
+      },
+      "graphite": {
+        "kind": "result",
+        "definition": "the_winter_rescue:squeezer_construction",
+        "title": "knowledge.the_winter_rescue.squeezer_construction.title"
+      },
+      "press": {
+        "kind": "result",
+        "definition": "the_winter_rescue:metal_press_construction",
+        "title": "knowledge.the_winter_rescue.metal_press_construction.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "graphite",
+      "press"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "graphite",
+          "press"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "industrial_electrolyzer",
+    "effects": {
+      "8eb48e58afd24a02": "the_winter_rescue:industrial_electrolyzer_construction"
+    },
+    "partial_idea": "the_winter_rescue:industrial_electrolyzer"
+  },
+  "stages": [
+    {
+      "id": "budget",
+      "title": "knowledge.the_winter_rescue.industrial_electrolyzer.budget.title",
+      "method": "knowledge.the_winter_rescue.industrial_electrolyzer.budget.method",
+      "completion_multiblocks": [
+        "immersiveindustry:multiblocks/industrial_electrolyzer"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.industrial_electrolyzer.budget.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "feed_the_cell",
+            "title": "knowledge.the_winter_rescue.industrial_electrolyzer.budget.title",
+            "type": "calculation",
+            "level": 5,
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "knowledge.the_winter_rescue.industrial_electrolyzer.trial.title",
+      "method": "knowledge.the_winter_rescue.industrial_electrolyzer.trial.method",
+      "conclusion": "knowledge.the_winter_rescue.industrial_electrolyzer.trial.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.industrial_electrolyzer.trial.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "block",
+                "title": "knowledge.the_winter_rescue.industrial_electrolyzer.trial.target",
+                "conditions": [
+                  {
+                    "field": "context.multiblock",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "immersiveindustry:multiblocks/industrial_electrolyzer"
+                    }
+                  },
+                  {
+                    "field": "context.multiblock_owner",
+                    "operator": "ne",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "other"
+                    }
+                  },
+                  {
+                    "field": "field.machine_runs",
+                    "operator": "gte",
+                    "value": {
+                      "state": "known",
+                      "type": "number",
+                      "number": 1
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.industrial_electrolyzer.trial.note"
+        }
+      ]
+    }
+  ]
+}

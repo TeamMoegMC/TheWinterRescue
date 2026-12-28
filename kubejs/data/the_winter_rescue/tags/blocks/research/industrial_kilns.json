@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "immersiveindustry:rotary_kiln",
+      "required": false
+    },
+    {
+      "id": "immersiveindustry:car_kiln",
+      "required": false
+    }
+  ]
+}

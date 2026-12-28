@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.car_kiln_construction.title",
+  "body": "knowledge.the_winter_rescue.car_kiln_construction.body",
+  "icon": "immersiveindustry:car_kiln",
+  "result": {
+    "type": "construction",
+    "id": "the_winter_rescue:car_kiln_construction",
+    "multiblocks": [
+      "immersiveindustry:multiblocks/car_kiln"
+    ]
+  }
+}

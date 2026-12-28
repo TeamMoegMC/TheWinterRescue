@@ -1,0 +1,119 @@
+{
+  "title": "knowledge.the_winter_rescue.chemical_reactor.project.title",
+  "body": "knowledge.the_winter_rescue.chemical_reactor.project.body",
+  "icon": "immersiveindustry:chemical_reactor",
+  "results": [
+    "the_winter_rescue:chemical_reactor_construction"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:chemical_reactor",
+        "title": "knowledge.the_winter_rescue.chemical_reactor.idea.title"
+      },
+      "redstone": {
+        "kind": "result",
+        "definition": "the_winter_rescue:redstone_engineering_design",
+        "title": "knowledge.the_winter_rescue.redstone_engineering_design.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "redstone"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "redstone"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "chemical_reactor",
+    "effects": {
+      "705fb6de10d46f6": "the_winter_rescue:chemical_reactor_construction"
+    },
+    "partial_idea": "the_winter_rescue:chemical_reactor"
+  },
+  "stages": [
+    {
+      "id": "balance",
+      "title": "knowledge.the_winter_rescue.chemical_reactor.balance.title",
+      "method": "knowledge.the_winter_rescue.chemical_reactor.balance.method",
+      "completion_multiblocks": [
+        "immersiveindustry:multiblocks/chemical_reactor"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.chemical_reactor.balance.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "balance_reaction",
+            "title": "knowledge.the_winter_rescue.chemical_reactor.balance.title",
+            "type": "calculation",
+            "level": 5,
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "knowledge.the_winter_rescue.chemical_reactor.trial.title",
+      "method": "knowledge.the_winter_rescue.chemical_reactor.trial.method",
+      "conclusion": "knowledge.the_winter_rescue.chemical_reactor.trial.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.chemical_reactor.trial.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "block",
+                "title": "knowledge.the_winter_rescue.chemical_reactor.trial.target",
+                "conditions": [
+                  {
+                    "field": "context.multiblock",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "immersiveindustry:multiblocks/chemical_reactor"
+                    }
+                  },
+                  {
+                    "field": "context.multiblock_owner",
+                    "operator": "ne",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "other"
+                    }
+                  },
+                  {
+                    "field": "field.machine_runs",
+                    "operator": "gte",
+                    "value": {
+                      "state": "known",
+                      "type": "number",
+                      "number": 1
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.chemical_reactor.trial.note"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "title": "knowledge.the_winter_rescue.improved_blast_furnace.project.title",
+  "body": "knowledge.the_winter_rescue.improved_blast_furnace.project.body",
+  "icon": "immersiveengineering:advanced_blast_furnace",
+  "results": [
+    "the_winter_rescue:improved_blast_furnace_construction",
+    "the_winter_rescue:reinforced_blast_brick_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:improved_blast_furnace",
+        "title": "knowledge.the_winter_rescue.improved_blast_furnace.idea.title"
+      },
+      "chamber": {
+        "kind": "result",
+        "definition": "the_winter_rescue:burning_chamber_design",
+        "title": "knowledge.the_winter_rescue.burning_chamber_design.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "chamber"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "chamber"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "blast_furnace_upgrade",
+    "effects": {
+      "e0f18345940740b9": "the_winter_rescue:improved_blast_furnace_construction",
+      "6b44c4c45ae54c3e": "the_winter_rescue:reinforced_blast_brick_design"
+    },
+    "partial_idea": "the_winter_rescue:improved_blast_furnace"
+  },
+  "stages": [
+    {
+      "id": "lining",
+      "title": "knowledge.the_winter_rescue.improved_blast_furnace.lining.title",
+      "method": "knowledge.the_winter_rescue.improved_blast_furnace.lining.method",
+      "completion_recipes": [
+        "immersiveengineering:crafting/blastbrick_reinforced"
+      ],
+      "completion_multiblocks": [
+        "immersiveengineering:multiblocks/improved_blast_furnace"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.improved_blast_furnace.lining.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "thicken_walls",
+            "title": "knowledge.the_winter_rescue.improved_blast_furnace.lining.title",
+            "type": "minigame",
+            "game": "frostedresearch:nesting_fill"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "knowledge.the_winter_rescue.improved_blast_furnace.trial.title",
+      "method": "knowledge.the_winter_rescue.improved_blast_furnace.trial.method",
+      "conclusion": "knowledge.the_winter_rescue.improved_blast_furnace.trial.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.improved_blast_furnace.trial.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "block",
+                "title": "knowledge.the_winter_rescue.improved_blast_furnace.trial.target",
+                "conditions": [
+                  {
+                    "field": "context.multiblock",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "immersiveengineering:multiblocks/improved_blast_furnace"
+                    }
+                  },
+                  {
+                    "field": "context.multiblock_owner",
+                    "operator": "ne",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "other"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.improved_blast_furnace.trial.note"
+        }
+      ]
+    }
+  ]
+}

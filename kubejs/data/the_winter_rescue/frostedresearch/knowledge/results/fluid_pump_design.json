@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.fluid_pump_design.title",
+  "body": "knowledge.the_winter_rescue.fluid_pump_design.body",
+  "icon": "immersiveengineering:fluid_pump",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:fluid_pump_design",
+    "recipes": [
+      "the_winter_rescue:research/fluid_pump"
+    ]
+  }
+}

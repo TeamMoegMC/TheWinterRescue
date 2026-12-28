@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.sawmill_construction.title",
+  "body": "knowledge.the_winter_rescue.sawmill_construction.body",
+  "icon": "immersiveengineering:sawmill",
+  "result": {
+    "type": "construction",
+    "id": "the_winter_rescue:sawmill_construction",
+    "multiblocks": [
+      "immersiveengineering:multiblocks/sawmill"
+    ]
+  }
+}

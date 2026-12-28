@@ -1,0 +1,31 @@
+{
+  "title": "knowledge.the_winter_rescue.industrial_kilns.idea.title",
+  "body": "knowledge.the_winter_rescue.industrial_kilns.idea.body",
+  "icon": [
+    "immersiveengineering:coke_oven",
+    "immersiveengineering:ingot_hop_graphite"
+  ],
+  "projects": [
+    "the_winter_rescue:industrial_kilns"
+  ],
+  "acquisition": {
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:squeezer_construction",
+        "title": "knowledge.the_winter_rescue.squeezer_construction.title"
+      }
+    ],
+    "chance": 1,
+    "triggers": [
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:squeezer_construction",
+          "title": "knowledge.the_winter_rescue.squeezer_construction.title"
+        }
+      }
+    ]
+  }
+}

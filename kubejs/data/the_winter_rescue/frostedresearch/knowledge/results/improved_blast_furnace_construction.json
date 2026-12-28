@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.improved_blast_furnace_construction.title",
+  "body": "knowledge.the_winter_rescue.improved_blast_furnace_construction.body",
+  "icon": "immersiveengineering:advanced_blast_furnace",
+  "result": {
+    "type": "construction",
+    "id": "the_winter_rescue:improved_blast_furnace_construction",
+    "multiblocks": [
+      "immersiveengineering:multiblocks/improved_blast_furnace"
+    ]
+  }
+}

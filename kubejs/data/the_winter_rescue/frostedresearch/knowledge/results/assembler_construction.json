@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.assembler_construction.title",
+  "body": "knowledge.the_winter_rescue.assembler_construction.body",
+  "icon": "immersiveengineering:assembler",
+  "result": {
+    "type": "construction",
+    "id": "the_winter_rescue:assembler_construction",
+    "multiblocks": [
+      "immersiveengineering:multiblocks/assembler"
+    ]
+  }
+}

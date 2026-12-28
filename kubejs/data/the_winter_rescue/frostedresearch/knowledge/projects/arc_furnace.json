@@ -1,0 +1,133 @@
+{
+  "title": "knowledge.the_winter_rescue.arc_furnace.project.title",
+  "body": "knowledge.the_winter_rescue.arc_furnace.project.body",
+  "icon": "immersiveengineering:arc_furnace",
+  "results": [
+    "the_winter_rescue:arc_furnace_construction"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:arc_furnace",
+        "title": "knowledge.the_winter_rescue.arc_furnace.idea.title"
+      },
+      "heavy": {
+        "kind": "result",
+        "definition": "the_winter_rescue:heavy_engineering_design",
+        "title": "knowledge.the_winter_rescue.heavy_engineering_design.title"
+      },
+      "furnace": {
+        "kind": "result",
+        "definition": "the_winter_rescue:improved_blast_furnace_construction",
+        "title": "knowledge.the_winter_rescue.improved_blast_furnace_construction.title"
+      },
+      "graphite": {
+        "kind": "result",
+        "definition": "the_winter_rescue:squeezer_construction",
+        "title": "knowledge.the_winter_rescue.squeezer_construction.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "heavy",
+      "furnace",
+      "graphite"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "heavy",
+          "furnace",
+          "graphite"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "arc_furnace",
+    "effects": {
+      "d98ea7faad0f4a5d": "the_winter_rescue:arc_furnace_construction"
+    },
+    "partial_idea": "the_winter_rescue:arc_furnace"
+  },
+  "stages": [
+    {
+      "id": "budget",
+      "title": "knowledge.the_winter_rescue.arc_furnace.budget.title",
+      "method": "knowledge.the_winter_rescue.arc_furnace.budget.method",
+      "completion_multiblocks": [
+        "immersiveengineering:multiblocks/arcfurnace"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.arc_furnace.budget.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "feed_the_arc",
+            "title": "knowledge.the_winter_rescue.arc_furnace.budget.title",
+            "type": "calculation",
+            "level": 5,
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "knowledge.the_winter_rescue.arc_furnace.trial.title",
+      "method": "knowledge.the_winter_rescue.arc_furnace.trial.method",
+      "conclusion": "knowledge.the_winter_rescue.arc_furnace.trial.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.arc_furnace.trial.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "block",
+                "title": "knowledge.the_winter_rescue.arc_furnace.trial.target",
+                "conditions": [
+                  {
+                    "field": "context.multiblock",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "immersiveengineering:multiblocks/arcfurnace"
+                    }
+                  },
+                  {
+                    "field": "context.multiblock_owner",
+                    "operator": "ne",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "other"
+                    }
+                  },
+                  {
+                    "field": "field.machine_runs",
+                    "operator": "gte",
+                    "value": {
+                      "state": "known",
+                      "type": "number",
+                      "number": 1
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.arc_furnace.trial.note"
+        }
+      ]
+    }
+  ]
+}

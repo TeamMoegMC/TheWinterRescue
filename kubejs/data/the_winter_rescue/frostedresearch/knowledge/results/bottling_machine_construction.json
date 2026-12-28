@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.bottling_machine_construction.title",
+  "body": "knowledge.the_winter_rescue.bottling_machine_construction.body",
+  "icon": "immersiveengineering:bottling_machine",
+  "result": {
+    "type": "construction",
+    "id": "the_winter_rescue:bottling_machine_construction",
+    "multiblocks": [
+      "immersiveengineering:multiblocks/bottling_machine"
+    ]
+  }
+}

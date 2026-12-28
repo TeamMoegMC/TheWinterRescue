@@ -1,0 +1,31 @@
+{
+  "title": "knowledge.the_winter_rescue.metal_press.idea.title",
+  "body": "knowledge.the_winter_rescue.metal_press.idea.body",
+  "icon": [
+    "create:mechanical_press",
+    "immersiveengineering:plate_steel"
+  ],
+  "projects": [
+    "the_winter_rescue:metal_press"
+  ],
+  "acquisition": {
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:redstone_engineering_design",
+        "title": "knowledge.the_winter_rescue.redstone_engineering_design.title"
+      }
+    ],
+    "chance": 1,
+    "triggers": [
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:redstone_engineering_design",
+          "title": "knowledge.the_winter_rescue.redstone_engineering_design.title"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.steam_turbine_construction.title",
+  "body": "knowledge.the_winter_rescue.steam_turbine_construction.body",
+  "icon": "immersiveindustry:steam_turbine",
+  "result": {
+    "type": "construction",
+    "id": "the_winter_rescue:steam_turbine_construction",
+    "multiblocks": [
+      "immersiveindustry:multiblocks/steam_turbine"
+    ]
+  }
+}

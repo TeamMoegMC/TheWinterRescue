@@ -1,0 +1,31 @@
+{
+  "title": "knowledge.the_winter_rescue.crushing_and_sawing.idea.title",
+  "body": "knowledge.the_winter_rescue.crushing_and_sawing.idea.body",
+  "icon": [
+    "create:crushing_wheel",
+    "create:mechanical_saw"
+  ],
+  "projects": [
+    "the_winter_rescue:crushing_and_sawing"
+  ],
+  "acquisition": {
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:heavy_engineering_design",
+        "title": "knowledge.the_winter_rescue.heavy_engineering_design.title"
+      }
+    ],
+    "chance": 1,
+    "triggers": [
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:heavy_engineering_design",
+          "title": "knowledge.the_winter_rescue.heavy_engineering_design.title"
+        }
+      }
+    ]
+  }
+}

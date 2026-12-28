@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.rotary_kiln_construction.title",
+  "body": "knowledge.the_winter_rescue.rotary_kiln_construction.body",
+  "icon": "immersiveindustry:rotary_kiln",
+  "result": {
+    "type": "construction",
+    "id": "the_winter_rescue:rotary_kiln_construction",
+    "multiblocks": [
+      "immersiveindustry:multiblocks/rotary_kiln"
+    ]
+  }
+}

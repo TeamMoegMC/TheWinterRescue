@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.auto_workbench_construction.title",
+  "body": "knowledge.the_winter_rescue.auto_workbench_construction.body",
+  "icon": "immersiveengineering:auto_workbench",
+  "result": {
+    "type": "construction",
+    "id": "the_winter_rescue:auto_workbench_construction",
+    "multiblocks": [
+      "immersiveengineering:multiblocks/auto_workbench"
+    ]
+  }
+}

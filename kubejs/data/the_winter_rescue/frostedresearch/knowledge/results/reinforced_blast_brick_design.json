@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.reinforced_blast_brick_design.title",
+  "body": "knowledge.the_winter_rescue.reinforced_blast_brick_design.body",
+  "icon": "immersiveengineering:blastbrick_reinforced",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:reinforced_blast_brick_design",
+    "recipes": [
+      "immersiveengineering:crafting/blastbrick_reinforced"
+    ]
+  }
+}

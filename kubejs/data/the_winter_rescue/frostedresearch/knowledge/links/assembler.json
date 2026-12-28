@@ -1,0 +1,43 @@
+{
+  "inputs": [
+    {
+      "name": "crafter",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "create:mechanical_crafter"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.assembler.crafter"
+    },
+    {
+      "name": "table",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "minecraft:crafting_table"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.assembler.table"
+    }
+  ],
+  "optional_knowledge": [],
+  "hints": [
+    "knowledge.the_winter_rescue.assembler.link.hint1",
+    "knowledge.the_winter_rescue.assembler.link.hint2",
+    "knowledge.the_winter_rescue.assembler.link.hint3"
+  ],
+  "output": "the_winter_rescue:assembler"
+}

@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.industrial_electrolyzer_construction.title",
+  "body": "knowledge.the_winter_rescue.industrial_electrolyzer_construction.body",
+  "icon": "immersiveindustry:industrial_electrolyzer",
+  "result": {
+    "type": "construction",
+    "id": "the_winter_rescue:industrial_electrolyzer_construction",
+    "multiblocks": [
+      "immersiveindustry:multiblocks/industrial_electrolyzer"
+    ]
+  }
+}

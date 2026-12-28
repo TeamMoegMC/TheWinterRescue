@@ -1,0 +1,31 @@
+{
+  "title": "knowledge.the_winter_rescue.steam_turbine.idea.title",
+  "body": "knowledge.the_winter_rescue.steam_turbine.idea.body",
+  "icon": [
+    "steampowered:alternator",
+    "steampowered:cast_iron_steam_engine"
+  ],
+  "projects": [
+    "the_winter_rescue:steam_turbine"
+  ],
+  "acquisition": {
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:squeezer_construction",
+        "title": "knowledge.the_winter_rescue.squeezer_construction.title"
+      }
+    ],
+    "chance": 1,
+    "triggers": [
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:squeezer_construction",
+          "title": "knowledge.the_winter_rescue.squeezer_construction.title"
+        }
+      }
+    ]
+  }
+}

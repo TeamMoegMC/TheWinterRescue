@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.squeezer_construction.title",
+  "body": "knowledge.the_winter_rescue.squeezer_construction.body",
+  "icon": "immersiveengineering:squeezer",
+  "result": {
+    "type": "construction",
+    "id": "the_winter_rescue:squeezer_construction",
+    "multiblocks": [
+      "immersiveengineering:multiblocks/squeezer"
+    ]
+  }
+}

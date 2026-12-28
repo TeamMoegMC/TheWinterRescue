@@ -1,0 +1,126 @@
+{
+  "title": "knowledge.the_winter_rescue.auto_workbench.project.title",
+  "body": "knowledge.the_winter_rescue.auto_workbench.project.body",
+  "icon": "immersiveengineering:auto_workbench",
+  "results": [
+    "the_winter_rescue:auto_workbench_construction"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:auto_workbench",
+        "title": "knowledge.the_winter_rescue.auto_workbench.idea.title"
+      },
+      "heavy": {
+        "kind": "result",
+        "definition": "the_winter_rescue:heavy_engineering_design",
+        "title": "knowledge.the_winter_rescue.heavy_engineering_design.title"
+      },
+      "assembler": {
+        "kind": "result",
+        "definition": "the_winter_rescue:assembler_construction",
+        "title": "knowledge.the_winter_rescue.assembler_construction.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "heavy",
+      "assembler"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "heavy",
+          "assembler"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "auto_workbench",
+    "effects": {
+      "2942779bc1684ae8": "the_winter_rescue:auto_workbench_construction"
+    },
+    "partial_idea": "the_winter_rescue:auto_workbench"
+  },
+  "stages": [
+    {
+      "id": "optics",
+      "title": "knowledge.the_winter_rescue.auto_workbench.optics.title",
+      "method": "knowledge.the_winter_rescue.auto_workbench.optics.method",
+      "completion_multiblocks": [
+        "immersiveengineering:multiblocks/auto_workbench"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.auto_workbench.optics.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "light_the_blueprint",
+            "title": "knowledge.the_winter_rescue.auto_workbench.optics.title",
+            "type": "minigame",
+            "game": "frostedresearch:foldline",
+            "level": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "knowledge.the_winter_rescue.auto_workbench.trial.title",
+      "method": "knowledge.the_winter_rescue.auto_workbench.trial.method",
+      "conclusion": "knowledge.the_winter_rescue.auto_workbench.trial.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.auto_workbench.trial.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "block",
+                "title": "knowledge.the_winter_rescue.auto_workbench.trial.target",
+                "conditions": [
+                  {
+                    "field": "context.multiblock",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "immersiveengineering:multiblocks/auto_workbench"
+                    }
+                  },
+                  {
+                    "field": "context.multiblock_owner",
+                    "operator": "ne",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "other"
+                    }
+                  },
+                  {
+                    "field": "field.machine_runs",
+                    "operator": "gte",
+                    "value": {
+                      "state": "known",
+                      "type": "number",
+                      "number": 1
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.auto_workbench.trial.note"
+        }
+      ]
+    }
+  ]
+}

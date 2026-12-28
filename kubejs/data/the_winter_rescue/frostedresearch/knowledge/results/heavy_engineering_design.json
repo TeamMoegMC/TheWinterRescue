@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.heavy_engineering_design.title",
+  "body": "knowledge.the_winter_rescue.heavy_engineering_design.body",
+  "icon": "immersiveengineering:heavy_engineering",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:heavy_engineering_design",
+    "recipes": [
+      "the_winter_rescue:research/heavy_engineering"
+    ]
+  }
+}

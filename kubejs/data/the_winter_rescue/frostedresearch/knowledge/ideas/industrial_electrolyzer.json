@@ -1,0 +1,44 @@
+{
+  "title": "knowledge.the_winter_rescue.industrial_electrolyzer.idea.title",
+  "body": "knowledge.the_winter_rescue.industrial_electrolyzer.idea.body",
+  "icon": [
+    "immersiveindustry:electrolyzer",
+    "immersiveengineering:ingot_hop_graphite"
+  ],
+  "projects": [
+    "the_winter_rescue:industrial_electrolyzer"
+  ],
+  "acquisition": {
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:squeezer_construction",
+        "title": "knowledge.the_winter_rescue.squeezer_construction.title"
+      },
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:metal_press_construction",
+        "title": "knowledge.the_winter_rescue.metal_press_construction.title"
+      }
+    ],
+    "chance": 1,
+    "triggers": [
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:squeezer_construction",
+          "title": "knowledge.the_winter_rescue.squeezer_construction.title"
+        }
+      },
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:metal_press_construction",
+          "title": "knowledge.the_winter_rescue.metal_press_construction.title"
+        }
+      }
+    ]
+  }
+}

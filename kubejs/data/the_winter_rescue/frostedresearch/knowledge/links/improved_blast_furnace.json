@@ -1,0 +1,43 @@
+{
+  "inputs": [
+    {
+      "name": "furnace",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "immersiveengineering:blast_furnace"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.improved_blast_furnace.furnace"
+    },
+    {
+      "name": "hopper",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "minecraft:hopper"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.improved_blast_furnace.hopper"
+    }
+  ],
+  "optional_knowledge": [],
+  "hints": [
+    "knowledge.the_winter_rescue.improved_blast_furnace.link.hint1",
+    "knowledge.the_winter_rescue.improved_blast_furnace.link.hint2",
+    "knowledge.the_winter_rescue.improved_blast_furnace.link.hint3"
+  ],
+  "output": "the_winter_rescue:improved_blast_furnace"
+}
