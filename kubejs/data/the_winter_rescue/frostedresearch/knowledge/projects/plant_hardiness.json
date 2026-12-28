@@ -44,6 +44,7 @@
       "id": "survey",
       "title": "knowledge.the_winter_rescue.plant_hardiness.survey.title",
       "method": "knowledge.the_winter_rescue.plant_hardiness.survey.method",
+      "conclusion": "knowledge.the_winter_rescue.plant_hardiness.survey.conclusion",
       "tasks": [
         {
           "requirement": {
@@ -114,6 +115,7 @@
       "id": "greenhouse",
       "title": "knowledge.the_winter_rescue.plant_hardiness.greenhouse.title",
       "method": "knowledge.the_winter_rescue.plant_hardiness.greenhouse.method",
+      "conclusion": "knowledge.the_winter_rescue.plant_hardiness.greenhouse.conclusion",
       "tasks": [
         {
           "requirement": {
@@ -160,6 +162,7 @@
       "id": "spectrum",
       "title": "knowledge.the_winter_rescue.plant_hardiness.spectrum.title",
       "method": "knowledge.the_winter_rescue.plant_hardiness.spectrum.method",
+      "conclusion": "knowledge.the_winter_rescue.plant_hardiness.spectrum.conclusion",
       "tasks": [
         {
           "requirement": {

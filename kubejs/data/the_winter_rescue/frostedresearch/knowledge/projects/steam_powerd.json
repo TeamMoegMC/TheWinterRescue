@@ -56,6 +56,7 @@
     {
       "id": "cylinder",
       "title": "knowledge.the_winter_rescue.steam_powerd.cylinder.title",
+      "conclusion": "knowledge.the_winter_rescue.steam_powerd.cylinder.conclusion",
       "method": "knowledge.the_winter_rescue.steam_powerd.cylinder.method",
       "tasks": [
         {

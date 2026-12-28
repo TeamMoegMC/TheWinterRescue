@@ -47,6 +47,7 @@
       "id": "layout",
       "title": "knowledge.the_winter_rescue.mechanical_press.layout.title",
       "method": "knowledge.the_winter_rescue.mechanical_press.layout.method",
+      "conclusion": "knowledge.the_winter_rescue.mechanical_press.layout.conclusion",
       "tasks": [
         {
           "requirement": {
@@ -110,6 +111,7 @@
       "id": "retry_layout",
       "title": "knowledge.the_winter_rescue.mechanical_press.retry_layout.title",
       "method": "knowledge.the_winter_rescue.mechanical_press.retry_layout.method",
+      "conclusion": "knowledge.the_winter_rescue.mechanical_press.retry_layout.conclusion",
       "tasks": [
         {
           "requirement": {

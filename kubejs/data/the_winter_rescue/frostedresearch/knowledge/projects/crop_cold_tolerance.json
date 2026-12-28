@@ -33,6 +33,7 @@
       "id": "contrast",
       "title": "knowledge.the_winter_rescue.crop_cold_tolerance.contrast.title",
       "method": "knowledge.the_winter_rescue.crop_cold_tolerance.contrast.method",
+      "conclusion": "knowledge.the_winter_rescue.crop_cold_tolerance.contrast.conclusion",
       "tasks": [
         {
           "requirement": {
@@ -100,6 +101,7 @@
       "id": "trial",
       "title": "knowledge.the_winter_rescue.crop_cold_tolerance.trial.title",
       "method": "knowledge.the_winter_rescue.crop_cold_tolerance.trial.method",
+      "conclusion": "knowledge.the_winter_rescue.crop_cold_tolerance.trial.conclusion",
       "tasks": [
         {
           "requirement": {
@@ -141,6 +143,7 @@
       "id": "tabulate",
       "title": "knowledge.the_winter_rescue.crop_cold_tolerance.tabulate.title",
       "method": "knowledge.the_winter_rescue.crop_cold_tolerance.tabulate.method",
+      "conclusion": "knowledge.the_winter_rescue.crop_cold_tolerance.tabulate.conclusion",
       "tasks": [
         {
           "requirement": {

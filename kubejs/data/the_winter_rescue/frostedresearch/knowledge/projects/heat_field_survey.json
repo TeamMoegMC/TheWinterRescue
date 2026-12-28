@@ -33,6 +33,7 @@
       "id": "boundary",
       "title": "knowledge.the_winter_rescue.heat_field_survey.boundary.title",
       "method": "knowledge.the_winter_rescue.heat_field_survey.boundary.method",
+      "conclusion": "knowledge.the_winter_rescue.heat_field_survey.boundary.conclusion",
       "tasks": [
         {
           "requirement": {
@@ -136,6 +137,7 @@
       "id": "logging",
       "title": "knowledge.the_winter_rescue.heat_field_survey.logging.title",
       "method": "knowledge.the_winter_rescue.heat_field_survey.logging.method",
+      "conclusion": "knowledge.the_winter_rescue.heat_field_survey.logging.conclusion",
       "tasks": [
         {
           "requirement": {
@@ -178,6 +180,7 @@
       "id": "analysis",
       "title": "knowledge.the_winter_rescue.heat_field_survey.analysis.title",
       "method": "knowledge.the_winter_rescue.heat_field_survey.analysis.method",
+      "conclusion": "knowledge.the_winter_rescue.heat_field_survey.analysis.conclusion",
       "tasks": [
         {
           "requirement": {

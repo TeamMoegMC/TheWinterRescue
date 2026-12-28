@@ -33,6 +33,7 @@
       "id": "gradient",
       "title": "knowledge.the_winter_rescue.heat_mapping.gradient.title",
       "method": "knowledge.the_winter_rescue.heat_mapping.gradient.method",
+      "conclusion": "knowledge.the_winter_rescue.heat_mapping.gradient.conclusion",
       "tasks": [
         {
           "requirement": {
@@ -97,6 +98,7 @@
       "id": "survey",
       "title": "knowledge.the_winter_rescue.heat_mapping.survey.title",
       "method": "knowledge.the_winter_rescue.heat_mapping.survey.method",
+      "conclusion": "knowledge.the_winter_rescue.heat_mapping.survey.conclusion",
       "tasks": [
         {
           "requirement": {
@@ -135,6 +137,7 @@
       "id": "tabulate",
       "title": "knowledge.the_winter_rescue.heat_mapping.tabulate.title",
       "method": "knowledge.the_winter_rescue.heat_mapping.tabulate.method",
+      "conclusion": "knowledge.the_winter_rescue.heat_mapping.tabulate.conclusion",
       "tasks": [
         {
           "requirement": {

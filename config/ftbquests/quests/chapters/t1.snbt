@@ -171,9 +171,7 @@
 			dependencies: ["6A22E2D62D4719BE"]
 			description: [
 				"{quest.twr.162264AE4B9EE1A9.description.1}"
-				"{quest.twr.162264AE4B9EE1A9.description.2}"
 				"{quest.twr.162264AE4B9EE1A9.description.3}"
-				"{quest.twr.162264AE4B9EE1A9.description.4}"
 			]
 			hide_until_deps_visible: false
 			icon: "immersiveengineering:alloy_smelter"
@@ -273,8 +271,6 @@
 				"{quest.twr.13D9DE54DF8117C2.description.2}"
 				"{quest.twr.13D9DE54DF8117C2.description.3}"
 				"{quest.twr.13D9DE54DF8117C2.description.4}"
-				"{quest.twr.13D9DE54DF8117C2.description.5}"
-				"{quest.twr.13D9DE54DF8117C2.description.6}"
 			]
 			icon: "charcoal_pit:main_bloomery"
 			id: "13D9DE54DF8117C2"
@@ -714,7 +710,10 @@
 		}
 		{
 			dependencies: ["6A22E2D62D4719BE"]
-			description: ["{quest.twr.1974619E18DB754A.description.1}"]
+			description: [
+				"{quest.twr.1974619E18DB754A.description.1}"
+				"{quest.twr.1974619E18DB754A.description.2}"
+			]
 			hide_until_deps_visible: false
 			id: "1974619E18DB754A"
 			optional: true
@@ -778,10 +777,7 @@
 		}
 		{
 			dependencies: ["6A22E2D62D4719BE"]
-			description: [
-				"{quest.twr.0B9DBC18CEEC4CB2.description.1}"
-				"{quest.twr.162264AE4B9EE1A9.description.4}"
-			]
+			description: ["{quest.twr.0B9DBC18CEEC4CB2.description.1}"]
 			hide_until_deps_visible: false
 			id: "0B9DBC18CEEC4CB2"
 			optional: true
@@ -1215,7 +1211,10 @@
 				"4625CA3FEAF6908B"
 				"6A22E2D62D4719BE"
 			]
-			description: ["{quest.twr.5287CFB7B7D5285E.description.1}"]
+			description: [
+				"{quest.twr.5287CFB7B7D5285E.description.1}"
+				"{quest.twr.5287CFB7B7D5285E.description.2}"
+			]
 			hide_dependency_lines: true
 			hide_until_deps_visible: false
 			icon: "immersiveengineering:coke_oven"
@@ -1345,8 +1344,8 @@
 				"29533DFBD579CA2F"
 			]
 			description: [
-				"{quest.twr.4D0ECD01E0CC7C8C.description.1}"
 				"{quest.twr.4D0ECD01E0CC7C8C.description.2}"
+				"{quest.twr.4D0ECD01E0CC7C8C.description.1}"
 			]
 			id: "4D0ECD01E0CC7C8C"
 			optional: true

@@ -46,6 +46,7 @@
     {
       "id": "assembly",
       "title": "knowledge.the_winter_rescue.mechanical_bellows.assembly.title",
+      "conclusion": "knowledge.the_winter_rescue.mechanical_bellows.assembly.conclusion",
       "tasks": [
         {
           "requirement": {

@@ -42,6 +42,7 @@
       "id": "drawing",
       "title": "knowledge.the_winter_rescue.earthen_smelter.drawing.title",
       "method": "knowledge.the_winter_rescue.earthen_smelter.drawing.method",
+      "conclusion": "knowledge.the_winter_rescue.earthen_smelter.drawing.conclusion",
       "tasks": [
         {
           "requirement": {
@@ -62,6 +63,7 @@
       "id": "main",
       "title": "knowledge.the_winter_rescue.earthen_smelter.trial.title",
       "method": "knowledge.the_winter_rescue.earthen_smelter.trial.method",
+      "conclusion": "knowledge.the_winter_rescue.earthen_smelter.trial.conclusion",
       "tasks": [
         {
           "requirement": {

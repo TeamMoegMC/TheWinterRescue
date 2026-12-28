@@ -51,6 +51,8 @@
     {
       "id": "drawing",
       "title": "knowledge.the_winter_rescue.rotor_design.drawing",
+      "method": "knowledge.the_winter_rescue.rotor_design.method",
+      "conclusion": "knowledge.the_winter_rescue.rotor_design.conclusion",
       "completion_findings": [
         "the_winter_rescue:rotor_design"
       ],
@@ -86,6 +88,8 @@
     {
       "id": "assembly",
       "title": "knowledge.the_winter_rescue.fluid_transport.assembly.title",
+      "method": "knowledge.the_winter_rescue.fluid_transport.assembly.method",
+      "conclusion": "knowledge.the_winter_rescue.fluid_transport.assembly.conclusion",
       "tasks": [
         {
           "requirement": {
@@ -101,6 +105,7 @@
       "id": "pump_assembly",
       "title": "knowledge.the_winter_rescue.fluid_transport.pump_assembly.title",
       "method": "knowledge.the_winter_rescue.fluid_transport.pump_assembly.method",
+      "conclusion": "knowledge.the_winter_rescue.fluid_transport.pump_assembly.conclusion",
       "completion_recipes": [
         "create:crafting/kinetics/mechanical_pump"
       ],

@@ -40,6 +40,7 @@
       "id": "main",
       "title": "knowledge.the_winter_rescue.prospecting.experiment.title",
       "method": "knowledge.the_winter_rescue.prospecting.experiment.method",
+      "conclusion": "knowledge.the_winter_rescue.prospecting.experiment.conclusion",
       "tasks": [
         {
           "requirement": {

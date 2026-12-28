@@ -40,21 +40,24 @@
       "id": "drawing",
       "title": "knowledge.the_winter_rescue.hand_warmer.drawing.title",
       "method": "knowledge.the_winter_rescue.hand_warmer.drawing.method",
+      "conclusion": "knowledge.the_winter_rescue.hand_warmer.drawing.conclusion",
       "tasks": [
         {
           "requirement": {
             "id": "hand_stove_drawing",
             "type": "minigame",
+            "title": "knowledge.the_winter_rescue.hand_warmer.drawing.title",
             "game": "frostedresearch:foldline",
-            "level": 0,
-            "title": "knowledge.the_winter_rescue.hand_warmer.drawing.title"
-          }
+            "level": 0
+          },
+          "method": "knowledge.the_winter_rescue.hand_warmer.drawing.note"
         }
       ]
     },
     {
       "id": "main",
       "title": "knowledge.the_winter_rescue.hand_warmer.experiment.title",
+      "conclusion": "knowledge.the_winter_rescue.hand_warmer.experiment.conclusion",
       "tasks": [
         {
           "method": "knowledge.the_winter_rescue.hand_warmer.experiment.method.standard",

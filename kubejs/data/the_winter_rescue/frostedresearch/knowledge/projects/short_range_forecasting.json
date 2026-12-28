@@ -33,6 +33,7 @@
       "id": "observation",
       "title": "knowledge.the_winter_rescue.short_range_forecasting.stage.title",
       "method": "knowledge.the_winter_rescue.short_range_forecasting.stage.method",
+      "conclusion": "knowledge.the_winter_rescue.short_range_forecasting.stage.conclusion",
       "tasks": [
         {
           "requirement": {

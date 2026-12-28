@@ -33,6 +33,7 @@
       "id": "reasoning",
       "title": "knowledge.the_winter_rescue.weather_forecasting.stage.title",
       "method": "knowledge.the_winter_rescue.weather_forecasting.stage.method",
+      "conclusion": "knowledge.the_winter_rescue.weather_forecasting.stage.conclusion",
       "tasks": [
         {
           "requirement": {

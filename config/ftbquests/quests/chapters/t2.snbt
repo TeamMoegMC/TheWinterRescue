@@ -63,6 +63,7 @@
 			description: [
 				"{quest.twr.0E27E31FF6145D05.description.1}"
 				"{quest.twr.0E27E31FF6145D05.description.2}"
+				"{quest.twr.0E27E31FF6145D05.description.3}"
 			]
 			icon: "immersiveengineering:blast_furnace"
 			id: "0E27E31FF6145D05"
@@ -321,7 +322,10 @@
 		}
 		{
 			dependencies: ["4CC5E16EFDE1368C"]
-			description: ["{quest.twr.4600CF7553C26ED0.description.1}"]
+			description: [
+				"{quest.twr.4600CF7553C26ED0.description.1}"
+				"{quest.twr.4600CF7553C26ED0.description.2}"
+			]
 			hide_until_deps_visible: false
 			id: "4600CF7553C26ED0"
 			rewards: [{
@@ -399,7 +403,10 @@
 		}
 		{
 			dependencies: ["3E8F565DE61309B2"]
-			description: ["{quest.twr.3549A50510878505.description.1}"]
+			description: [
+				"{quest.twr.3549A50510878505.description.1}"
+				"{quest.twr.3549A50510878505.description.2}"
+			]
 			hide_until_deps_visible: false
 			id: "3549A50510878505"
 			rewards: [{
@@ -565,7 +572,6 @@
 				"{quest.twr.197308226CAE52C4.description.1}"
 				"{quest.twr.197308226CAE52C4.description.2}"
 				"{quest.twr.197308226CAE52C4.description.3}"
-				"{quest.twr.197308226CAE52C4.description.4}"
 			]
 			hide_until_deps_visible: false
 			id: "197308226CAE52C4"
@@ -641,7 +647,6 @@
 			description: [
 				"{quest.twr.279DA3B6F5DE7753.description.1}"
 				"{quest.twr.279DA3B6F5DE7753.description.2}"
-				"{quest.twr.279DA3B6F5DE7753.description.3}"
 			]
 			id: "279DA3B6F5DE7753"
 			shape: "gear"
@@ -686,7 +691,6 @@
 				"{quest.twr.1F94471C5310ECFA.description.1}"
 				"{quest.twr.1F94471C5310ECFA.description.2}"
 				"{quest.twr.1F94471C5310ECFA.description.3}"
-				"{quest.twr.1F94471C5310ECFA.description.4}"
 			]
 			id: "1F94471C5310ECFA"
 			rewards: [{

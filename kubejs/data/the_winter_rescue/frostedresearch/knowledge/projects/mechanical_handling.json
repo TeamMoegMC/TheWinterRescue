@@ -50,6 +50,7 @@
       "id": "layout",
       "title": "knowledge.the_winter_rescue.mechanical_handling.layout.title",
       "method": "knowledge.the_winter_rescue.mechanical_handling.layout.method",
+      "conclusion": "knowledge.the_winter_rescue.mechanical_handling.layout.conclusion",
       "tasks": [
         {
           "requirement": {

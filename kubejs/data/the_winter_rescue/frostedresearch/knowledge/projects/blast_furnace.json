@@ -46,6 +46,7 @@
     {
       "id": "design",
       "title": "knowledge.the_winter_rescue.blast_furnace.design",
+      "conclusion": "knowledge.the_winter_rescue.blast_furnace.design.conclusion",
       "method": "knowledge.the_winter_rescue.blast_furnace.puzzle",
       "tasks": [
         {
@@ -65,6 +66,7 @@
     {
       "id": "trial",
       "title": "knowledge.the_winter_rescue.blast_furnace.trial",
+      "conclusion": "knowledge.the_winter_rescue.blast_furnace.trial.conclusion",
       "method": "knowledge.the_winter_rescue.blast_furnace.method",
       "tasks": [
         {

@@ -51,6 +51,7 @@
       "id": "drawing",
       "title": "knowledge.the_winter_rescue.wind_utilize.drawing.title",
       "method": "knowledge.the_winter_rescue.wind_utilize.drawing.method",
+      "conclusion": "knowledge.the_winter_rescue.wind_utilize.drawing.conclusion",
       "tasks": [
         {
           "requirement": {
@@ -66,6 +67,7 @@
       "id": "assembly",
       "title": "knowledge.the_winter_rescue.wind_utilize.assembly.title",
       "method": "knowledge.the_winter_rescue.wind_utilize.assembly.method",
+      "conclusion": "knowledge.the_winter_rescue.wind_utilize.assembly.conclusion",
       "tasks": [
         {
           "requirement": {
@@ -152,6 +154,7 @@
       "id": "repair",
       "title": "knowledge.the_winter_rescue.wind_utilize.repair.title",
       "method": "knowledge.the_winter_rescue.wind_utilize.repair.method",
+      "conclusion": "knowledge.the_winter_rescue.wind_utilize.repair.conclusion",
       "tasks": [
         {
           "requirement": {
@@ -181,6 +184,7 @@
       "id": "confirmation",
       "title": "knowledge.the_winter_rescue.wind_utilize.confirmation.title",
       "method": "knowledge.the_winter_rescue.wind_utilize.confirmation.method",
+      "conclusion": "knowledge.the_winter_rescue.wind_utilize.confirmation.conclusion",
       "tasks": [
         {
           "requirement": {

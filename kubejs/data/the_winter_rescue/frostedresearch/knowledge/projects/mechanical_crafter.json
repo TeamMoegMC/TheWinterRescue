@@ -47,6 +47,7 @@
       "id": "layout",
       "title": "knowledge.the_winter_rescue.mechanical_crafter.layout.title",
       "method": "knowledge.the_winter_rescue.mechanical_crafter.layout.method",
+      "conclusion": "knowledge.the_winter_rescue.mechanical_crafter.layout.conclusion",
       "tasks": [
         {
           "requirement": {

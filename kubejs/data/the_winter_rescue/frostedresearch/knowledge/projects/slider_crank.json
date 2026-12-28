@@ -35,12 +35,22 @@
       }
     ]
   },
-  "requirements": [
+  "stages": [
     {
-      "id": "draw_stroke",
-      "type": "minigame",
+      "id": "main",
       "title": "knowledge.the_winter_rescue.slider_crank.drawing.title",
-      "game": "the_winter_rescue:drafting/slider_crank"
+      "method": "knowledge.the_winter_rescue.slider_crank.drawing.method",
+      "conclusion": "knowledge.the_winter_rescue.slider_crank.drawing.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "draw_stroke",
+            "type": "minigame",
+            "title": "knowledge.the_winter_rescue.slider_crank.drawing.title",
+            "game": "the_winter_rescue:drafting/slider_crank"
+          }
+        }
+      ]
     }
   ]
 }

@@ -43,6 +43,8 @@
     {
       "id": "drawing",
       "title": "knowledge.the_winter_rescue.rotor_design.drawing",
+      "method": "knowledge.the_winter_rescue.rotor_design.method",
+      "conclusion": "knowledge.the_winter_rescue.rotor_design.conclusion",
       "completion_findings": ["the_winter_rescue:rotor_design"],
       "tasks": [
         {
@@ -76,6 +78,7 @@
     {
       "id": "trial",
       "title": "knowledge.the_winter_rescue.encased_fan.trial.title",
+      "conclusion": "knowledge.the_winter_rescue.encased_fan.trial.conclusion",
       "method": "knowledge.the_winter_rescue.encased_fan.trial.method",
       "tasks": [
         {

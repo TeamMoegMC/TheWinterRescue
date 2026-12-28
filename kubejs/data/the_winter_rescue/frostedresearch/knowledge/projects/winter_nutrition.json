@@ -33,6 +33,7 @@
       "id": "ingredients",
       "title": "knowledge.the_winter_rescue.winter_nutrition.ingredients.title",
       "method": "knowledge.the_winter_rescue.winter_nutrition.ingredients.method",
+      "conclusion": "knowledge.the_winter_rescue.winter_nutrition.ingredients.conclusion",
       "tasks": [
         {
           "requirement": {
@@ -109,6 +110,7 @@
       "id": "cooking",
       "title": "knowledge.the_winter_rescue.winter_nutrition.cooking.title",
       "method": "knowledge.the_winter_rescue.winter_nutrition.cooking.method",
+      "conclusion": "knowledge.the_winter_rescue.winter_nutrition.cooking.conclusion",
       "tasks": [
         {
           "requirement": {
@@ -158,6 +160,7 @@
       "id": "taste_test",
       "title": "knowledge.the_winter_rescue.winter_nutrition.taste_test.title",
       "method": "knowledge.the_winter_rescue.winter_nutrition.taste_test.method",
+      "conclusion": "knowledge.the_winter_rescue.winter_nutrition.taste_test.conclusion",
       "tasks": [
         {
           "requirement": {

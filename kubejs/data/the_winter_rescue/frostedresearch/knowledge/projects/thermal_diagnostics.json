@@ -33,6 +33,7 @@
       "id": "network",
       "title": "knowledge.the_winter_rescue.thermal_diagnostics.network.title",
       "method": "knowledge.the_winter_rescue.thermal_diagnostics.network.method",
+      "conclusion": "knowledge.the_winter_rescue.thermal_diagnostics.network.conclusion",
       "tasks": [
         {
           "requirement": {
@@ -142,6 +143,7 @@
       "id": "inspection",
       "title": "knowledge.the_winter_rescue.thermal_diagnostics.inspection.title",
       "method": "knowledge.the_winter_rescue.thermal_diagnostics.inspection.method",
+      "conclusion": "knowledge.the_winter_rescue.thermal_diagnostics.inspection.conclusion",
       "tasks": [
         {
           "requirement": {
@@ -187,6 +189,7 @@
       "id": "analysis",
       "title": "knowledge.the_winter_rescue.thermal_diagnostics.analysis.title",
       "method": "knowledge.the_winter_rescue.thermal_diagnostics.analysis.method",
+      "conclusion": "knowledge.the_winter_rescue.thermal_diagnostics.analysis.conclusion",
       "tasks": [
         {
           "requirement": {
