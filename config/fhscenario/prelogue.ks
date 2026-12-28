@@ -10,11 +10,9 @@
 @hudDialog show=1
 @displayTip id="scenario_tip"
 @nowait
-Watch the prologue? Press \[T\] to open chat and click an option.[r]
-[link l=*beginprelogue]&eWatch&r[endlink][r]
-[link l=*intitle]&eSkip&r[endlink]
+Watch the prologue?[r]
 @endnowait
-@wa
+@choice text1="Watch the prologue" l1=*beginprelogue text2="Skip the prologue" l2=*intitle
 @endif
 
 *beginprelogue
@@ -263,10 +261,8 @@ A miracle that was my fantasy — that was their narrative. Thus I embark on a l
 @hudDialog show=1
 [NoWait]IIA :[EndNoWait]Thrusters :[delay t=20][NoWait]&cNo response. &r[EndNoWait]Navigation :[delay t=20][NoWait]&cNo response. &r[EndNoWait]
 Reactors :[delay t=20][NoWait]&cNo response. &r[EndNoWait]Radio :[delay t=20][NoWait]&cNo response. &r[EndNoWait]Radar :[delay t=20][NoWait]&eBasically functional. &r[EndNoWait].@p
-[link l=*sel1]&eClick to Perform again[endlink][r]
-[link l=*sel2]&cClick to Abandon ship[endlink]
 @displayTip id="scenario_tip_2"
-@wa
+@choice text1="Run the checks again" l1=*sel1 text2="Abandon ship" l2=*sel2
 *sel1
 @hudDialog show=1
 @p
@@ -305,9 +301,7 @@ Reactors :[delay t=20][NoWait]&cNo response. &r[EndNoWait]Radio :[delay t=20][No
 @hudDialog show=1
 @if exp="returning"
 （Skip the equipment tutorial?）[r]
-[link l=ending]&eSkip, I am a Pro.&r[endlink][r]
-[link l=heat_tutorial]&eProceed, I am new. (Highly recommended!)&r[endlink][r]
-@wa
+@choice text1="Skip the equipment tutorial" l1=ending text2="Start the equipment tutorial (recommended)" l2=heat_tutorial
 @endif
 
 @label name=heat_tutorial

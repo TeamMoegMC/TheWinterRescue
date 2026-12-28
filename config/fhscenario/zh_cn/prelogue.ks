@@ -10,11 +10,9 @@
 @hudDialog show=1
 @displayTip id="scenario_tip"
 @nowait
-是否观看序章剧情？按 \[T\] 打开聊天栏，点击选项。[r]
-[link l=*beginprelogue]&e观看序章&r[endlink][r]
-[link l=*intitle]&e跳过序章&r[endlink]
+是否观看序章剧情？[r]
 @endnowait
-@wa
+@choice text1="观看序章" l1=*beginprelogue text2="跳过序章" l2=*intitle
 @endif
 
 *beginprelogue
@@ -263,10 +261,8 @@
 @hudDialog show=1
 [NoWait]IIA：[EndNoWait]推进器：[delay t=20][NoWait]&c无响应&r[EndNoWait]，导航：[delay t=20][NoWait]&c无响应&r[EndNoWait]
 ，反应堆：[delay t=20][NoWait]&c无响应&r[EndNoWait]，无线电：[delay t=20][NoWait]&c无响应&r[EndNoWait]，雷达：[delay t=20][NoWait]&e基本可用&r[EndNoWait].@p
-[link l=*sel1]&e点击再次检查[endlink][r]
-[link l=*sel2]&c点击弃船[endlink]
 @displayTip id="scenario_tip_2"
-@wa
+@choice text1="再次检查" l1=*sel1 text2="弃船" l2=*sel2
 *sel1
 @hudDialog show=1
 @p
@@ -305,9 +301,7 @@
 @hudDialog show=1
 @if exp="returning"
 （要跳过装备教程吗？）[r]
-[link l=ending]&e跳过，我是老手。&r[endlink][r]
-[link l=heat_tutorial]&e继续，我是新手。（强烈建议观看教程！）&r[endlink][r]
-@wa
+@choice text1="跳过装备教程" l1=ending text2="观看装备教程（推荐新手）" l2=heat_tutorial
 @endif
 
 @label name=heat_tutorial
