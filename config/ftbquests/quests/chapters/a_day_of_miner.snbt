@@ -131,9 +131,9 @@
 			id: "7D2807571451631F"
 			rewards: [{
 				id: "7C8C1AF292B85763"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "3DD88F3B703D29A6"
@@ -149,9 +149,9 @@
 			id: "40254682DFE145B8"
 			rewards: [{
 				id: "12F48311AFC7F8DA"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "2EB0C8C2F9ADED2A"
@@ -167,9 +167,9 @@
 			id: "31ED006279866288"
 			rewards: [{
 				id: "3E0590960864DE63"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "47655DAC7245BF43"
@@ -185,9 +185,9 @@
 			id: "72D5B725766622F4"
 			rewards: [{
 				id: "27030ADD203390C0"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "35E8A9A70C19C434"
@@ -203,9 +203,9 @@
 			id: "0ED9C71E91687BFA"
 			rewards: [{
 				id: "5C8CC24869E84BEC"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "221421E9BAA85D61"
@@ -216,19 +216,15 @@
 			y: 1.0d
 		}
 		{
-			description: [
-				"{quest.twr.6F39341180466270.description.1}"
-				"{quest.twr.6F39341180466270.description.2}"
-			]
 			hide_dependency_lines: true
 			hide_text_until_complete: true
 			icon: "minecraft:coal"
 			id: "6F39341180466270"
 			rewards: [{
 				id: "4689A2C22B453326"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				count: 64L
@@ -245,9 +241,9 @@
 			id: "5907E1263E6D81E2"
 			rewards: [{
 				id: "1EDFE4DAFCC5C707"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "322C517CA36D00A6"
@@ -263,9 +259,9 @@
 			id: "3840FFD53990ECA2"
 			rewards: [{
 				id: "2357E05D78B812EE"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "02ABB3A735D30777"
@@ -281,9 +277,9 @@
 			id: "6C49B6777A13CC02"
 			rewards: [{
 				id: "411E43C332A941E7"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "214642829287011A"
@@ -299,9 +295,9 @@
 			id: "2A8533418E3A8B06"
 			rewards: [{
 				id: "5D81C6A0F24F4865"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			shape: "circle"
 			tasks: [{
@@ -318,9 +314,9 @@
 			id: "1120D6251E9B42C4"
 			rewards: [{
 				id: "4C729C15E8105757"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "1F71D0CFB0584489"
@@ -337,9 +333,9 @@
 			invisible: true
 			rewards: [{
 				id: "1B5A3EAC2BF83187"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "05D317EDBEE17EA2"
@@ -356,9 +352,9 @@
 			id: "4D1B960E67D023C4"
 			rewards: [{
 				id: "2067B13A8D088036"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "62EA52A8EA9DAD8E"
@@ -374,9 +370,9 @@
 			id: "122E83F324DB80B7"
 			rewards: [{
 				id: "137E035CB3D987CA"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "52DE6D41702EFF05"
@@ -392,9 +388,9 @@
 			id: "73242CFC1E655F2D"
 			rewards: [{
 				id: "7A05793499FA03C3"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "29005A15A2EBDBEE"
@@ -408,9 +404,9 @@
 			id: "61D23CC76588F126"
 			rewards: [{
 				id: "6525509241DCCF0F"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "0FB75F0F243E74F4"
@@ -424,9 +420,9 @@
 			id: "5EAB0DA77FA7EB00"
 			rewards: [{
 				id: "7EAFCD462EBD7DB4"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "332381177E924AAE"
@@ -440,9 +436,9 @@
 			id: "3B7A00F478CA4039"
 			rewards: [{
 				id: "3172BA7378B7C235"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				count: 64L
@@ -458,9 +454,9 @@
 			id: "4132A35DF97BFE3F"
 			rewards: [{
 				id: "47ED3A18B80B5B4F"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				count: 64L
@@ -475,9 +471,9 @@
 			id: "7BF6873FAD829A65"
 			rewards: [{
 				id: "3A9F7FDE2F255E81"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				count: 64L
@@ -492,9 +488,9 @@
 			id: "6D73A601A0C80710"
 			rewards: [{
 				id: "7765C43B82E2EE0C"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "53CF7469A29D10C8"
@@ -508,9 +504,9 @@
 			id: "40CC4FC3A3E118FF"
 			rewards: [{
 				id: "3A779CA886F67F17"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "7E933EB77435D1A7"
@@ -524,9 +520,9 @@
 			id: "27A497B8C8EA65ED"
 			rewards: [{
 				id: "739848FC588A5121"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "11BA07C6B68A0F34"
@@ -540,9 +536,9 @@
 			id: "3D80C4B0814677A3"
 			rewards: [{
 				id: "732B3A2430DDB93A"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "5E31361191BA5896"
@@ -556,9 +552,9 @@
 			id: "0D7BF05F8A004310"
 			rewards: [{
 				id: "23E7F87DBD16FD40"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "05D854F4A6BBABA2"
@@ -572,9 +568,9 @@
 			id: "3673FB93D1A0FC7F"
 			rewards: [{
 				id: "343F55F76FC5D898"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "7936571CA6D1C444"
@@ -588,9 +584,9 @@
 			id: "6B5315E4F0EA59FC"
 			rewards: [{
 				id: "2CF50C4B91C0FCD7"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "5EFA46FBFCDF40AF"
@@ -604,9 +600,9 @@
 			id: "2F4A54F72735CE5A"
 			rewards: [{
 				id: "13DF5A85685F489B"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "648916A057793346"
@@ -620,9 +616,9 @@
 			id: "68B9D5AB2ABE0A3F"
 			rewards: [{
 				id: "3D0F7D79CDEF4112"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "3592199C3F92416E"
@@ -636,9 +632,9 @@
 			id: "3A6C83E807796561"
 			rewards: [{
 				id: "7763A08D2FEC311D"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "7AD5D05A3A58F96D"
@@ -652,8 +648,8 @@
 			id: "1CF26B79A48F33A6"
 			rewards: [{
 				id: "1337A2848C3C6C9D"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "662C810758753912"
@@ -667,9 +663,9 @@
 			id: "299D896A113645DB"
 			rewards: [{
 				id: "7E86442602F8CFE4"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "293754CD7B4442A7"
@@ -683,9 +679,9 @@
 			id: "1452804F104D4182"
 			rewards: [{
 				id: "15F72BC49DBF53D3"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "19CD1D2237B9CB5B"
@@ -699,9 +695,9 @@
 			id: "2F660AEBD45CD3BF"
 			rewards: [{
 				id: "4C6807C622798D3A"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "38B5D9E228A14925"
@@ -715,9 +711,9 @@
 			id: "12431BE5A80F92FB"
 			rewards: [{
 				id: "5B91A5EAD7172F30"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "7DA962225F888816"
@@ -731,9 +727,9 @@
 			id: "1581A68FA1A70DDA"
 			rewards: [{
 				id: "1FF9CBEF21953589"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "34EE79D3A00DB7AE"
@@ -747,9 +743,9 @@
 			id: "7B4407BE8B97EA38"
 			rewards: [{
 				id: "5D250975A79C0C5F"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "5994E3C2D6246564"
@@ -763,9 +759,9 @@
 			id: "36B4FA7375441B7C"
 			rewards: [{
 				id: "59BF4F590F1E5DAB"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "4D175A6D07C5E859"
@@ -779,9 +775,9 @@
 			id: "547115E38A3455B8"
 			rewards: [{
 				id: "72F303D017495F3B"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "5B0D0197EE46420E"
@@ -795,9 +791,9 @@
 			id: "05D1A52195707FA9"
 			rewards: [{
 				id: "0CE41C595C99E220"
-				insight: 2
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 20
 			}]
 			tasks: [
 				{
@@ -819,8 +815,8 @@
 			id: "6A8763AC1CB99741"
 			rewards: [{
 				id: "08029C60D7BE3555"
-				insight: 3
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 30
 			}]
 			tasks: [{
 				biome: "the_winter_rescue:brine_deposits"
@@ -836,8 +832,8 @@
 			id: "0B2F3CAC5B03D4E4"
 			rewards: [{
 				id: "59C30F3CA802944B"
-				insight: 3
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 30
 			}]
 			tasks: [{
 				biome: "the_winter_rescue:hydrothermal_deposits"
@@ -853,8 +849,8 @@
 			id: "07B02C16818048BE"
 			rewards: [{
 				id: "1A6578E63CBF91C7"
-				insight: 3
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 30
 			}]
 			tasks: [{
 				biome: "the_winter_rescue:magmatic_deposits"
@@ -870,8 +866,8 @@
 			id: "3B50BED67850F724"
 			rewards: [{
 				id: "6C482F650ED4D4E2"
-				insight: 3
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 30
 			}]
 			tasks: [{
 				biome: "the_winter_rescue:fossil_deposits"
@@ -887,8 +883,8 @@
 			id: "15B593BC4399546E"
 			rewards: [{
 				id: "3102495CF9EB6297"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "20CF64F5BDA772A9"
@@ -902,8 +898,8 @@
 			id: "4B8E6D9B513F69AE"
 			rewards: [{
 				id: "6F4BC2C7B497FDA7"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "72C0615E2496F335"
@@ -918,8 +914,8 @@
 			id: "3F9BFC660C5B817F"
 			rewards: [{
 				id: "5C6BE35358342BF7"
-				insight: 3
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 30
 			}]
 			tasks: [{
 				biome: "minecraft:badlands"
@@ -935,8 +931,8 @@
 			id: "773FD399C0748380"
 			rewards: [{
 				id: "15140E80F7E3E251"
-				insight: 3
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 30
 			}]
 			tasks: [{
 				biome: "the_winter_rescue:crust_chasms"
@@ -952,8 +948,8 @@
 			id: "7F1818D3AA235158"
 			rewards: [{
 				id: "62E7DF4A70A9E677"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "39CB977FF30CFC00"
@@ -967,8 +963,8 @@
 			id: "57A7C1A0DC906035"
 			rewards: [{
 				id: "09B71C5D2A098E0A"
-				insight: 2
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 20
 			}]
 			tasks: [{
 				biome: "minecraft:frozen_river"
@@ -984,8 +980,8 @@
 			id: "7C9987E1E9A6C2AA"
 			rewards: [{
 				id: "0B179BFCE40E9B62"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				count: 64L

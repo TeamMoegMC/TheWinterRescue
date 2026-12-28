@@ -34,8 +34,8 @@
   "item.frostedheart.ice_skates.tooltip.behaviour1": "提升_移动速度_。",
 
   "item.kubejs.damaged_gpu.tooltip.summary": "一个曾用于非法挖币工厂的、现在已经损坏的显卡",
-  "item.kubejs.damaged_gpu.tooltip.condition1": "当在绘图台中使用时",
-  "item.kubejs.damaged_gpu.tooltip.behaviour1": "获得_大量见闻_。",
+  "item.kubejs.damaged_gpu.tooltip.condition1": "放到抄录台上拆开时",
+  "item.kubejs.damaged_gpu.tooltip.behaviour1": "得到_大量经验_，说不定还会冒出一条_随想_。",
 
   "item.frostedheart.energy_core.tooltip.summary": "一个会发光的核心。",
   "item.frostedheart.energy_core.tooltip.condition1": "当用于研究时",
@@ -78,32 +78,32 @@
   "item.frostedheart.steel_geologists_hammer.tooltip.behaviour1": "勘探小范围内的精确矿石分布.",
 
   "item.kubejs.damaged_electric_motor.tooltip.summary": "一个损坏的伺服电机.",
-  "item.kubejs.damaged_electric_motor.tooltip.condition1": "当在绘图台中使用时",
-  "item.kubejs.damaged_electric_motor.tooltip.behaviour1": "获得_见闻_。",
+  "item.kubejs.damaged_electric_motor.tooltip.condition1": "放到抄录台上拆开时",
+  "item.kubejs.damaged_electric_motor.tooltip.behaviour1": "得到_经验_，说不定还会冒出一条_随想_。",
 
   "item.kubejs.damaged_circuit_board.tooltip.summary": "一块损坏的电路板.",
-  "item.kubejs.damaged_circuit_board.tooltip.condition1": "当在绘图台中使用时",
-  "item.kubejs.damaged_circuit_board.tooltip.behaviour1": "获得_见闻_。",
+  "item.kubejs.damaged_circuit_board.tooltip.condition1": "放到抄录台上拆开时",
+  "item.kubejs.damaged_circuit_board.tooltip.behaviour1": "得到_经验_，说不定还会冒出一条_随想_。",
 
   "item.kubejs.burnt_circuit_board.tooltip.summary": "一块烧坏的电路板，曾经用于驱动一个爆破机械。",
-  "item.kubejs.burnt_circuit_board.tooltip.condition1": "当在绘图台中使用时",
-  "item.kubejs.burnt_circuit_board.tooltip.behaviour1": "获得_见闻_。",
+  "item.kubejs.burnt_circuit_board.tooltip.condition1": "放到抄录台上拆开时",
+  "item.kubejs.burnt_circuit_board.tooltip.behaviour1": "得到_经验_，说不定还会冒出一条_随想_。",
 
   "item.kubejs.damaged_camera.tooltip.summary": "一个破损的记者相机.",
-  "item.kubejs.damaged_camera.tooltip.condition1": "当在绘图台中使用时",
-  "item.kubejs.damaged_camera.tooltip.behaviour1": "获得_见闻_。",
+  "item.kubejs.damaged_camera.tooltip.condition1": "放到抄录台上拆开时",
+  "item.kubejs.damaged_camera.tooltip.behaviour1": "得到_经验_，说不定还会冒出一条_随想_。",
 
   "item.kubejs.broken_robot_1.tooltip.summary": "在发现它的地方，刻着一行小字：“我的意义是什么?”",
-  "item.kubejs.broken_robot_1.tooltip.condition1": "当在绘图台中使用时",
-  "item.kubejs.broken_robot_1.tooltip.behaviour1": "获得_大量见闻_。",
+  "item.kubejs.broken_robot_1.tooltip.condition1": "放到抄录台上拆开时",
+  "item.kubejs.broken_robot_1.tooltip.behaviour1": "得到_大量经验_，说不定还会冒出一条_随想_。",
 
   "item.kubejs.broken_robot_2.tooltip.summary": "一个破损的机器人",
-  "item.kubejs.broken_robot_2.tooltip.condition1": "当在绘图台中使用时",
-  "item.kubejs.broken_robot_2.tooltip.behaviour1": "获得_大量见闻_。",
+  "item.kubejs.broken_robot_2.tooltip.condition1": "放到抄录台上拆开时",
+  "item.kubejs.broken_robot_2.tooltip.behaviour1": "得到_大量经验_，说不定还会冒出一条_随想_。",
 
   "item.frostedresearch.intelligence.tooltip.summary": "一份来自各地的零散记录，包含未公开的实验数据、地方传闻和未证实的技术草案。也许并不完整，但足以开启新的思路。",
-  "item.frostedresearch.intelligence.tooltip.condition1": "当在绘图台中使用时",
-  "item.frostedresearch.intelligence.tooltip.behaviour1": "获得_大量见闻_。",
+  "item.frostedresearch.intelligence.tooltip.condition1": "放到抄录台上拆阅时",
+  "item.frostedresearch.intelligence.tooltip.behaviour1": "得到_大量经验_，说不定还会冒出一条_随想_。",
 
   "item.frostedheart.temperature_probe.tooltip.summary": "一个用于了解方块温度的便携工具。",
   "item.frostedheart.temperature_probe.tooltip.condition1": "当持于任意手中时",
@@ -163,20 +163,18 @@
   "item.frostedheart.straw_briquette_red_mushroom.tooltip.condition2": "当另一只手持刀时",
   "item.frostedheart.straw_briquette_red_mushroom.tooltip.behaviour2": "长按右键收获蘑菇。",
 
-  "item.frostedresearch.quill_and_ink.tooltip.summary": "一支简陋的笔，但足以撰写_高级研究论文_。",
-  "item.frostedresearch.charcoal.tooltip.summary": "一块用于涂写_简易研究论文_的碳条。",
+  "item.frostedresearch.quill_and_ink.tooltip.summary": "一支简陋的笔，不过写得了_蝇头小字_，难算的题都靠它。",
+  "item.frostedresearch.charcoal.tooltip.summary": "一截炭条，配块石板，_简单的题_都能划拉着算出来。",
 
   "block.frostedresearch.drawing_desk.tooltip.summary": "一张舒适的木桌，适合书写、绘图，也可趴着打盹。",
   "block.frostedresearch.drawing_desk.tooltip.condition1": "在双手温暖的时候右击时",
   "block.frostedresearch.drawing_desk.tooltip.behaviour1": "打开_科学研究_界面。",
 
-  "block.frostedresearch.mechanical_calculator.tooltip.summary": "由旋转动力驱动的优雅_计算机_。",
-  "block.frostedresearch.mechanical_calculator.tooltip.condition1": "当连接64 RPM旋转动力时",
-  "block.frostedresearch.mechanical_calculator.tooltip.behaviour1": "生成_研究点数_。",
-  "block.frostedresearch.mechanical_calculator.tooltip.condition2": "当运作时右击",
-  "block.frostedresearch.mechanical_calculator.tooltip.behaviour2": "为_当前研究_收集_研究点数_。",
-  "block.frostedresearch.mechanical_calculator.tooltip.condition3": "当佩戴护目镜检查时",
-  "block.frostedresearch.mechanical_calculator.tooltip.behaviour3": "显示_工作状态_和_储存的研究点数_。",
+  "block.frostedresearch.mechanical_calculator.tooltip.summary": "由旋转动力驱动的优雅_计算机_。如今的研究都靠手算，它暂时派不上用场。",
+  "block.frostedresearch.mechanical_calculator.tooltip.condition1": "接上64 RPM以内的旋转动力时",
+  "block.frostedresearch.mechanical_calculator.tooltip.behaviour1": "咔哒咔哒地_数到一百_，然后歇着。",
+  "block.frostedresearch.mechanical_calculator.tooltip.condition2": "数满后右击",
+  "block.frostedresearch.mechanical_calculator.tooltip.behaviour2": "_归零_，再数一遍。",
 
   "block.frostedheart.steam_core.tooltip.summary": "利用高压蒸汽提供机械应力的小型蒸汽引擎。",
   "block.frostedheart.steam_core.tooltip.condition1": "当连接高压蒸汽时",
@@ -214,13 +212,7 @@
   "block.minecraft.campfire.tooltip.condition2": "被点燃时。",
   "block.minecraft.campfire.tooltip.behaviour2": "保持温和火焰，用于烹饪和休息。",
 
-  "item.frostedresearch.rubbing_tool.tooltip.summary": "用于自动收集_研究点数_的记录簿。",
-  "item.frostedresearch.rubbing_tool.tooltip.condition1": "当开始研究后放入绘图台检验时",
-  "item.frostedresearch.rubbing_tool.tooltip.behaviour1": "和_当前研究_进行绑定。",
-  "item.frostedresearch.rubbing_tool.tooltip.condition2": "当装载在机械手上时",
-  "item.frostedresearch.rubbing_tool.tooltip.behaviour2": "收集所对_计算器_内储存的_所有研究点数_，最多五次。",
-  "item.frostedresearch.rubbing_tool.tooltip.condition3": "当收集了一定研究点数后再次检验时",
-  "item.frostedresearch.rubbing_tool.tooltip.behaviour3": "将收集的研究点数作用到_当前研究_上。",
+  "item.frostedresearch.rubbing_tool.tooltip.summary": "旧研究留下的记录簿，现在用不上了。",
 
   "block.minecraft.mud.tooltip.summary": "富含水分的粘稠土壤，常由各类冻土融化形成。",
   "block.minecraft.mud.tooltip.condition1": "当用锄头右击时",

@@ -50,9 +50,7 @@
       "c583350d09044465": "the_winter_rescue:cast_iron_steam_engine_design",
       "bb416da471994df0": "the_winter_rescue:steel_steam_engine_design"
     },
-    "partial_idea": "the_winter_rescue:steam_powerd",
-    "carry_item_rewards": true,
-    "legacy_rewards_only": true
+    "partial_idea": "the_winter_rescue:steam_powerd"
   },
   "stages": [
     {

@@ -21,9 +21,9 @@
 			id: "25F5289EF9A76559"
 			rewards: [{
 				id: "333782242D66E7D6"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			subtitle: "{quest.twr.25F5289EF9A76559.subtitle}"
 			tasks: [{
@@ -42,9 +42,9 @@
 			id: "7AC1F59A495B58AE"
 			rewards: [{
 				id: "4FBC111B9348D4B4"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			subtitle: "{quest.twr.7AC1F59A495B58AE.subtitle}"
 			tasks: [{
@@ -67,9 +67,9 @@
 			id: "7A2CCE64AEE955EC"
 			rewards: [{
 				id: "4A4310A2004D0604"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			subtitle: "{quest.twr.7A2CCE64AEE955EC.subtitle}"
 			tasks: [{
@@ -89,9 +89,9 @@
 			id: "4CC2FB4B9CE2367B"
 			rewards: [{
 				id: "0B2E7C2A49C27D01"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			subtitle: "{quest.twr.4CC2FB4B9CE2367B.subtitle}"
 			tasks: [{
@@ -113,9 +113,9 @@
 			optional: true
 			rewards: [{
 				id: "5EE94D429D8BE889"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			subtitle: "{quest.twr.2B0D00CB09B96703.subtitle}"
 			tasks: [{
@@ -153,9 +153,9 @@
 			optional: true
 			rewards: [{
 				id: "0B75E2520754723F"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			subtitle: "{quest.twr.718403EB34A5B46F.subtitle}"
 			tasks: [{
@@ -183,9 +183,9 @@
 				}
 				{
 					id: "31F20848F7037C26"
-					insight: 1
 					team_reward: true
-					type: "frostedheart:insight"
+					type: "xp"
+					xp: 10
 				}
 			]
 			subtitle: "{quest.twr.443AD02B85632386.subtitle}"
@@ -208,9 +208,9 @@
 			optional: true
 			rewards: [{
 				id: "1DC89C550DBB9F3F"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			subtitle: "{quest.twr.2406D98489C938B8.subtitle}"
 			tasks: [
@@ -316,9 +316,9 @@
 				}
 				{
 					id: "1E9E709EEEFA035C"
-					insight: 1
 					team_reward: true
-					type: "frostedheart:insight"
+					type: "xp"
+					xp: 10
 				}
 			]
 			subtitle: "{quest.twr.42AF456D165CBF75.subtitle}"
@@ -337,9 +337,9 @@
 			optional: true
 			rewards: [{
 				id: "715D9EF6B1DC5915"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			subtitle: "{quest.twr.4DD7D3E4613000E4.subtitle}"
 			tasks: [
@@ -425,9 +425,9 @@
 			optional: true
 			rewards: [{
 				id: "570EE552403B9719"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			subtitle: "{quest.twr.506C01A9BE167F7F.subtitle}"
 			tasks: [
@@ -464,9 +464,9 @@
 			optional: true
 			rewards: [{
 				id: "575A94D67F3E862C"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			subtitle: "{quest.twr.5DD231E4178E830D.subtitle}"
 			tasks: [{
@@ -504,8 +504,8 @@
 			id: "0C45A4139351C201"
 			rewards: [{
 				id: "6DF7EF717F8F3405"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				entity: "stone_age:auroch"
@@ -520,8 +520,8 @@
 			id: "453E50BC6C848AB1"
 			rewards: [{
 				id: "574A238E37691CF0"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				entity: "stone_age:deer"
@@ -536,8 +536,8 @@
 			id: "56E65B29FFD272D9"
 			rewards: [{
 				id: "4D0DA92B39ACBA2A"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				entity: "minecraft:rabbit"
@@ -552,8 +552,8 @@
 			id: "1ACEAD685B448139"
 			rewards: [{
 				id: "5F1819194D4E214C"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				entity: "minecraft:wolf"
@@ -568,8 +568,8 @@
 			id: "7620A5D9B831E291"
 			rewards: [{
 				id: "0C2FA08FCE63209A"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				entity: "minecraft:fox"
@@ -584,8 +584,8 @@
 			id: "7E1F135F40443559"
 			rewards: [{
 				id: "756A1D33D136BFAC"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				entity: "stone_age:fowl"
@@ -600,8 +600,8 @@
 			id: "4F32438E359EE800"
 			rewards: [{
 				id: "75B629D3C37950F9"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				entity: "stone_age:boar"
@@ -616,8 +616,8 @@
 			id: "5C5F6B4708E8864C"
 			rewards: [{
 				id: "4B6850BC00DCECBA"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				entity: "stone_age:mouflon"
@@ -632,8 +632,8 @@
 			id: "577588837C7D6FA1"
 			rewards: [{
 				id: "66A3235E20136157"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				count: 64L
@@ -648,8 +648,8 @@
 			id: "5837FE6D260155FE"
 			rewards: [{
 				id: "6B08878D5453DB42"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				count: 64L
@@ -664,8 +664,8 @@
 			id: "5286FFE083A90F2F"
 			rewards: [{
 				id: "0CDE997E9A5EFCDB"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				count: 64L
@@ -680,8 +680,8 @@
 			id: "40075241BD01F5D9"
 			rewards: [{
 				id: "204323C41736AEBB"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "588CDBC53A31220F"
@@ -701,8 +701,8 @@
 			id: "78FD420326B36323"
 			rewards: [{
 				id: "3C976CD488B1FDD1"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [
 				{
@@ -757,8 +757,8 @@
 			id: "6ED778B50360AD60"
 			rewards: [{
 				id: "293B59821B0C8D52"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				count: 64L
@@ -809,9 +809,9 @@
 			id: "07757983BEAD22E2"
 			rewards: [{
 				id: "794587B0723FEB3D"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				biome: "minecraft:frozen_ocean"
@@ -827,8 +827,8 @@
 			id: "1A02542F58237293"
 			rewards: [{
 				id: "1FE8E20F3FEC6575"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				entity: "minecraft:polar_bear"
@@ -843,8 +843,8 @@
 			id: "037EF7F7CC055E6C"
 			rewards: [{
 				id: "711D314A410392E8"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				count: 64L
@@ -859,8 +859,8 @@
 			id: "732E990BF1DB61DB"
 			rewards: [{
 				id: "5D4BFA48524CB409"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				count: 64L
@@ -886,8 +886,8 @@
 			id: "284891EC01C0F745"
 			rewards: [{
 				id: "13041136830EA7F8"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				entity: "stone_age:boar"
@@ -913,8 +913,8 @@
 			id: "34819442D1A9222E"
 			rewards: [{
 				id: "4E264B37502F5F1B"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				count: 64L
@@ -930,9 +930,9 @@
 			id: "2A4064FDA5B753D6"
 			rewards: [{
 				id: "3C7EFBD18C81B1C1"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				biome: "the_winter_rescue:nature/destroyed_marsh"
@@ -947,8 +947,8 @@
 			id: "4E49A20482D26674"
 			rewards: [{
 				id: "0965E3E9DB274754"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				entity: "minecraft:slime"
@@ -974,8 +974,8 @@
 			id: "774E933793E11550"
 			rewards: [{
 				id: "5FBE36D1F2F101CA"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				entity: "minecraft:creeper"

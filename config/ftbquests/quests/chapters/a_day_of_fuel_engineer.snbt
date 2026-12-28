@@ -46,9 +46,9 @@
 			id: "0CDAFF3E5A013056"
 			rewards: [{
 				id: "4D5EA0527B701685"
-				insight: 3
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 30
 			}]
 			shape: "rsquare"
 			subtitle: "{quest.twr.0CDAFF3E5A013056.subtitle}"
@@ -131,9 +131,9 @@
 			id: "6356C6E09463F6AE"
 			rewards: [{
 				id: "4FE634EFDC066662"
-				insight: 3
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 30
 			}]
 			shape: "rsquare"
 			subtitle: "{quest.twr.6356C6E09463F6AE.subtitle}"
@@ -203,9 +203,9 @@
 			id: "1405F759FF532C22"
 			rewards: [{
 				id: "52B3BD770C902064"
-				insight: 3
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 30
 			}]
 			shape: "rsquare"
 			subtitle: "{quest.twr.1405F759FF532C22.subtitle}"

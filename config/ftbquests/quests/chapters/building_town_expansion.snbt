@@ -104,9 +104,9 @@
 			id: "12E093D6147FF8C9"
 			rewards: [{
 				id: "24C423FC3871B013"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			subtitle: "{quest.twr.12E093D6147FF8C9.subtitle}"
 			tasks: [{
@@ -149,9 +149,9 @@
 			id: "0560EAC2DD2033D7"
 			rewards: [{
 				id: "55FA72073484880E"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			subtitle: "{quest.twr.0560EAC2DD2033D7.subtitle}"
 			tasks: [{
@@ -202,9 +202,9 @@
 			id: "0CF09A0965515E7C"
 			rewards: [{
 				id: "79A347A4DFBE30EF"
-				insight: 2
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 20
 			}]
 			size: 1.5d
 			subtitle: "{quest.twr.0CF09A0965515E7C.subtitle}"
@@ -397,9 +397,9 @@
 			id: "3CA3A652FC6C7F7C"
 			rewards: [{
 				id: "5048E7C3E114B07A"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			subtitle: "{quest.twr.3CA3A652FC6C7F7C.subtitle}"
 			tasks: [
@@ -429,9 +429,9 @@
 			id: "33E3884BF30AFDE8"
 			rewards: [{
 				id: "1C34A852633C4D33"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			subtitle: "{quest.twr.33E3884BF30AFDE8.subtitle}"
 			tasks: [{
@@ -456,9 +456,9 @@
 			id: "0A55133AA211A00F"
 			rewards: [{
 				id: "4804F900F927802B"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			subtitle: "{quest.twr.0A55133AA211A00F.subtitle}"
 			tasks: [{
@@ -483,9 +483,9 @@
 			id: "7A9360A7ECD79588"
 			rewards: [{
 				id: "6FB6B3A4F2C42B0B"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			subtitle: "{quest.twr.7A9360A7ECD79588.subtitle}"
 			tasks: [{
@@ -508,9 +508,9 @@
 			optional: true
 			rewards: [{
 				id: "4A844ED20C2129BF"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			subtitle: "{quest.twr.1F89323A20A37C96.subtitle}"
 			tasks: [{
@@ -537,9 +537,9 @@
 			optional: true
 			rewards: [{
 				id: "426A7B3CA2594052"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			subtitle: "{quest.twr.5AF54F1132E983FE.subtitle}"
 			tasks: [
@@ -631,9 +631,9 @@
 			rewards: [
 				{
 					id: "64D16DE4088FA6A9"
-					insight: 3
 					team_reward: true
-					type: "frostedheart:insight"
+					type: "xp"
+					xp: 30
 				}
 				{
 					id: "7B0D2D730C0CED02"

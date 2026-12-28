@@ -16,8 +16,8 @@
 		id: "044702209DC29EC5"
 		linked_quest: "3BBB2213C574F333"
 		shape: "gear"
-		x: -8.5d
-		y: -0.5d
+		x: -4.0d
+		y: 2.0d
 	}]
 	quests: [
 		{
@@ -25,19 +25,12 @@
 			description: [
 				"{quest.twr.391E30AD9CB7147F.description.1}"
 				"{quest.twr.391E30AD9CB7147F.description.2}"
-				"{quest.twr.391E30AD9CB7147F.description.3}"
-				"{quest.twr.391E30AD9CB7147F.description.4}"
-				"{quest.twr.391E30AD9CB7147F.description.5}"
-				"{quest.twr.391E30AD9CB7147F.description.6}"
-				"{quest.twr.391E30AD9CB7147F.description.7}"
-				"{quest.twr.391E30AD9CB7147F.description.8}"
-				"{image:twr_quests:textures/quest/draw_desk.png width:387 height:198 align:1 fit:true}"
 			]
 			hide_until_deps_visible: false
 			icon: "frostedresearch:drawing_desk"
 			id: "391E30AD9CB7147F"
 			shape: "gear"
-			size: 1.2d
+			size: 1.5d
 			subtitle: "{quest.twr.391E30AD9CB7147F.subtitle}"
 			tasks: [{
 				id: "2D456863275FBF11"
@@ -45,44 +38,94 @@
 				type: "checkmark"
 			}]
 			title: "{quest.twr.391E30AD9CB7147F.title}"
-			x: -10.5d
-			y: -0.6d
+			x: -10.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["391E30AD9CB7147F"]
 			description: [
+				"{quest.twr.507C594CBE4EDD30.description.1}"
+				"{quest.twr.507C594CBE4EDD30.description.2}"
+				"{quest.twr.507C594CBE4EDD30.description.3}"
+			]
+			hide_until_deps_visible: false
+			icon: "frostedresearch:magnifying_glass"
+			id: "507C594CBE4EDD30"
+			shape: "gear"
+			subtitle: "{quest.twr.507C594CBE4EDD30.subtitle}"
+			tasks: [{
+				id: "6BFB50E612FEEFA8"
+				item: "frostedresearch:magnifying_glass"
+				type: "item"
+			}]
+			title: "{quest.twr.507C594CBE4EDD30.title}"
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["507C594CBE4EDD30"]
+			description: [
+				"{quest.twr.56B3257EE1F12A5B.description.1}"
+				"{quest.twr.56B3257EE1F12A5B.description.2}"
+			]
+			hide_until_deps_visible: false
+			icon: "minecraft:lantern"
+			id: "56B3257EE1F12A5B"
+			shape: "gear"
+			subtitle: "{quest.twr.56B3257EE1F12A5B.subtitle}"
+			tasks: [{
+				id: "6969EBC707C9BA65"
+				type: "checkmark"
+			}]
+			title: "{quest.twr.56B3257EE1F12A5B.title}"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["56B3257EE1F12A5B"]
+			description: [
 				"{quest.twr.1DE66DB6DF406019.description.1}"
 				"{quest.twr.1DE66DB6DF406019.description.2}"
 				"{quest.twr.1DE66DB6DF406019.description.3}"
-				"{quest.twr.1DE66DB6DF406019.description.4}"
-				"{quest.twr.1DE66DB6DF406019.description.5}"
-				"{image:twr_quests:textures/quest/draw_desk.png width:387 height:198 align:1 fit:true}"
 			]
 			hide_until_deps_visible: false
-			icon: "storagedrawers:drawer_key"
+			icon: "minecraft:string"
 			id: "1DE66DB6DF406019"
-			shape: "gear"
 			subtitle: "{quest.twr.1DE66DB6DF406019.subtitle}"
 			tasks: [{
 				id: "2EBA1153448C9CF0"
 				title: "{quest.twr.1DE66DB6DF406019.2EBA1153448C9CF0.title}"
 				type: "checkmark"
 			}]
-			x: -8.5d
+			x: -6.0d
 			y: -2.0d
 		}
 		{
-			dependencies: ["1DE66DB6DF406019"]
+			dependencies: ["56B3257EE1F12A5B"]
+			description: [
+				"{quest.twr.7F486B43F356A348.description.1}"
+				"{quest.twr.7F486B43F356A348.description.2}"
+				"{quest.twr.7F486B43F356A348.description.3}"
+			]
+			hide_until_deps_visible: false
+			icon: "supplementaries:globe_sepia"
+			id: "7F486B43F356A348"
+			shape: "hexagon"
+			subtitle: "{quest.twr.7F486B43F356A348.subtitle}"
+			tasks: [{
+				id: "5A41DB2E76C56FB9"
+				title: "{quest.twr.7F486B43F356A348.5A41DB2E76C56FB9.title}"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["56B3257EE1F12A5B"]
 			description: [
 				"{quest.twr.1938FC4AAD99137E.description.1}"
 				"{quest.twr.1938FC4AAD99137E.description.2}"
 				"{quest.twr.1938FC4AAD99137E.description.3}"
-				"{quest.twr.1938FC4AAD99137E.description.4}"
-				"{quest.twr.1938FC4AAD99137E.description.5}"
-				"{quest.twr.1938FC4AAD99137E.description.6}"
-				"{image:twr_quests:textures/quest/draw_desk.png width:387 height:198 align:1 fit:true}"
-				"{quest.twr.1938FC4AAD99137E.description.8}"
-				"{quest.twr.1938FC4AAD99137E.description.9}"
 			]
 			hide_until_deps_visible: false
 			icon: "minecraft:paper"
@@ -91,213 +134,19 @@
 			subtitle: "{quest.twr.1938FC4AAD99137E.subtitle}"
 			tasks: [{
 				id: "0A0A4C059B9D1326"
-				title: "{quest.twr.1938FC4AAD99137E.0A0A4C059B9D1326.title}"
 				type: "checkmark"
 			}]
 			title: "{quest.twr.1938FC4AAD99137E.title}"
-			x: -6.5d
-			y: -2.0d
+			x: -4.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["3BBB2213C574F333"]
-			description: ["{quest.twr.1B1E71042B20A174.description.1}"]
-			hide_until_deps_visible: false
-			icon: {
-				Count: 1
-				id: "frostedresearch:quill_and_ink"
-				tag: {
-					Damage: 0
-				}
-			}
-			id: "1B1E71042B20A174"
-			shape: "gear"
-			subtitle: "{quest.twr.1B1E71042B20A174.subtitle}"
-			tasks: [
-				{
-					id: "4CAE6A7D06E0828A"
-					item: {
-						Count: 1
-						id: "frostedresearch:quill_and_ink"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "13C03F4F281E5D5B"
-					item: "minecraft:paper"
-					type: "item"
-				}
-			]
-			x: -6.5d
-			y: -0.5d
-		}
-		{
-			dependencies: ["391E30AD9CB7147F"]
-			description: [
-				"{quest.twr.37726761B26CE51C.description.1}"
-				"{quest.twr.37726761B26CE51C.description.2}"
-				"{quest.twr.37726761B26CE51C.description.3}"
-				"{quest.twr.37726761B26CE51C.description.4}"
-				"{quest.twr.37726761B26CE51C.description.5}"
-			]
-			hide_until_deps_visible: false
-			id: "37726761B26CE51C"
-			shape: "gear"
-			subtitle: "{quest.twr.37726761B26CE51C.subtitle}"
-			tasks: [{
-				id: "67AE103E9E6F8142"
-				title: "{quest.twr.37726761B26CE51C.67AE103E9E6F8142.title}"
-				type: "checkmark"
-			}]
-			x: -8.5d
-			y: 1.0d
-		}
-		{
-			dependencies: [
-				"37726761B26CE51C"
-				"32A497C69C641D2B"
-				"1F94471C5310ECFA"
-			]
-			description: [
-				"{quest.twr.2148082183BBDF76.description.1}"
-				"{quest.twr.2148082183BBDF76.description.2}"
-				"{quest.twr.2148082183BBDF76.description.3}"
-			]
-			hide_until_deps_visible: false
-			icon: "frostedresearch:mechanical_calculator"
-			id: "2148082183BBDF76"
-			shape: "gear"
-			subtitle: "{quest.twr.2148082183BBDF76.subtitle}"
-			tasks: [
-				{
-					id: "5E1553441402B573"
-					type: "checkmark"
-				}
-				{
-					id: "5D187FDAD6ED625E"
-					item: "frostedresearch:mechanical_calculator"
-					type: "item"
-				}
-			]
-			title: "{quest.twr.2148082183BBDF76.title}"
-			x: -6.5d
-			y: 1.0d
-		}
-		{
-			dependencies: ["7F486B43F356A348"]
-			description: [
-				"{quest.twr.690B75C64EB9A7C1.description.1}"
-				"{quest.twr.690B75C64EB9A7C1.description.2}"
-				"{quest.twr.690B75C64EB9A7C1.description.3}"
-				"{quest.twr.690B75C64EB9A7C1.description.4}"
-			]
-			hide_until_deps_visible: false
-			icon: "minecraft:compass"
-			id: "690B75C64EB9A7C1"
-			subtitle: "{quest.twr.690B75C64EB9A7C1.subtitle}"
-			tasks: [{
-				id: "21383D39C08AA7AC"
-				type: "checkmark"
-			}]
-			title: "{quest.twr.690B75C64EB9A7C1.title}"
-			x: -4.5d
-			y: -4.0d
-		}
-		{
-			dependencies: ["7F486B43F356A348"]
-			description: ["{quest.twr.6496F756C2514C7A.description.1}"]
-			hide_until_deps_visible: false
-			icon: "kubejs:damaged_gpu"
-			id: "6496F756C2514C7A"
-			optional: true
-			rewards: [{
-				id: "3871AF6D3C55EE76"
-				item: "kubejs:burnt_circuit_board"
-				type: "item"
-			}]
-			subtitle: "{quest.twr.6496F756C2514C7A.subtitle}"
-			tasks: [{
-				id: "6CC4B72975823D53"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "frostedheart:electronic_junk"
-					}
-				}
-				title: "{quest.twr.6496F756C2514C7A.6CC4B72975823D53.title}"
-				type: "item"
-			}]
-			title: "{quest.twr.6496F756C2514C7A.title}"
-			x: -8.5d
-			y: -4.0d
-		}
-		{
-			dependencies: ["2148082183BBDF76"]
-			description: [
-				"{quest.twr.37B4F2A2F05B5332.description.1}"
-				"{quest.twr.37B4F2A2F05B5332.description.2}"
-				"{quest.twr.37B4F2A2F05B5332.description.3}"
-				"{quest.twr.37B4F2A2F05B5332.description.4}"
-				"{quest.twr.37B4F2A2F05B5332.description.5}"
-			]
-			icon: "frostedresearch:mechanical_calculator"
-			id: "37B4F2A2F05B5332"
-			subtitle: "{quest.twr.37B4F2A2F05B5332.subtitle}"
-			tasks: [{
-				id: "5A776C2750943747"
-				type: "checkmark"
-			}]
-			title: "{quest.twr.37B4F2A2F05B5332.title}"
-			x: -5.5d
-			y: 3.0d
-		}
-		{
-			dependencies: ["2148082183BBDF76"]
-			description: [
-				"{quest.twr.5D7B5ABC70D38636.description.1}"
-				"{quest.twr.5D7B5ABC70D38636.description.2}"
-				"{quest.twr.5D7B5ABC70D38636.description.3}"
-				"{quest.twr.5D7B5ABC70D38636.description.4}"
-				"{quest.twr.5D7B5ABC70D38636.description.5}"
-				"{quest.twr.5D7B5ABC70D38636.description.6}"
-			]
-			icon: {
-				Count: 1
-				id: "frostedresearch:rubbing_tool"
-				tag: {
-					Damage: 0
-				}
-			}
-			id: "5D7B5ABC70D38636"
-			optional: true
-			subtitle: "{quest.twr.5D7B5ABC70D38636.subtitle}"
-			tasks: [{
-				id: "0CE7434E21F44E0A"
-				item: {
-					Count: 1
-					id: "frostedresearch:rubbing_tool"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: -7.5d
-			y: 3.0d
-		}
-		{
-			dependencies: ["1938FC4AAD99137E"]
+			dependencies: ["1938FC4AAD99137E" "3BBB2213C574F333"]
 			description: [
 				"{quest.twr.1340B00283A4D085.description.1}"
 				"{quest.twr.1340B00283A4D085.description.2}"
-				"{quest.twr.1340B00283A4D085.description.3}"
-				"{quest.twr.1340B00283A4D085.description.4}"
-				"{quest.twr.1340B00283A4D085.description.5}"
-				"{image:twr_quests:textures/quest/draw_desk.png width:387 height:198 align:1 fit:true}"
 			]
+			hide_until_deps_visible: false
 			icon: {
 				Count: 1
 				id: "tetra:scroll_rolled"
@@ -322,8 +171,8 @@
 			id: "1340B00283A4D085"
 			rewards: [{
 				id: "6524A84FAF2AF415"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			shape: "gear"
 			subtitle: "{quest.twr.1340B00283A4D085.subtitle}"
@@ -332,8 +181,8 @@
 				title: "{quest.twr.1340B00283A4D085.3680291ED52D3A59.title}"
 				type: "checkmark"
 			}]
-			x: -4.5d
-			y: -2.0d
+			x: -2.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["1340B00283A4D085"]
@@ -343,12 +192,9 @@
 				"{quest.twr.4D3FCF56475C0CD7.description.3}"
 				"{quest.twr.4D3FCF56475C0CD7.description.4}"
 				"{quest.twr.4D3FCF56475C0CD7.description.5}"
-				"{quest.twr.4D3FCF56475C0CD7.description.6}"
-				"{quest.twr.4D3FCF56475C0CD7.description.7}"
-				"{quest.twr.4D3FCF56475C0CD7.description.8}"
-				"{quest.twr.4D3FCF56475C0CD7.description.9}"
 				"{image:twr_quests:textures/quest/research_game.png width:243 height:170 align:1 fit:true}"
 			]
+			hide_until_deps_visible: false
 			icon: "supplementaries:sign_post_spruce"
 			id: "4D3FCF56475C0CD7"
 			subtitle: "{quest.twr.4D3FCF56475C0CD7.subtitle}"
@@ -357,32 +203,212 @@
 				title: "{quest.twr.4D3FCF56475C0CD7.74EA581650245E6D.title}"
 				type: "checkmark"
 			}]
-			x: -2.5d
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1340B00283A4D085"]
+			description: ["{quest.twr.1B1E71042B20A174.description.1}"]
+			hide_until_deps_visible: false
+			icon: {
+				Count: 1
+				id: "frostedresearch:quill_and_ink"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1B1E71042B20A174"
+			subtitle: "{quest.twr.1B1E71042B20A174.subtitle}"
+			tasks: [
+				{
+					id: "4CAE6A7D06E0828A"
+					item: {
+						Count: 1
+						id: "frostedresearch:quill_and_ink"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "13C03F4F281E5D5B"
+					item: "minecraft:paper"
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1938FC4AAD99137E"]
+			description: [
+				"{quest.twr.5E2A94C17B3D08F6.description.1}"
+				"{quest.twr.5E2A94C17B3D08F6.description.2}"
+				"{quest.twr.5E2A94C17B3D08F6.description.3}"
+			]
+			hide_until_deps_visible: false
+			icon: "frostedresearch:experiment_table"
+			id: "5E2A94C17B3D08F6"
+			shape: "gear"
+			subtitle: "{quest.twr.5E2A94C17B3D08F6.subtitle}"
+			tasks: [
+				{
+					id: "61F3B7D20C9A5E84"
+					item: "frostedresearch:experiment_table"
+					type: "item"
+				}
+				{
+					id: "18D5A60E7F42C39B"
+					item: "frostedresearch:experiment_bench"
+					type: "item"
+				}
+			]
+			title: "{quest.twr.5E2A94C17B3D08F6.title}"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5E2A94C17B3D08F6"]
+			description: [
+				"{quest.twr.27C6F0B8D94E1A53.description.1}"
+				"{quest.twr.27C6F0B8D94E1A53.description.2}"
+			]
+			hide_until_deps_visible: false
+			icon: "frostedresearch:experiment_notebook"
+			id: "27C6F0B8D94E1A53"
+			subtitle: "{quest.twr.27C6F0B8D94E1A53.subtitle}"
+			tasks: [{
+				id: "7A90C4E1B85D362F"
+				item: "frostedresearch:experiment_notebook"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5E2A94C17B3D08F6"]
+			description: [
+				"{quest.twr.37B4F2A2F05B5332.description.1}"
+				"{quest.twr.37B4F2A2F05B5332.description.2}"
+			]
+			hide_until_deps_visible: false
+			icon: "frostedresearch:experiment_bench"
+			id: "37B4F2A2F05B5332"
+			subtitle: "{quest.twr.37B4F2A2F05B5332.subtitle}"
+			tasks: [{
+				id: "5A776C2750943747"
+				type: "checkmark"
+			}]
+			title: "{quest.twr.37B4F2A2F05B5332.title}"
+			x: 0.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["1938FC4AAD99137E"]
 			description: [
-				"{quest.twr.7F486B43F356A348.description.1}"
-				"{quest.twr.7F486B43F356A348.description.2}"
-				"{quest.twr.7F486B43F356A348.description.3}"
-				"{quest.twr.7F486B43F356A348.description.4}"
-				"{quest.twr.7F486B43F356A348.description.5}"
-				"{quest.twr.7F486B43F356A348.description.6}"
-				"{quest.twr.7F486B43F356A348.description.7}"
-				"{quest.twr.7F486B43F356A348.description.8}"
-				"{quest.twr.7F486B43F356A348.description.9}"
+				"{quest.twr.37726761B26CE51C.description.1}"
+				"{quest.twr.37726761B26CE51C.description.2}"
 			]
-			icon: "supplementaries:globe_sepia"
-			id: "7F486B43F356A348"
-			shape: "hexagon"
+			hide_until_deps_visible: false
+			icon: "minecraft:clock"
+			id: "37726761B26CE51C"
+			subtitle: "{quest.twr.37726761B26CE51C.subtitle}"
 			tasks: [{
-				id: "5A41DB2E76C56FB9"
-				title: "{quest.twr.7F486B43F356A348.5A41DB2E76C56FB9.title}"
+				id: "67AE103E9E6F8142"
+				title: "{quest.twr.37726761B26CE51C.67AE103E9E6F8142.title}"
 				type: "checkmark"
 			}]
-			x: -6.5d
-			y: -4.0d
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["37726761B26CE51C"]
+			description: [
+				"{quest.twr.2148082183BBDF76.description.1}"
+				"{quest.twr.2148082183BBDF76.description.2}"
+			]
+			hide_until_deps_visible: false
+			icon: "frostedheart:research_institute"
+			id: "2148082183BBDF76"
+			subtitle: "{quest.twr.2148082183BBDF76.subtitle}"
+			tasks: [{
+				id: "5D187FDAD6ED625E"
+				item: "frostedheart:research_institute"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["391E30AD9CB7147F"]
+			description: [
+				"{quest.twr.690B75C64EB9A7C1.description.1}"
+				"{quest.twr.690B75C64EB9A7C1.description.2}"
+			]
+			hide_until_deps_visible: false
+			icon: "minecraft:compass"
+			id: "690B75C64EB9A7C1"
+			subtitle: "{quest.twr.690B75C64EB9A7C1.subtitle}"
+			tasks: [{
+				id: "21383D39C08AA7AC"
+				type: "checkmark"
+			}]
+			title: "{quest.twr.690B75C64EB9A7C1.title}"
+			x: -10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["391E30AD9CB7147F"]
+			description: [
+				"{quest.twr.5D7B5ABC70D38636.description.1}"
+				"{quest.twr.5D7B5ABC70D38636.description.2}"
+			]
+			hide_until_deps_visible: false
+			icon: "frostedresearch:research_note"
+			id: "5D7B5ABC70D38636"
+			optional: true
+			subtitle: "{quest.twr.5D7B5ABC70D38636.subtitle}"
+			tasks: [{
+				id: "0CE7434E21F44E0A"
+				item: "frostedresearch:research_note"
+				type: "item"
+			}]
+			title: "{quest.twr.5D7B5ABC70D38636.title}"
+			x: -10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["507C594CBE4EDD30"]
+			description: [
+				"{quest.twr.6496F756C2514C7A.description.1}"
+				"{quest.twr.6496F756C2514C7A.description.2}"
+			]
+			hide_until_deps_visible: false
+			icon: "kubejs:damaged_gpu"
+			id: "6496F756C2514C7A"
+			optional: true
+			rewards: [{
+				id: "3871AF6D3C55EE76"
+				item: "kubejs:burnt_circuit_board"
+				type: "item"
+			}]
+			subtitle: "{quest.twr.6496F756C2514C7A.subtitle}"
+			tasks: [{
+				id: "6CC4B72975823D53"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "frostedheart:electronic_junk"
+					}
+				}
+				title: "{quest.twr.6496F756C2514C7A.6CC4B72975823D53.title}"
+				type: "item"
+			}]
+			title: "{quest.twr.6496F756C2514C7A.title}"
+			x: -8.0d
+			y: -2.0d
 		}
 	]
 	subtitle: ["{chapter.twr.0A016090E53DFA3B.subtitle.0}"]

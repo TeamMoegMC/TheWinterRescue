@@ -18,9 +18,9 @@
 			id: "58037578505CB417"
 			rewards: [{
 				id: "780DCB8AEDA8E00D"
-				insight: 10
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 100
 			}]
 			subtitle: "{quest.twr.58037578505CB417.subtitle}"
 			tasks: [{
@@ -40,9 +40,9 @@
 			id: "2246C8C7B6F953D7"
 			rewards: [{
 				id: "77CD7346CBC3833E"
-				insight: 15
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 150
 			}]
 			tasks: [{
 				biome: "the_winter_rescue:underwater_volcano"
@@ -57,8 +57,8 @@
 			id: "2B7F0BC152947862"
 			rewards: [{
 				id: "06EB6D8646139544"
-				insight: 5
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 50
 			}]
 			tasks: [{
 				biome: "minecraft:deep_frozen_ocean"
@@ -77,8 +77,8 @@
 			invisible: true
 			rewards: [{
 				id: "4261C5468D42F343"
-				insight: 20
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 200
 			}]
 			tasks: [{
 				biome: "the_winter_rescue:active_volcano"
@@ -110,9 +110,9 @@
 				}
 				{
 					id: "68EECC09C8BC518C"
-					insight: 1
 					team_reward: true
-					type: "frostedheart:insight"
+					type: "xp"
+					xp: 10
 				}
 			]
 			subtitle: "{quest.twr.47F9EC8C18040D6D.subtitle}"
@@ -135,8 +135,8 @@
 			id: "213C44450AF53A99"
 			rewards: [{
 				id: "5F3B298217F48CF7"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "42563E5DC0CD2F66"
@@ -157,8 +157,8 @@
 			id: "08D1466D734CE39C"
 			rewards: [{
 				id: "2B88934DB19F7E34"
-				insight: 2
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 20
 			}]
 			tasks: [
 				{
@@ -181,8 +181,8 @@
 			id: "4B9BC93A26B647BF"
 			rewards: [{
 				id: "2F13D80BB20CE077"
-				insight: 1
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			tasks: [{
 				id: "46CD1C4DD493D53F"

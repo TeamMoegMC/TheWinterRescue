@@ -33,9 +33,7 @@
     "effects": {
       "eeab036539724864": "the_winter_rescue:refugee_language"
     },
-    "partial_idea": "the_winter_rescue:refugee_language",
-    "carry_item_rewards": true,
-    "legacy_rewards_only": true
+    "partial_idea": "the_winter_rescue:refugee_language"
   },
   "stages": [
     {

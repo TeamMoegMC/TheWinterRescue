@@ -34,40 +34,40 @@
   "item.frostedheart.ice_skates.tooltip.behaviour1": "Increases _movement speed_.",
 
   "item.kubejs.damaged_gpu.tooltip.summary": "A _damaged GPU_ used to mine cryptocurrency.",
-  "item.kubejs.damaged_gpu.tooltip.condition1": "When Used In Drawing Desk",
-  "item.kubejs.damaged_gpu.tooltip.behaviour1": "Grants Significant _Insight_.",
+  "item.kubejs.damaged_gpu.tooltip.condition1": "When Taken Apart On The Copy Desk",
+  "item.kubejs.damaged_gpu.tooltip.behaviour1": "Gives _Plenty Of Experience_, and perhaps a stray _Reflection_.",
 
   "item.frostedheart.energy_core.tooltip.summary": "A core that glows.",
   "item.frostedheart.energy_core.tooltip.condition1": "When Used In Research",
   "item.frostedheart.energy_core.tooltip.behaviour1": "Grants the knowledge for building a _Generator_.",
 
   "item.kubejs.damaged_electric_motor.tooltip.summary": "A damaged electric motor of a little robot.",
-  "item.kubejs.damaged_electric_motor.tooltip.condition1": "When Inspected In Drawing Desk",
-  "item.kubejs.damaged_electric_motor.tooltip.behaviour1": "Grants _Insight_.",
+  "item.kubejs.damaged_electric_motor.tooltip.condition1": "When Taken Apart On The Copy Desk",
+  "item.kubejs.damaged_electric_motor.tooltip.behaviour1": "Gives _Experience_, and perhaps a stray _Reflection_.",
 
   "item.kubejs.damaged_circuit_board.tooltip.summary": "A damaged circuit board.",
-  "item.kubejs.damaged_circuit_board.tooltip.condition1": "When Inspected In Drawing Desk",
-  "item.kubejs.damaged_circuit_board.tooltip.behaviour1": "Grants _Insight_.",
+  "item.kubejs.damaged_circuit_board.tooltip.condition1": "When Taken Apart On The Copy Desk",
+  "item.kubejs.damaged_circuit_board.tooltip.behaviour1": "Gives _Experience_, and perhaps a stray _Reflection_.",
 
   "item.kubejs.burnt_circuit_board.tooltip.summary": "A burned circuit board once belonging to a blasting machinery.",
-  "item.kubejs.burnt_circuit_board.tooltip.condition1": "When Inspected In Drawing Desk",
-  "item.kubejs.burnt_circuit_board.tooltip.behaviour1": "Grants _Insight_.",
+  "item.kubejs.burnt_circuit_board.tooltip.condition1": "When Taken Apart On The Copy Desk",
+  "item.kubejs.burnt_circuit_board.tooltip.behaviour1": "Gives _Experience_, and perhaps a stray _Reflection_.",
 
   "item.kubejs.damaged_camera.tooltip.summary": "A damaged camera of a science journalist.",
-  "item.kubejs.damaged_camera.tooltip.condition1": "When Inspected In Drawing Desk",
-  "item.kubejs.damaged_camera.tooltip.behaviour1": "Grants _Insight_.",
+  "item.kubejs.damaged_camera.tooltip.condition1": "When Taken Apart On The Copy Desk",
+  "item.kubejs.damaged_camera.tooltip.behaviour1": "Gives _Experience_, and perhaps a stray _Reflection_.",
 
   "item.kubejs.broken_robot_1.tooltip.summary": "A line of small characters is carved at the place where it was discovered: \"What is my purpose?\"",
-  "item.kubejs.broken_robot_1.tooltip.condition1": "When Inspected In Drawing Desk",
-  "item.kubejs.broken_robot_1.tooltip.behaviour1": "Grants Significant _Insight_.",
+  "item.kubejs.broken_robot_1.tooltip.condition1": "When Taken Apart On The Copy Desk",
+  "item.kubejs.broken_robot_1.tooltip.behaviour1": "Gives _Plenty Of Experience_, and perhaps a stray _Reflection_.",
 
   "item.kubejs.broken_robot_2.tooltip.summary": "A broken robot.",
-  "item.kubejs.broken_robot_2.tooltip.condition1": "When Inspected In Drawing Desk",
-  "item.kubejs.broken_robot_2.tooltip.behaviour1": "Grants Significant _Insight_.",
+  "item.kubejs.broken_robot_2.tooltip.condition1": "When Taken Apart On The Copy Desk",
+  "item.kubejs.broken_robot_2.tooltip.behaviour1": "Gives _Plenty Of Experience_, and perhaps a stray _Reflection_.",
 
   "item.frostedresearch.intelligence.tooltip.summary": "A collection of scattered records from various places, containing unpublished experimental data, local rumors, and unverified technical drafts. It may be incomplete, but it’s enough to spark new ideas.",
-  "item.frostedresearch.intelligence.tooltip.condition1": "When Inspected In Drawing Desk",
-  "item.frostedresearch.intelligence.tooltip.behaviour1": "Grants Significant _Insight_.",
+  "item.frostedresearch.intelligence.tooltip.condition1": "When Opened On The Copy Desk",
+  "item.frostedresearch.intelligence.tooltip.behaviour1": "Gives _Plenty Of Experience_, and perhaps a stray _Reflection_.",
 
   "item.frostedheart.copper_pro_pick.tooltip.summary": "A specialized tool used for geological exploration and mineral discovery.",
   "item.frostedheart.copper_pro_pick.tooltip.condition1": "Right-click On the Ground While Holding It With Your Main Hand.",
@@ -163,21 +163,19 @@
   "item.frostedheart.straw_briquette_red_mushroom.tooltip.condition2": "When Holding With Knife On Other Hand",
   "item.frostedheart.straw_briquette_red_mushroom.tooltip.behaviour2": "Hold R-Click to harvest mushroom.",
 
-  "item.frostedresearch.quill_and_ink.tooltip.summary": "A crude pen, but suffices to write _Advanced Research Papers_.",
+  "item.frostedresearch.quill_and_ink.tooltip.summary": "A crude pen, but fine enough for the _Hard Sums_.",
 
-  "item.frostedresearch.charcoal.tooltip.summary": "A piece of carbon to scratch _Simple Research Papers_.",
+  "item.frostedresearch.charcoal.tooltip.summary": "A stick of charcoal. With a slab of stone it does for all the _Easy Sums_.",
 
   "block.frostedresearch.drawing_desk.tooltip.summary": "A comfortable wooden desk suitable for writing, drawing, or even taking a nap on.",
   "block.frostedresearch.drawing_desk.tooltip.condition1": "When right-clicked with warm hands",
   "block.frostedresearch.drawing_desk.tooltip.behaviour1": "Opens the _Scientific Research_ interface.",
 
-  "block.frostedresearch.mechanical_calculator.tooltip.summary": "An elegant _Computer_ powered by rotational power.",
-  "block.frostedresearch.mechanical_calculator.tooltip.condition1": "When Connected With 64 RPM Rotational Power",
-  "block.frostedresearch.mechanical_calculator.tooltip.behaviour1": "Generates _Research Points_.",
-  "block.frostedresearch.mechanical_calculator.tooltip.condition2": "When R-Clicked While Working",
-  "block.frostedresearch.mechanical_calculator.tooltip.behaviour2": "Collects _Research Points_ for _Current Research_.",
-  "block.frostedresearch.mechanical_calculator.tooltip.condition3": "When Inspected With Goggles",
-  "block.frostedresearch.mechanical_calculator.tooltip.behaviour3": "Shows _Working Status_ and _Stored Research Points_.",
+  "block.frostedresearch.mechanical_calculator.tooltip.summary": "An elegant _Computer_ powered by rotation. Studies are worked out by hand these days, so it has nothing to do for now.",
+  "block.frostedresearch.mechanical_calculator.tooltip.condition1": "When Turned At Up To 64 RPM",
+  "block.frostedresearch.mechanical_calculator.tooltip.behaviour1": "_Counts To A Hundred_, clacking all the way, then rests.",
+  "block.frostedresearch.mechanical_calculator.tooltip.condition2": "When R-Clicked Once Full",
+  "block.frostedresearch.mechanical_calculator.tooltip.behaviour2": "_Clears The Count_ and starts over.",
 
   "block.frostedheart.steam_core.tooltip.summary": "A small steam engine that uses high-pressure steam to provide mechanical stress.",
   "block.frostedheart.steam_core.tooltip.condition1": "When Connected to High Pressure Steam",
@@ -215,13 +213,7 @@
   "block.minecraft.campfire.tooltip.condition2": "When ignited.",
   "block.minecraft.campfire.tooltip.behaviour2": "Maintains a gentle flame for cooking and resting.",
 
-  "item.frostedresearch.rubbing_tool.tooltip.summary": "A Rubbing Tool for auto-collecting Research Points.",
-  "item.frostedresearch.rubbing_tool.tooltip.condition1": "When Inspected in Drawing Desk after Research started",
-  "item.frostedresearch.rubbing_tool.tooltip.behaviour1": "Binds with _Current Research_",
-  "item.frostedresearch.rubbing_tool.tooltip.condition2": "When Installed on Mechanical Arm",
-  "item.frostedresearch.rubbing_tool.tooltip.behaviour2": "Collects _All Research Points_ stored in the facing _Calculator_.",
-  "item.frostedresearch.rubbing_tool.tooltip.condition3": "When Collected Enough Research Points and Inspected Again",
-  "item.frostedresearch.rubbing_tool.tooltip.behaviour3": "Applies the collected Research Points to Current Research.",
+  "item.frostedresearch.rubbing_tool.tooltip.summary": "A record book from the old way of doing research. It has no use any more.",
 
   "block.minecraft.mud.tooltip.summary": "Sticky dirt with abundance of water, often formed from melting various dirt permafrost.",
   "block.minecraft.mud.tooltip.condition1": "When Tilled With Hoe",

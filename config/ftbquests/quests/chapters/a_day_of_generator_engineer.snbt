@@ -32,9 +32,9 @@
 				}
 				{
 					id: "41827AFC0F571BC0"
-					insight: 5
 					team_reward: true
-					type: "frostedheart:insight"
+					type: "xp"
+					xp: 50
 				}
 				{
 					auto: "enabled"
@@ -98,9 +98,9 @@
 				}
 				{
 					id: "07D417C93C3D00CC"
-					insight: 5
 					team_reward: true
-					type: "frostedheart:insight"
+					type: "xp"
+					xp: 50
 				}
 			]
 			shape: "gear"
@@ -156,9 +156,9 @@
 			id: "4BBE69E2E2A4276F"
 			rewards: [{
 				id: "63A4C8DC356C0F1A"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			shape: "gear"
 			size: 1.5d
@@ -189,9 +189,9 @@
 			id: "58912971B356779C"
 			rewards: [{
 				id: "62B8271359C3FDE1"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			size: 1.5d
 			subtitle: "{quest.twr.58912971B356779C.subtitle}"
@@ -215,9 +215,9 @@
 			id: "2E54EBA4E016412C"
 			rewards: [{
 				id: "7331498AED067AE9"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			size: 1.5d
 			subtitle: "{quest.twr.2E54EBA4E016412C.subtitle}"
@@ -241,9 +241,9 @@
 			id: "3EF706F5A31CDDD6"
 			rewards: [{
 				id: "695309ADA29BE041"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			size: 1.5d
 			subtitle: "{quest.twr.3EF706F5A31CDDD6.subtitle}"
@@ -427,9 +427,9 @@
 				}
 				{
 					id: "774901744483705F"
-					insight: 1
 					team_reward: true
-					type: "frostedheart:insight"
+					type: "xp"
+					xp: 10
 				}
 			]
 			size: 1.5d
@@ -480,9 +480,9 @@
 			id: "047F11A29F16A270"
 			rewards: [{
 				id: "532E02BFFF370581"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			size: 1.5d
 			subtitle: "{quest.twr.047F11A29F16A270.subtitle}"
@@ -500,9 +500,9 @@
 			id: "0BDD1D411E09DB4A"
 			rewards: [{
 				id: "51D5B14D0A10D8B7"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			size: 1.5d
 			subtitle: "{quest.twr.0BDD1D411E09DB4A.subtitle}"
@@ -544,9 +544,9 @@
 			id: "39E837A6FC653395"
 			rewards: [{
 				id: "4BDB2A08CFF3545C"
-				insight: 1
 				team_reward: true
-				type: "frostedheart:insight"
+				type: "xp"
+				xp: 10
 			}]
 			size: 1.5d
 			subtitle: "{quest.twr.39E837A6FC653395.subtitle}"

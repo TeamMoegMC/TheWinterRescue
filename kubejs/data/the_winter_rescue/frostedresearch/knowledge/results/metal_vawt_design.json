@@ -7,7 +7,7 @@
     "type": "design",
     "id": "the_winter_rescue:metal_vawt_design",
     "recipes": [
-      "the_winter_rescue:minecraft/crafting_shaped/new/152"
+      "the_winter_rescue:research/metal_vawt"
     ]
   }
 }

@@ -254,29 +254,6 @@
 			y: -5.5d
 		}
 		{
-			id: "12ECB70E3EF1B882"
-			rewards: [{
-				fh_tip: "insight"
-				id: "2688525CBA87FD81"
-				type: "frostedheart:tip"
-			}]
-			tasks: [
-				{
-					id: "7C99DD9567F342FC"
-					stat: "minecraft:sprint_one_cm"
-					type: "stat"
-					value: 50000
-				}
-				{
-					id: "380C727D043B04B6"
-					type: "checkmark"
-				}
-			]
-			title: "{tips.frostedheart.insight.title}"
-			x: 3.5d
-			y: -5.5d
-		}
-		{
 			id: "79651F4C6019A831"
 			rewards: [{
 				fh_tip: "food_source"
@@ -319,16 +296,6 @@
 			}]
 			title: "{tips.frostedheart.ignite.title}"
 			x: -5.5d
-			y: 1.5d
-		}
-		{
-			id: "0506F946D54097CA"
-			tasks: [{
-				id: "0FBD693C9AA9F73F"
-				type: "checkmark"
-			}]
-			title: "{tips.frostedheart.insight.title}"
-			x: -4.5d
 			y: 1.5d
 		}
 		{

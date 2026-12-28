@@ -46,4 +46,8 @@ global.DISABLED_ITEM = [
     "immersiveengineering:deepslate_ore_aluminum",
 
     "supplementaries:end_stone_lamp",
+
+    // record books of the former research
+    "frostedresearch:rubbing_tool",
+    "frostedresearch:rubbing_pad",
 ]
