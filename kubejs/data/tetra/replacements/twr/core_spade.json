@@ -15,6 +15,9 @@
         "single/basic_handle",
         "basic_handle/stick"
       ]
+    },
+    "improvements": {
+      "single/head:workable": 1
     }
   },
   {
@@ -33,6 +36,9 @@
         "single/basic_handle",
         "basic_handle/treated_wood"
       ]
+    },
+    "improvements": {
+      "single/handle:workable": 1
     }
   },
   {
@@ -51,6 +57,9 @@
         "single/basic_handle",
         "basic_handle/treated_wood"
       ]
+    },
+    "improvements": {
+      "single/handle:workable": 1
     }
   }
 ]

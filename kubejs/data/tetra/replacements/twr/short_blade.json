@@ -7,14 +7,17 @@
     },
     "item": "tetra:modular_sword",
     "modules": {
-      "double/head_left": [
+      "sword/blade": [
         "sword/short_blade",
         "short_blade/flint"
       ],
-      "double/handle": [
+      "sword/hilt": [
         "sword/basic_hilt",
         "basic_hilt/stick"
       ]
+    },
+    "improvements": {
+      "sword/blade:workable": 1
     }
   },
   {
@@ -25,14 +28,17 @@
     },
     "item": "tetra:modular_sword",
     "modules": {
-      "double/head_left": [
+      "sword/blade": [
         "sword/short_blade",
         "short_blade/bronze"
       ],
-      "double/handle": [
+      "sword/hilt": [
         "sword/basic_hilt",
         "basic_hilt/stick"
       ]
+    },
+    "improvements": {
+      "sword/blade:workable": 1
     }
   }
 ]

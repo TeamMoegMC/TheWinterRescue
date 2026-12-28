@@ -23,6 +23,9 @@
         "sword/makeshift_guard",
         "makeshift_guard/bronze"
       ]
+    },
+    "improvements": {
+      "sword/blade:workable": 1
     }
   },
   {
@@ -41,6 +44,9 @@
         "single/basic_handle",
         "basic_handle/stick"
       ]
+    },
+    "improvements": {
+      "single/head:workable": 1
     }
   },
   {
@@ -63,6 +69,10 @@
         "double/basic_handle",
         "basic_handle/stick"
       ]
+    },
+    "improvements": {
+      "double/head_left:workable": 1,
+      "double/head_right:workable": 1
     }
   },
   {
@@ -85,6 +95,10 @@
         "double/basic_handle",
         "basic_handle/stick"
       ]
+    },
+    "improvements": {
+      "double/head_left:workable": 1,
+      "double/head_right:workable": 1
     }
   },
   {
@@ -107,6 +121,10 @@
         "double/basic_handle",
         "basic_handle/stick"
       ]
+    },
+    "improvements": {
+      "double/head_left:workable": 1,
+      "double/head_right:workable": 1
     }
   }
 ]

@@ -41,6 +41,10 @@
         "double/basic_handle",
         "basic_handle/stick"
       ]
+    },
+    "improvements": {
+      "double/head_left:workable": 1,
+      "double/head_right:workable": 1
     }
   }
 ]
