@@ -1,0 +1,44 @@
+{
+  "title": "knowledge.the_winter_rescue.steam_core.idea.title",
+  "body": "knowledge.the_winter_rescue.steam_core.idea.body",
+  "icon": [
+    "frostedheart:heat_pipe",
+    "steampowered:cast_iron_steam_engine"
+  ],
+  "projects": [
+    "the_winter_rescue:steam_core"
+  ],
+  "acquisition": {
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:heat_pipe_design",
+        "title": "knowledge.the_winter_rescue.generator_t2.heat_pipe_design"
+      },
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:cast_iron_steam_engine_design",
+        "title": "knowledge.the_winter_rescue.steam_powerd.cast_iron_steam_engine"
+      }
+    ],
+    "chance": 1,
+    "triggers": [
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:heat_pipe_design",
+          "title": "knowledge.the_winter_rescue.generator_t2.heat_pipe_design"
+        }
+      },
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:cast_iron_steam_engine_design",
+          "title": "knowledge.the_winter_rescue.steam_powerd.cast_iron_steam_engine"
+        }
+      }
+    ]
+  }
+}

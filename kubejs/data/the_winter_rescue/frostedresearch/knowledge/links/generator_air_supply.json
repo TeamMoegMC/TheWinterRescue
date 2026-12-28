@@ -1,0 +1,43 @@
+{
+  "inputs": [
+    {
+      "name": "ash",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "frostedheart:generator_ash"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.generator_air_supply.ash"
+    },
+    {
+      "name": "fan",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "create:encased_fan"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.generator_air_supply.fan"
+    }
+  ],
+  "optional_knowledge": [],
+  "hints": [
+    "knowledge.the_winter_rescue.generator_air_supply.link.hint1",
+    "knowledge.the_winter_rescue.generator_air_supply.link.hint2",
+    "knowledge.the_winter_rescue.generator_air_supply.link.hint3"
+  ],
+  "output": "the_winter_rescue:generator_air_supply"
+}

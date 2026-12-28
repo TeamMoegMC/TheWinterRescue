@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.generator_insulation.title",
+  "body": "knowledge.the_winter_rescue.generator_insulation.body",
+  "icon": "immersiveindustry:refractory_kiln_brick",
+  "result": {
+    "type": "prototype",
+    "id": "the_winter_rescue:generator_insulation",
+    "modifiers": {
+      "frostedheart:generator_efficiency": 0.1
+    }
+  }
+}

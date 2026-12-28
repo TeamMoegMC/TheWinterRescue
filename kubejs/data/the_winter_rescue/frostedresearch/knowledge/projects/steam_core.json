@@ -1,0 +1,116 @@
+{
+  "title": "knowledge.the_winter_rescue.steam_core.project.title",
+  "body": "knowledge.the_winter_rescue.steam_core.project.body",
+  "icon": "frostedheart:steam_core",
+  "results": [
+    "the_winter_rescue:steam_core_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:steam_core",
+        "title": "knowledge.the_winter_rescue.steam_core.idea.title"
+      },
+      "pipe": {
+        "kind": "result",
+        "definition": "the_winter_rescue:heat_pipe_design",
+        "title": "knowledge.the_winter_rescue.generator_t2.heat_pipe_design"
+      },
+      "engine": {
+        "kind": "result",
+        "definition": "the_winter_rescue:cast_iron_steam_engine_design",
+        "title": "knowledge.the_winter_rescue.steam_powerd.cast_iron_steam_engine"
+      }
+    },
+    "start_all": [
+      "idea",
+      "pipe",
+      "engine"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "pipe",
+          "engine"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "stering_generator",
+    "effects": {
+      "260547b9b7d048a4": "the_winter_rescue:steam_core_design"
+    },
+    "partial_idea": "the_winter_rescue:steam_core"
+  },
+  "stages": [
+    {
+      "id": "packing",
+      "title": "knowledge.the_winter_rescue.steam_core.packing.title",
+      "method": "knowledge.the_winter_rescue.steam_core.packing.method",
+      "completion_recipes": [
+        "the_winter_rescue:research/steam_core"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.steam_core.packing.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "fit_the_shell",
+            "title": "knowledge.the_winter_rescue.steam_core.packing.title",
+            "type": "minigame",
+            "game": "frostedresearch:nesting_pack"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "knowledge.the_winter_rescue.steam_core.trial.title",
+      "method": "knowledge.the_winter_rescue.steam_core.trial.method",
+      "conclusion": "knowledge.the_winter_rescue.steam_core.trial.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "inspect",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.steam_core.trial.inspect",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "block",
+                "title": "knowledge.the_winter_rescue.steam_core.trial.target",
+                "conditions": [
+                  {
+                    "field": "block_object",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "frostedheart:steam_core"
+                    }
+                  },
+                  {
+                    "field": "block_state.lit",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "true"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "method": "knowledge.the_winter_rescue.steam_core.trial.note"
+        }
+      ]
+    }
+  ]
+}

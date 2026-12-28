@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.steam_core_design.title",
+  "body": "knowledge.the_winter_rescue.steam_core_design.body",
+  "icon": "frostedheart:steam_core",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:steam_core_design",
+    "recipes": [
+      "the_winter_rescue:research/steam_core"
+    ]
+  }
+}

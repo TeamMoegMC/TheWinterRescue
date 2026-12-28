@@ -102,6 +102,7 @@ ServerEvents.recipes((event) => {
         shapelessRecipe("2x frostedheart:timber_metal_scaffolding_stairs", ['frostedheart:metal_scaffolding_stairs', 'frostedheart:wooden_scaffolding_stairs']),
         shapelessRecipe('2x stone_age:grass_lead', ["supplementaries:flax", "supplementaries:flax"]),
         shapelessRecipe("create:white_seat", [["white_wool", "immersiveengineering:hemp_fabric"], "#minecraft:wooden_slabs"]),
+        shapelessRecipe("frostedheart:energy_core", ["7x #forge:storage_blocks/copper", "#forge:ingots/copper"], "the_winter_rescue:energy_core"),
 
     ]
     addShapelessRecipes.forEach((recipe, index) => {

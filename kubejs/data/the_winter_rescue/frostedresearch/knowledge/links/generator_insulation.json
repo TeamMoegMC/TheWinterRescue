@@ -1,0 +1,61 @@
+{
+  "inputs": [
+    {
+      "name": "tower",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "frostedheart:generator_t2"
+          }
+        },
+        {
+          "field": "context.generator",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "burning"
+          }
+        },
+        {
+          "field": "context.multiblock_owner",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "own"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.generator_insulation.tower"
+    },
+    {
+      "name": "kiln",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "immersiveindustry:car_kiln"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.generator_insulation.kiln"
+    }
+  ],
+  "optional_knowledge": [],
+  "hints": [
+    "knowledge.the_winter_rescue.generator_insulation.link.hint1",
+    "knowledge.the_winter_rescue.generator_insulation.link.hint2",
+    "knowledge.the_winter_rescue.generator_insulation.link.hint3"
+  ],
+  "output": "the_winter_rescue:generator_insulation"
+}

@@ -1,0 +1,124 @@
+{
+  "title": "knowledge.the_winter_rescue.generator_air_supply.project.title",
+  "body": "knowledge.the_winter_rescue.generator_air_supply.project.body",
+  "icon": "frostedheart:generator_core_t1",
+  "results": [
+    "the_winter_rescue:generator_air_supply"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:generator_air_supply",
+        "title": "knowledge.the_winter_rescue.generator_air_supply.idea.title"
+      },
+      "tower": {
+        "kind": "result",
+        "definition": "the_winter_rescue:generator_t1_construction",
+        "title": "knowledge.the_winter_rescue.generator_t1.construction.title"
+      },
+      "engine": {
+        "kind": "result",
+        "definition": "the_winter_rescue:bronze_steam_engine_design",
+        "title": "knowledge.the_winter_rescue.steam_powerd.bronze_steam_engine"
+      },
+      "fan": {
+        "kind": "result",
+        "definition": "the_winter_rescue:encased_fan_design",
+        "title": "knowledge.the_winter_rescue.encased_fan_design.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "tower",
+      "engine",
+      "fan"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "tower",
+          "engine",
+          "fan"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "generator_efficiency_1",
+    "effects": {
+      "a6e3c0fcab7f4839": "the_winter_rescue:generator_air_supply"
+    },
+    "partial_idea": "the_winter_rescue:generator_air_supply"
+  },
+  "stages": [
+    {
+      "id": "draft",
+      "title": "knowledge.the_winter_rescue.generator_air_supply.draft.title",
+      "method": "knowledge.the_winter_rescue.generator_air_supply.draft.method",
+      "conclusion": "knowledge.the_winter_rescue.generator_air_supply.draft.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "find_the_way",
+            "title": "knowledge.the_winter_rescue.generator_air_supply.draft.title",
+            "type": "minigame",
+            "game": "frostedresearch:foldline",
+            "level": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "install",
+      "title": "knowledge.the_winter_rescue.generator_air_supply.install.title",
+      "method": "knowledge.the_winter_rescue.generator_air_supply.install.method",
+      "conclusion": "knowledge.the_winter_rescue.generator_air_supply.install.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "fit_to_tower",
+            "title": "knowledge.the_winter_rescue.generator_air_supply.install.task",
+            "type": "experiment",
+            "duration": 10000,
+            "materials": [
+              {
+                "item": "steampowered:cast_iron_burner",
+                "count": 2
+              },
+              {
+                "item": "create:encased_fan",
+                "count": 4
+              },
+              {
+                "tag": "forge:plates/cast_iron",
+                "count": 8
+              }
+            ],
+            "space": {
+              "site": {
+                "size": 9,
+                "height": 6
+              },
+              "blocks": [
+                {
+                  "tag": "the_winter_rescue:heat_towers",
+                  "count": 1
+                }
+              ],
+              "researchers": {
+                "count": 1,
+                "education": 1
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

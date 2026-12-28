@@ -1,0 +1,57 @@
+{
+  "title": "knowledge.the_winter_rescue.generator_insulation.idea.title",
+  "body": "knowledge.the_winter_rescue.generator_insulation.idea.body",
+  "icon": [
+    "frostedheart:generator_core_t1",
+    "immersiveindustry:refractory_kiln_brick"
+  ],
+  "projects": [
+    "the_winter_rescue:generator_insulation"
+  ],
+  "acquisition": {
+    "required": [
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:generator_t2_construction",
+        "title": "knowledge.the_winter_rescue.generator_t2.generator_t2_construction"
+      },
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:generator_air_supply",
+        "title": "knowledge.the_winter_rescue.generator_air_supply.title"
+      },
+      {
+        "kind": "result",
+        "definition": "the_winter_rescue:car_kiln_construction",
+        "title": "knowledge.the_winter_rescue.car_kiln_construction.title"
+      }
+    ],
+    "chance": 1,
+    "triggers": [
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:generator_t2_construction",
+          "title": "knowledge.the_winter_rescue.generator_t2.generator_t2_construction"
+        }
+      },
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:generator_air_supply",
+          "title": "knowledge.the_winter_rescue.generator_air_supply.title"
+        }
+      },
+      {
+        "event": "frostedresearch:knowledge_learned",
+        "subject": {
+          "kind": "result",
+          "definition": "the_winter_rescue:car_kiln_construction",
+          "title": "knowledge.the_winter_rescue.car_kiln_construction.title"
+        }
+      }
+    ]
+  }
+}

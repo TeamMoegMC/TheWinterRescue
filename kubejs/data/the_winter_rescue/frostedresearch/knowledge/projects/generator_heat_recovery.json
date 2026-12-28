@@ -1,0 +1,121 @@
+{
+  "title": "knowledge.the_winter_rescue.generator_heat_recovery.project.title",
+  "body": "knowledge.the_winter_rescue.generator_heat_recovery.project.body",
+  "icon": "immersiveengineering:radiator",
+  "results": [
+    "the_winter_rescue:generator_heat_recovery"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:generator_heat_recovery",
+        "title": "knowledge.the_winter_rescue.generator_heat_recovery.idea.title"
+      },
+      "heater": {
+        "kind": "result",
+        "definition": "the_winter_rescue:steam_heater_construction",
+        "title": "knowledge.the_winter_rescue.steam_heater_construction.title"
+      },
+      "turbine": {
+        "kind": "result",
+        "definition": "the_winter_rescue:steam_turbine_construction",
+        "title": "knowledge.the_winter_rescue.steam_turbine_construction.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "heater",
+      "turbine"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "heater",
+          "turbine"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "generator_heat_1",
+    "effects": {
+      "64580f6865d14082": "the_winter_rescue:generator_heat_recovery"
+    },
+    "partial_idea": "the_winter_rescue:generator_heat_recovery"
+  },
+  "stages": [
+    {
+      "id": "coil",
+      "title": "knowledge.the_winter_rescue.generator_heat_recovery.coil.title",
+      "method": "knowledge.the_winter_rescue.generator_heat_recovery.coil.method",
+      "conclusion": "knowledge.the_winter_rescue.generator_heat_recovery.coil.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "lead_it_back",
+            "title": "knowledge.the_winter_rescue.generator_heat_recovery.coil.title",
+            "type": "minigame",
+            "game": "frostedresearch:foldline",
+            "level": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "install",
+      "title": "knowledge.the_winter_rescue.generator_heat_recovery.install.title",
+      "method": "knowledge.the_winter_rescue.generator_heat_recovery.install.method",
+      "conclusion": "knowledge.the_winter_rescue.generator_heat_recovery.install.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "fit_to_tower",
+            "title": "knowledge.the_winter_rescue.generator_heat_recovery.install.task",
+            "type": "experiment",
+            "duration": 20000,
+            "materials": [
+              {
+                "item": "steampowered:steel_boiler",
+                "count": 2
+              },
+              {
+                "item": "immersiveengineering:radiator",
+                "count": 8
+              },
+              {
+                "item": "frostedheart:invar_sheet",
+                "count": 32
+              },
+              {
+                "item": "create:mechanical_pump",
+                "count": 2
+              }
+            ],
+            "space": {
+              "site": {
+                "size": 9,
+                "height": 6
+              },
+              "blocks": [
+                {
+                  "block": "frostedheart:generator_t2",
+                  "count": 1
+                }
+              ],
+              "researchers": {
+                "count": 2,
+                "education": 2
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

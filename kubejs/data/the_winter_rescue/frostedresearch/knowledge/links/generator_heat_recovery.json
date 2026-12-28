@@ -1,0 +1,61 @@
+{
+  "inputs": [
+    {
+      "name": "turbine",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "immersiveindustry:steam_turbine"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.generator_heat_recovery.turbine"
+    },
+    {
+      "name": "tower",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "frostedheart:generator_t2"
+          }
+        },
+        {
+          "field": "context.generator",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "burning"
+          }
+        },
+        {
+          "field": "context.multiblock_owner",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "own"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.generator_heat_recovery.tower"
+    }
+  ],
+  "optional_knowledge": [],
+  "hints": [
+    "knowledge.the_winter_rescue.generator_heat_recovery.link.hint1",
+    "knowledge.the_winter_rescue.generator_heat_recovery.link.hint2",
+    "knowledge.the_winter_rescue.generator_heat_recovery.link.hint3"
+  ],
+  "output": "the_winter_rescue:generator_heat_recovery"
+}

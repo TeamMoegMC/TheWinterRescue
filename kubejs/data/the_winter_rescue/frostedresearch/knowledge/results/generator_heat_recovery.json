@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.generator_heat_recovery.title",
+  "body": "knowledge.the_winter_rescue.generator_heat_recovery.body",
+  "icon": "immersiveengineering:radiator",
+  "result": {
+    "type": "prototype",
+    "id": "the_winter_rescue:generator_heat_recovery",
+    "modifiers": {
+      "frostedheart:generator_heat": 0.2
+    }
+  }
+}

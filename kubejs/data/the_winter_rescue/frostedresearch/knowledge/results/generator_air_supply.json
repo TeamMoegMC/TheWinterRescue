@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.generator_air_supply.title",
+  "body": "knowledge.the_winter_rescue.generator_air_supply.body",
+  "icon": "create:encased_fan",
+  "result": {
+    "type": "prototype",
+    "id": "the_winter_rescue:generator_air_supply",
+    "modifiers": {
+      "frostedheart:generator_efficiency": 0.1
+    }
+  }
+}

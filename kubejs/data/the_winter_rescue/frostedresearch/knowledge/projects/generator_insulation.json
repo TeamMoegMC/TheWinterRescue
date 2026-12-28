@@ -1,0 +1,123 @@
+{
+  "title": "knowledge.the_winter_rescue.generator_insulation.project.title",
+  "body": "knowledge.the_winter_rescue.generator_insulation.project.body",
+  "icon": "immersiveindustry:refractory_kiln_brick",
+  "results": [
+    "the_winter_rescue:generator_insulation"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:generator_insulation",
+        "title": "knowledge.the_winter_rescue.generator_insulation.idea.title"
+      },
+      "tower": {
+        "kind": "result",
+        "definition": "the_winter_rescue:generator_t2_construction",
+        "title": "knowledge.the_winter_rescue.generator_t2.generator_t2_construction"
+      },
+      "air": {
+        "kind": "result",
+        "definition": "the_winter_rescue:generator_air_supply",
+        "title": "knowledge.the_winter_rescue.generator_air_supply.title"
+      },
+      "kiln": {
+        "kind": "result",
+        "definition": "the_winter_rescue:car_kiln_construction",
+        "title": "knowledge.the_winter_rescue.car_kiln_construction.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "tower",
+      "air",
+      "kiln"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "tower",
+          "air",
+          "kiln"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "generator_efficiency_2",
+    "effects": {
+      "6e7419551dce4fec": "the_winter_rescue:generator_insulation"
+    },
+    "partial_idea": "the_winter_rescue:generator_insulation"
+  },
+  "stages": [
+    {
+      "id": "pattern",
+      "title": "knowledge.the_winter_rescue.generator_insulation.pattern.title",
+      "method": "knowledge.the_winter_rescue.generator_insulation.pattern.method",
+      "conclusion": "knowledge.the_winter_rescue.generator_insulation.pattern.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "cut_the_coat",
+            "title": "knowledge.the_winter_rescue.generator_insulation.pattern.title",
+            "type": "minigame",
+            "game": "frostedresearch:nesting_fill"
+          }
+        }
+      ]
+    },
+    {
+      "id": "install",
+      "title": "knowledge.the_winter_rescue.generator_insulation.install.title",
+      "method": "knowledge.the_winter_rescue.generator_insulation.install.method",
+      "conclusion": "knowledge.the_winter_rescue.generator_insulation.install.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "fit_to_tower",
+            "title": "knowledge.the_winter_rescue.generator_insulation.install.task",
+            "type": "experiment",
+            "duration": 20000,
+            "materials": [
+              {
+                "item": "immersiveindustry:refractory_kiln_brick",
+                "count": 48
+              },
+              {
+                "item": "immersiveindustry:car_kiln_brick",
+                "count": 8
+              },
+              {
+                "tag": "forge:plates/steel",
+                "count": 32
+              }
+            ],
+            "space": {
+              "site": {
+                "size": 9,
+                "height": 6
+              },
+              "blocks": [
+                {
+                  "block": "frostedheart:generator_t2",
+                  "count": 1
+                }
+              ],
+              "researchers": {
+                "count": 2,
+                "education": 2
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

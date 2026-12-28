@@ -1224,7 +1224,8 @@ ServerEvents.recipes((event) => {
         "immersiveindustry:burning_chamber": "burning_chamber",
         "immersiveengineering:light_engineering": "light_engineering",
         "immersiveengineering:heavy_engineering": "heavy_engineering",
-        "immersiveengineering:fluid_pump": "fluid_pump"
+        "immersiveengineering:fluid_pump": "fluid_pump",
+        "frostedheart:steam_core": "steam_core"
     }
     changeShapedRecipes.forEach((recipe, index) => {
         let [
