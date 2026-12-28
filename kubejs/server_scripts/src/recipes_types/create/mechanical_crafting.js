@@ -129,8 +129,8 @@ ServerEvents.recipes((event) => {
     recipes.forEach((recipe) => {
         event.remove({output: recipe.result, type: "create:mechanical_crafting"});
         const created = create.mechanical_crafting(recipe)
-        // These six ids are referenced by the steam research designs and trial permissions.
-        if (typeof recipe.result === "string" && /^steampowered:(bronze|cast_iron|steel)_(flywheel|steam_engine)$/.test(recipe.result)) {
+        // Research designs and trial permissions refer to these recipes by id.
+        if (typeof recipe.result === "string" && /^(steampowered:(bronze|cast_iron|steel)_(flywheel|steam_engine)|create:blaze_burner)$/.test(recipe.result)) {
             created.id("the_winter_rescue:mechanical_crafting/" + recipe.result.split(":")[1])
         }
     })

@@ -1,6 +1,6 @@
 {
-  "item.create.andesite_casing": "Cast Iron Casing",
-  "item.create.andesite_funnel": "Cast Iron Funnel",
-  "item.create.andesite_tunnel": "Cast Iron Tunnel",
-  "item.create.andesite_door": "Cast Iron Door"
+  "block.create.andesite_casing": "Cast Iron Casing",
+  "block.create.andesite_funnel": "Cast Iron Funnel",
+  "block.create.andesite_tunnel": "Cast Iron Tunnel",
+  "block.create.andesite_door": "Cast Iron Door"
 }

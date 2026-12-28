@@ -60,7 +60,10 @@
 				"71D389AF87847D7B"
 				"3A91A02EB59A7919"
 			]
-			description: ["{quest.twr.0E27E31FF6145D05.description.1}"]
+			description: [
+				"{quest.twr.0E27E31FF6145D05.description.1}"
+				"{quest.twr.0E27E31FF6145D05.description.2}"
+			]
 			icon: "immersiveengineering:blast_furnace"
 			id: "0E27E31FF6145D05"
 			shape: "gear"
@@ -259,7 +262,7 @@
 				}
 			]
 			x: 0.5d
-			y: 0.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["4CC5E16EFDE1368C"]
@@ -339,7 +342,11 @@
 		}
 		{
 			dependencies: ["17F033FB5ACAACFB"]
-			description: ["{quest.twr.064ECF25B9B8962B.description.1}"]
+			description: [
+				"{quest.twr.064ECF25B9B8962B.description.1}"
+				"{quest.twr.064ECF25B9B8962B.description.2}"
+				"{quest.twr.064ECF25B9B8962B.description.3}"
+			]
 			hide_until_deps_visible: false
 			id: "064ECF25B9B8962B"
 			rewards: [
@@ -364,12 +371,14 @@
 				type: "item"
 			}]
 			x: 0.5d
-			y: -1.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["4CC5E16EFDE1368C"]
-			description: ["{quest.twr.5845439CF721309F.description.1}"]
-			hide_text_until_complete: true
+			description: [
+				"{quest.twr.5845439CF721309F.description.1}"
+				"{quest.twr.5845439CF721309F.description.2}"
+			]
 			id: "5845439CF721309F"
 			rewards: [{
 				id: "5312911893D9DC07"
@@ -420,6 +429,7 @@
 			description: [
 				"{quest.twr.4548F432A872DA92.description.1}"
 				"{quest.twr.4548F432A872DA92.description.2}"
+				"{quest.twr.4548F432A872DA92.description.3}"
 			]
 			hide_until_deps_visible: false
 			id: "4548F432A872DA92"
@@ -445,7 +455,7 @@
 				type: "item"
 			}]
 			x: 0.5d
-			y: 2.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["4CC5E16EFDE1368C"]
@@ -613,7 +623,7 @@
 			size: 2.0d
 			subtitle: "{quest.twr.17F033FB5ACAACFB.subtitle}"
 			tasks: [{
-				count: 9L
+				count: 15L
 				id: "760B8D8FBB365594"
 				item: "create:mechanical_crafter"
 				type: "item"
@@ -705,7 +715,7 @@
 				type: "item"
 			}]
 			x: 3.0d
-			y: 0.5d
+			y: 2.5d
 		}
 		{
 			dependencies: [
@@ -758,8 +768,15 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["4548F432A872DA92"]
-			description: ["{quest.twr.6738A3C34A872FED.description.1}"]
+			dependencies: [
+				"4548F432A872DA92"
+				"064ECF25B9B8962B"
+			]
+			description: [
+				"{quest.twr.6738A3C34A872FED.description.1}"
+				"{quest.twr.6738A3C34A872FED.description.2}"
+				"{quest.twr.6738A3C34A872FED.description.3}"
+			]
 			id: "6738A3C34A872FED"
 			shape: "gear"
 			subtitle: "{quest.twr.6738A3C34A872FED.subtitle}"
@@ -769,7 +786,7 @@
 				type: "item"
 			}]
 			x: 3.0d
-			y: 2.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["55BE6F159CF89342"]
@@ -934,7 +951,12 @@
 			y: -3.5d
 		}
 		{
-			dependencies: ["064ECF25B9B8962B"]
+			dependencies: ["4548F432A872DA92"]
+			description: [
+				"{quest.twr.55BE6F159CF89342.description.1}"
+				"{quest.twr.55BE6F159CF89342.description.2}"
+				"{quest.twr.55BE6F159CF89342.description.3}"
+			]
 			icon: "minecraft:dandelion"
 			id: "55BE6F159CF89342"
 			shape: "gear"

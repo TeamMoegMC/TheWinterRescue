@@ -1,0 +1,43 @@
+{
+  "inputs": [
+    {
+      "name": "basin",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "create:basin"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.heated_mixing.basin"
+    },
+    {
+      "name": "magma",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "minecraft:magma_block"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.heated_mixing.magma"
+    }
+  ],
+  "optional_knowledge": [],
+  "hints": [
+    "knowledge.the_winter_rescue.heated_mixing.link.hint1",
+    "knowledge.the_winter_rescue.heated_mixing.link.hint2",
+    "knowledge.the_winter_rescue.heated_mixing.link.hint3"
+  ],
+  "output": "the_winter_rescue:heated_mixing"
+}

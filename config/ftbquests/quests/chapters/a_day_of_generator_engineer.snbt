@@ -78,9 +78,12 @@
 			dependencies: [
 				"69D939596ED4C0AF"
 				"4CC5E16EFDE1368C"
+				"6738A3C34A872FED"
 			]
 			description: [
 				"{quest.twr.2D570AD59FE2D6E1.description.1}"
+				"{quest.twr.2D570AD59FE2D6E1.description.4}"
+				"{quest.twr.2D570AD59FE2D6E1.description.5}"
 				"{quest.twr.2D570AD59FE2D6E1.description.2}"
 				"{quest.twr.2D570AD59FE2D6E1.description.3}"
 			]

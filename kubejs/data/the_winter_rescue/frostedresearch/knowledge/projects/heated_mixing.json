@@ -1,0 +1,106 @@
+{
+  "title": "knowledge.the_winter_rescue.heated_mixing.project.title",
+  "body": "knowledge.the_winter_rescue.heated_mixing.project.body",
+  "icon": "create:blaze_burner",
+  "results": [
+    "the_winter_rescue:blaze_burner_design"
+  ],
+  "access": {
+    "conditions": {
+      "idea": {
+        "kind": "idea",
+        "definition": "the_winter_rescue:heated_mixing",
+        "title": "knowledge.the_winter_rescue.heated_mixing.idea.title"
+      },
+      "crafter": {
+        "kind": "result",
+        "definition": "the_winter_rescue:mechanical_crafter_design",
+        "title": "knowledge.the_winter_rescue.mechanical_crafter_design.title"
+      },
+      "mixer": {
+        "kind": "result",
+        "definition": "the_winter_rescue:mechanical_mixer_design",
+        "title": "knowledge.the_winter_rescue.material_mixing.result.title"
+      }
+    },
+    "start_all": [
+      "idea",
+      "crafter",
+      "mixer"
+    ],
+    "groups": [
+      {
+        "id": "opening",
+        "reveal_any": [
+          "idea"
+        ],
+        "conditions": [
+          "idea",
+          "crafter",
+          "mixer"
+        ]
+      }
+    ]
+  },
+  "legacy_replacement": {
+    "research": "heating_basin",
+    "effects": {
+      "687b592d2b5c41df": "the_winter_rescue:blaze_burner_design"
+    },
+    "partial_idea": "the_winter_rescue:heated_mixing"
+  },
+  "stages": [
+    {
+      "id": "layout",
+      "title": "knowledge.the_winter_rescue.heated_mixing.layout.title",
+      "method": "knowledge.the_winter_rescue.heated_mixing.layout.method",
+      "completion_recipes": [
+        "the_winter_rescue:mechanical_crafting/blaze_burner"
+      ],
+      "conclusion": "knowledge.the_winter_rescue.heated_mixing.layout.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "fit_parts",
+            "type": "minigame",
+            "title": "knowledge.the_winter_rescue.heated_mixing.layout.title",
+            "game": "frostedresearch:nesting_pack"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "knowledge.the_winter_rescue.heated_mixing.trial.title",
+      "method": "knowledge.the_winter_rescue.heated_mixing.trial.method",
+      "conclusion": "knowledge.the_winter_rescue.heated_mixing.trial.conclusion",
+      "tasks": [
+        {
+          "requirement": {
+            "id": "observe_brick",
+            "type": "observation",
+            "title": "knowledge.the_winter_rescue.heated_mixing.trial.brick",
+            "observation": {
+              "condition": {
+                "kind": "observation",
+                "observation_type": "item",
+                "title": "knowledge.the_winter_rescue.heated_mixing.observe.brick",
+                "conditions": [
+                  {
+                    "field": "object",
+                    "operator": "eq",
+                    "value": {
+                      "state": "known",
+                      "type": "string",
+                      "text": "frostedheart:high_refractory_brick"
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
