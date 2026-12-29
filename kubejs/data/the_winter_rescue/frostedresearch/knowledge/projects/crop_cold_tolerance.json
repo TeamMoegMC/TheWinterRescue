@@ -130,7 +130,7 @@
                   "count": 4
                 },
                 {
-                  "block": "minecraft:farmland",
+                  "tag": "the_winter_rescue:research/farmland",
                   "count": 4
                 }
               ]

@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
-    "#frostedheart:plant_temperature"
+    "#frostedheart:plant_temperature",
+    "#minecraft:saplings",
+    "minecraft:bamboo_sapling"
   ]
 }
