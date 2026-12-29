@@ -154,6 +154,7 @@
 		}
 		{
 			dependencies: ["1C8171C8FD1D0CD5"]
+			description: ["{quest.twr.08D1466D734CE39C.description.1}"]
 			id: "08D1466D734CE39C"
 			rewards: [{
 				id: "2B88934DB19F7E34"

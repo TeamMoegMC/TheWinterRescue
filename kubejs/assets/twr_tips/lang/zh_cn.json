@@ -41,7 +41,7 @@
   "tips.frostedheart.fertilizer.title": "肥料",
   "tips.frostedheart.fertilizer.desc1": "肥料能为作物提供不同的生长增益，在物品栏中对准肥料按住&6[Shift]&r即可查看具体效果。",
   "tips.frostedheart.fertilizer.desc2": "肥料共有三种类型：加速，增产和保温，同时分为三个等级：低级，高级和先进，更高级的肥料的效果也更强。",
-  "tips.frostedheart.fertilizer.desc3": "手持肥料右键土壤或作物即可施肥。每块土壤最多能添加2份相同的肥料，在作物生长时会被逐渐消耗。",
+  "tips.frostedheart.fertilizer.desc3": "手持肥料右键土壤或作物即可施肥。加速、增产、保温三选一，不能混用。每块土壤最多存放两份相同的肥料，随作物生长逐渐消耗。",
 
   "tips.frostedheart.soil_thermometer.desc1": "手持{item.frostedheart.soil_thermometer}对准作物即可查看作物的详细信息。",
 

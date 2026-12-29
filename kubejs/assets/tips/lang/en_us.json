@@ -10,7 +10,7 @@
   "twr.tip.deflect_ghast_fireballs": "Map built by Fu_Yang and 03110. Thank you!",
   "twr.tip.shulker_armor": "The Winter Rescue is much less grindy than Terra Firma Rescue.",
   "twr.tip.fossils": "You came here on a mission. Don’t forget why.",
-  "twr.tip.crouch_blocks": "The first Generator heats up a 12-block radius. You can upgrade it later.",
+  "twr.tip.crouch_blocks": "Generator heating. The default heating radius is 16 blocks at tier 1 and up to 24 at tier 2 with full steam. Check that the soil temperature suits your crop.",
   "twr.tip.smoke_bees": "The Generator is a multiblock structure. Use Ponder to learn how to build it.",
   "twr.tip.lava_fuel": "Starving? Mix sawdust into your food. It’s not tasty, but it fills you up.",
   "twr.tip.wooden_tool_fuel": "Craving hot food? Set up a Crock Pot!",

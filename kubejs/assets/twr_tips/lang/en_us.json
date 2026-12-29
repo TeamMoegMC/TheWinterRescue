@@ -41,7 +41,7 @@
   "tips.frostedheart.fertilizer.title": "Fertilizer",
   "tips.frostedheart.fertilizer.desc1": "Fertilizers provide various growth benefits to crops. Hold&6 [Shift]&r while hovering fertilizer in the inventory to view specific effects.",
   "tips.frostedheart.fertilizer.desc2": "There are three types of fertilizer: Growth Acceleration, Yield Booster, and Preserved, each with three tiers: Basic, Advanced, and Modern. Higher-tier fertilizers offer stronger effects.",
-  "tips.frostedheart.fertilizer.desc3": "Hold fertilizer and right-click on soil or crops to apply it. Each soil block can hold up to 2 units of the same fertilizer, which are gradually consumed as crops grow.",
+  "tips.frostedheart.fertilizer.desc3": "Right-click soil or crops with fertilizer. Choose one effect per block of soil (speed, yield or cold protection). Up to two doses of the same fertilizer are consumed gradually as crops grow.",
 
   "tips.frostedheart.soil_thermometer.desc1": "Hold the {item.frostedheart.soil_thermometer} to view real-time information such as planting temperature and remaining fertilizer levels on the screen.",
 

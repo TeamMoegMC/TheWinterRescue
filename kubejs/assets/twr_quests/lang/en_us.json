@@ -1,4 +1,5 @@
 {
+	"quest.twr.08D1466D734CE39C.description.1": "Right-click a sled with a chest to attach it and carry supplies. Each sled holds one chest.",
 	"chapter.twr.00A96B3C8C24C472.subtitle": "Everything about Generators and Energy Networks.",
 	"chapter.twr.00A96B3C8C24C472.title": "A Day of the Generator Engineer",
 	"chapter.twr.0A016090E53DFA3B.subtitle.0": "Knowledge is Power",
@@ -560,7 +561,7 @@
 	"quest.twr.477565C132877FBA.title": "Planting Crops",
 	"quest.twr.4785733C81711840.description.1": "I have an electrode, I have a steel basin, boom, simple electrolyzer.",
 	"quest.twr.4785733C81711840.description.2": "This electrolyzer is very basic. It cannot collect the produced gas, nor can it process some high-power recipes, but it's sufficient for producing &baluminum&r.",
-	"quest.twr.4785733C81711840.description.3": "Fluid can be input from any side except the top and sides. Items can be input/output from any side except the sides. Energy is input from the &6&lenergy interface&r on the right.",
+	"quest.twr.4785733C81711840.description.3": "Fluid can be input from any side except the top and sides. Items can be input/output from any side except the sides. Energy is input from the &6&lenergy interface&r on the right. Producing aluminum at default settings draws 32 FE/t for 240 ticks, or 7,680 FE in total.",
 	"quest.twr.4785733C81711840.description.4": "You might need a bigger one later...",
 	"quest.twr.4785733C81711840.subtitle": "Just a Jar with Two Electrodes",
 	"quest.twr.47F9EC8C18040D6D.description.1": "These snowshoes allow you to move on powdered snow and speed up in snowy terrain.",
@@ -651,7 +652,7 @@
 	"quest.twr.57A7C1A0DC906035.786B55C367FBB3FC.title": "Frozen River",
 	"quest.twr.57C83EF2BAA418AD.description.1": "Starting from Tier Two Generators, they require a heat transfer medium to function at full capacity. Without adding a heat transfer medium, they are no different from a Tier One Generator. You can see this in detail on the JEI page.",
 	"quest.twr.57C83EF2BAA418AD.description.2": "Adding water can generate energy, but it does not increase temperature or the Generator's range.",
-	"quest.twr.57C83EF2BAA418AD.description.3": "Adding steam allows the Tier Two Generator to operate at its maximum capacity and increases temperature and range.",
+	"quest.twr.57C83EF2BAA418AD.description.3": "Adding steam allows the Tier Two Generator to operate at its maximum capacity and increases temperature and range. The default heating radius is 16 blocks at tier 1 and up to 24 at tier 2 with full steam. Check that the soil temperature suits your crop.",
 	"quest.twr.57C83EF2BAA418AD.subtitle": "Hotter",
 	"quest.twr.57C83EF2BAA418AD.title": "Heat Transfer Medium",
 	"quest.twr.58037578505CB417.2662DFB12882A3A0.title": "Glaciers",

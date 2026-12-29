@@ -1,4 +1,5 @@
 {
+	"quest.twr.08D1466D734CE39C.description.1": "手持箱子右键雪橇，即可挂上一个箱子运送物资。",
 	"chapter.twr.00A96B3C8C24C472.subtitle": "关于能量塔和能量网络的一切。",
 	"chapter.twr.00A96B3C8C24C472.title": "能量塔工程师的一天",
 	"chapter.twr.0A016090E53DFA3B.subtitle.0": "知识就是力量",
@@ -560,7 +561,7 @@
 	"quest.twr.477565C132877FBA.title": "种植作物",
 	"quest.twr.4785733C81711840.description.1": "我有一个电极，我有一个钢盆，啪，简易电解机。",
 	"quest.twr.4785733C81711840.description.2": "这台电解机很简陋，无法收集产生的气体，也无法生产一些大功率的配方，但是足以用来生产&b铝&r了。",
-	"quest.twr.4785733C81711840.description.3": "除顶面和左右外，都可以输入流体；除左右外都可以输入/输出物品；从右侧的&6&l能量接口&r处输入能量。",
+	"quest.twr.4785733C81711840.description.3": "除顶面和左右外，都可以输入流体；除左右外都可以输入/输出物品；从右侧的&6&l能量接口&r处输入能量。以制铝为例，默认耗电 32 FE/t，持续 240 刻，共需 7,680 FE。",
 	"quest.twr.4785733C81711840.description.4": "你以后可能需要一个更大的家伙……",
 	"quest.twr.4785733C81711840.subtitle": "只是一个水缸加俩电极",
 	"quest.twr.47F9EC8C18040D6D.description.1": "这双雪鞋能让你在粉雪上行动，并在雪地中加快速度。",
@@ -651,7 +652,7 @@
 	"quest.twr.57A7C1A0DC906035.786B55C367FBB3FC.title": "冻河",
 	"quest.twr.57C83EF2BAA418AD.description.1": "从二阶能量塔开始，能量塔需要热传导介质才能发挥全部作用，不添加热传导介质和一阶能量塔无异。具体可以查看JEI页面。",
 	"quest.twr.57C83EF2BAA418AD.description.2": "添加水可以产生能量，但是对温度和能量塔范围没有增加。",
-	"quest.twr.57C83EF2BAA418AD.description.3": "添加蒸汽可以让二阶能量塔发挥它的最大作用，并且提升温度和范围。",
+	"quest.twr.57C83EF2BAA418AD.description.3": "添加蒸汽可以让二阶能量塔发挥它的最大作用，并且提升温度和范围。默认供热半径为一阶 16 格，二阶供足蒸汽后可达 24 格。种植时还要检查田地温度是否适合作物生长。",
 	"quest.twr.57C83EF2BAA418AD.subtitle": "更热",
 	"quest.twr.57C83EF2BAA418AD.title": "热传导介质",
 	"quest.twr.58037578505CB417.2662DFB12882A3A0.title": "冰川",
