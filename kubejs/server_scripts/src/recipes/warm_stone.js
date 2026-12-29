@@ -37,4 +37,14 @@ ServerEvents.recipes((event) => {
     ])
         .replaceIngredient("frostedheart:wooden_cup_drink", "frostedheart:wooden_cup")
         .id("the_winter_rescue:minecraft/crafting_shapeless/fill_hot_water_bag")
+
+    kubejs.shapeless(filledHotWaterBag, [
+        Ingredient.of(hotWaterBag)
+            .subtract(filledHotWaterBag.weakNBT())
+            // WearableThermalState writes both temperatures as floats.
+            .subtract(Item.of(hotWaterBag, '{"frostedheart:thermal_reservoir":{core_temperature_c:60.0f,surface_temperature_c:60.0f}}').weakNBT()),
+        "caupona:nail_soup"
+    ])
+        .replaceIngredient("caupona:nail_soup", "minecraft:bowl")
+        .id("the_winter_rescue:minecraft/crafting_shapeless/fill_hot_water_bag_from_bowl")
 })
