@@ -1879,6 +1879,37 @@ ServerEvents.recipes((event) => {
                 D: "create:fluid_pipe"
             }
         ],
+        [
+            "frostedheart:requester_chest", [
+                " R ",
+                "WCW"
+            ], {
+                W: "#forge:wires/copper",
+                C: "#forge:chests/wooden",
+                R: "minecraft:redstone"
+            }
+        ],
+        [
+            "frostedheart:supplier_chest", [
+                "WCW",
+                " R "
+            ], {
+                W: "#forge:wires/copper",
+                C: "#forge:chests/wooden",
+                R: "minecraft:redstone"
+            }
+        ],
+        [
+            "frostedheart:storage_chest", [
+                " W ",
+                "RC ",
+                " W "
+            ], {
+                W: "#forge:wires/copper",
+                C: "#forge:chests/wooden",
+                R: "minecraft:redstone"
+            }
+        ],
     ]
     addShapedRecipes.forEach((recipe, index) => {
         let [

@@ -1,0 +1,17 @@
+{
+  "type": "charcoal_pit:barrel",
+  "item_in": {
+    "item": "frostedheart:raw_lichen_powder"
+  },
+  "fluid_in": {
+    "fluid": "frostedheart:lime_water",
+    "amount": 5
+  },
+  "item_out": {
+    "item": "frostedheart:lichen_powder"
+  },
+  "flags": 1,
+  "in_amount": 1,
+  "out_amount": 1,
+  "time": 200
+}

@@ -21,7 +21,7 @@
 new Schema("stone_age:millstone")
     .simpleKey("result", "outputItem")
     .simpleKey("ingredient", "inputItem")
-    .simpleKey("secondResult", "outputItem")
+    .simpleKey("secondResult", "outputItem", null)
     .simpleKey("secondChance", "doubleNumber", 0.1)
     .simpleKey("activateCount", "doubleNumber", 1)
 /*

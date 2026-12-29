@@ -3,9 +3,7 @@
 @showTitle t="{scenario.twr.act}" st="{scenario.twr.survival}"
 @delay t=60
 {scenario.twr.vote}[r]
-[link l=guided]&e{scenario.twr.guided}&r[endlink][r]
-[link l=manual]&e{scenario.twr.manual}&r[endlink]
-@wc id=survival_guide
+@jump s=guide_choice
 
 @label name=manual
 @eval exp="personal.flags.twr_guided = 0"

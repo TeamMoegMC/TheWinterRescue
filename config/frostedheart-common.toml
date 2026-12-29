@@ -9,9 +9,9 @@
 
 #Restart the client or dedicated server after changing thermal runtime values.
 ["Thermal Runtime"]
-	#Sensible temperature half-life in game seconds for dormant Air and materials approaching natural temperature. Material latent heat is retained; no offline source simulation.
+	#Sensible temperature half-life in game seconds for dormant Air, pending heat, and non-phase solid materials approaching natural temperature. Material latent heat is retained; no offline source simulation.
 	#Range: 1.0 ~ 604800.0
-	dormantTemperatureHalfLifeSeconds = 30.0
+	dormantTemperatureHalfLifeSeconds = 1800.0
 	#Automatically use the whole-region coarse air grid when regional work exceeds its service allowance.
 	continuousAirOverloadProtection = true
 	#Soft allowance for summed active time of thermal tasks, in milliseconds per wall-clock second, shared across dimensions and workers. One period's allowance permits short bursts; idle time cannot accumulate more. Queue waits are excluded; preemption and GC during execution count. Control/cleanup can continue beyond the allowance. This is not a physical CPU-core limit; the legacy configuration key is retained.
@@ -28,9 +28,9 @@
 	#Effective Air mixing conductance in W/(block*K).
 	#Range: 0.001 ~ 1000000.0
 	airMixingWPerBlockK = 96.0
-	#Base conductance from exposed Air boundaries to natural temperature in W/K.
+	#Base conductance from exposed Air boundaries to natural temperature in W/K (divided by 32 m^2 reference opening area; default 640 gives 20 W/K per open-sky face).
 	#Range: 0.001 ~ 1.0E9
-	farFieldConductanceWPerK = 7747.2298793470545
+	farFieldConductanceWPerK = 640.0
 	#Total thermal power of a lit campfire in W.
 	#Range: 0.0 ~ 1.0E9
 	campfirePowerW = 8000.0
@@ -53,4 +53,7 @@
 	fireRadiantPowerW = 1000.0
 	#Enable the local 4x air mixing boost around eligible heat source outlets.
 	enableHeatSourceAirMixing = true
+	#Temperature and latent-progress half-life in game seconds for dormant phase-active materials (ice, thin ice, water, snow, icicles, lava, magma, and latent transition plateaus) and thin-ice cold crack repair.
+	#Range: 1.0 ~ 604800.0
+	dormantPhaseMaterialHalfLifeSeconds = 30.0
 

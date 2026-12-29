@@ -1,6 +1,10 @@
 {
   "structures": [
     {
+      "structure": "minecraft:igloo",
+      "weight": 1
+    },
+    {
       "structure": "the_winter_rescue:snow_rooms/snow_rooms",
       "weight": 1
     }
@@ -9,6 +13,6 @@
     "type": "minecraft:random_spread",
     "spacing": 32,
     "separation": 8,
-    "salt": 830331279
+    "salt": 14357618
   }
 }

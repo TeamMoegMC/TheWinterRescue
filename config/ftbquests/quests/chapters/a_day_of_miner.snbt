@@ -216,10 +216,6 @@
 			y: 1.0d
 		}
 		{
-			description: [
-				"{quest.twr.6F39341180466270.description.1}"
-				"{quest.twr.6F39341180466270.description.2}"
-			]
 			hide_dependency_lines: true
 			hide_text_until_complete: true
 			icon: "minecraft:coal"
