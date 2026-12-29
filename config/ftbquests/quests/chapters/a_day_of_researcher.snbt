@@ -141,7 +141,10 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["1938FC4AAD99137E" "3BBB2213C574F333"]
+			dependencies: [
+				"1938FC4AAD99137E"
+				"3BBB2213C574F333"
+			]
 			description: [
 				"{quest.twr.1340B00283A4D085.description.1}"
 				"{quest.twr.1340B00283A4D085.description.2}"

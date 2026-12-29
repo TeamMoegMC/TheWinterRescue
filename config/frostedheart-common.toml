@@ -56,9 +56,9 @@
 	#Temperature and latent-progress half-life in game seconds for dormant phase-active materials (ice, thin ice, water, snow, icicles, lava, magma, and latent transition plateaus) and thin-ice cold crack repair.
 	#Range: 1.0 ~ 604800.0
 	dormantPhaseMaterialHalfLifeSeconds = 30.0
-
-[Sled]
-	#Ticks to smoothly transition sled ground friction and forward acceleration. 20 ticks = 1 second; 0 switches immediately.
-	#Range: > 0
-	sledGroundTransitionTicks = 10
+	#Fraction of self-contact conductance at ordinary open simulation faces.
+	#Range: 0.0 ~ 1.0
+	boundaryConductanceScale = 0.25
+	#Apply elapsed-time cooling to stored heat. Re-enabling includes time since the saved sample.
+	enableDormantThermalDecay = false
 

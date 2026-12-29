@@ -270,7 +270,13 @@
 				"{quest.twr.3D5A81F06C9B27E4.description.3}"
 			]
 			hide_until_deps_visible: false
-			icon: "frostedheart:wolf_fur_jacket"
+			icon: {
+				Count: 1
+				id: "frostedheart:wolf_fur_jacket"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "3D5A81F06C9B27E4"
 			optional: true
 			subtitle: "{quest.twr.3D5A81F06C9B27E4.subtitle}"
