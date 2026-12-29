@@ -293,7 +293,7 @@ Reactors :[delay t=20][NoWait]&cNo response. &r[EndNoWait]Radio :[delay t=20][No
 （Checking out the ship...）
 @delay t=40
 @r
-（Press \[O\] to open the Journal. Select Crash Landing and click Claim rewards to collect your supplies.）
+（Press \[J\] to open the Journal. Select Crash Landing and click Claim rewards to collect your supplies.）
 @p
 
 @mobEffect e="frostedheart:insulation" a=0 t=6000 hide=1
@@ -377,7 +377,7 @@ Reactors :[delay t=20][NoWait]&cNo response. &r[EndNoWait]Radio :[delay t=20][No
 *departure
 @hudDialog show=1
 @showTitle t="Chapter 1 Act 1" st="Completed"
-I push the hatch open.[r]Press O for the Journal. Unclaimed supplies stay under Crash Landing. Open a linked quest to see what your team needs.[l]
+I push the hatch open.[r]Press J for the Journal. Unclaimed supplies stay under Crash Landing. Open a linked quest to see what your team needs.[l]
 @er
 @hudDialog show=0
 @displayTip id="sensible_temperature"

@@ -293,7 +293,7 @@
 （正在检查飞船。）
 @delay t=40
 @r
-（按 \[O\] 打开任务日志，选中「霜星迫降」，点击「领取奖励」取回物资。）
+（按 \[J\] 打开任务日志，选中「霜星迫降」，点击「领取奖励」取回物资。）
 @p
 
 @mobEffect e="frostedheart:insulation" a=0 t=6000 hide=1
@@ -377,7 +377,7 @@
 *departure
 @hudDialog show=1
 @showTitle t="第一章 第一节" st="已完成"
-我推开了舱门。[r]按 O 打开任务日志。未领取的物资会留在「霜星迫降」里。队伍可以从日志里打开对应的任务书页面。[l]
+我推开了舱门。[r]按 J 打开任务日志。未领取的物资会留在「霜星迫降」里。队伍可以从日志里打开对应的任务书页面。[l]
 @er
 @hudDialog show=0
 @displayTip id="sensible_temperature"
