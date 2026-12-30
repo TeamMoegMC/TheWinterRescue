@@ -16,6 +16,7 @@ These following folders are related to our project:
 4. `tips/lang` is in-game tips translation folder.
 5. `twr_quests/lang` is quest book translation folder.
 7. `twr_researches/lang` is research text translation folder.
+8. `twr_knowledge/lang` is knowledge text translation folder: ideas, research projects, results and the tag names they show.
 
 You are welcomed to contribute to these folders.
 
