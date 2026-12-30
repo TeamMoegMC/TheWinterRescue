@@ -576,5 +576,22 @@
   "knowledge.the_winter_rescue.generator_t2.heat_pipe_design": "输热管设计",
   "knowledge.the_winter_rescue.generator_t2.heat_pipe_design.body": "制作输热管，连接能量塔与用热设备。",
   "knowledge.the_winter_rescue.generator_t2.charger_design": "蒸汽充气机设计",
-  "knowledge.the_winter_rescue.generator_t2.charger_design.body": "制作蒸汽充气机，利用能量塔供给的热量加压。"
+  "knowledge.the_winter_rescue.generator_t2.charger_design.body": "制作蒸汽充气机，利用能量塔供给的热量加压。",
+  "knowledge.the_winter_rescue.heating_basin.idea.title": "加热处理",
+  "knowledge.the_winter_rescue.heating_basin.idea.body": "配料没错，机器也能转，工作盆里的原料却毫无变化。要是从下面加热呢？",
+  "knowledge.the_winter_rescue.heating_basin.basin": "观察工作盆",
+  "knowledge.the_winter_rescue.heating_basin.fire": "观察营火",
+  "knowledge.the_winter_rescue.heating_basin.link.hint1": "搅拌和压制都可以用同一种容器。",
+  "knowledge.the_winter_rescue.heating_basin.link.hint2": "想想平时用什么烤化冻土。",
+  "knowledge.the_winter_rescue.heating_basin.link.hint3": "分别观察工作盆和营火，再把两条记录联络起来。",
+  "knowledge.the_winter_rescue.heating_basin.project.title": "加热处理",
+  "knowledge.the_winter_rescue.heating_basin.project.body": "试着把冻土和生物质搅拌成泥土，比较两种热源的效果。",
+  "knowledge.the_winter_rescue.heating_basin.campfire.title": "用营火加热工作盆",
+  "knowledge.the_winter_rescue.heating_basin.campfire.method": "用实验记录本登记工作盆，在盆下点燃营火。给上方的动力搅拌机接通动力，向盆中投入一块冻土和一份生物质或泥炭，观察五秒。",
+  "knowledge.the_winter_rescue.heating_basin.campfire.conclusion": "营火能直接烤化冻土，隔着工作盆却不够热。现在可以用动力合成器试制烈焰人燃烧室了。",
+  "knowledge.the_winter_rescue.heating_basin.burner.title": "换用烈焰人燃烧室",
+  "knowledge.the_winter_rescue.heating_basin.burner.method": "保留盆中的原料。用动力合成器制作烈焰人燃烧室，替换盆下的营火，投入煤炭，等搅拌机完成加工。",
+  "knowledge.the_winter_rescue.heating_basin.burner.conclusion": "换了热源，冻土就化开了。保留设备和泥土，回绘图台定稿。",
+  "knowledge.the_winter_rescue.heating_basin.result.title": "工作盆加热技术",
+  "knowledge.the_winter_rescue.heating_basin.result.body": "可以制作烈焰人燃烧室。需要加热的搅拌和压制配方会在 JEI 中标出热源。"
 }

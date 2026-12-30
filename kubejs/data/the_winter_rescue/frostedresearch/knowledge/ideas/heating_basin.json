@@ -1,0 +1,19 @@
+{
+  "title": "knowledge.the_winter_rescue.heating_basin.idea.title",
+  "body": "knowledge.the_winter_rescue.heating_basin.idea.body",
+  "icon": [
+    "create:basin",
+    "minecraft:campfire"
+  ],
+  "projects": [
+    "the_winter_rescue:heating_basin"
+  ],
+  "acquisition": {
+    "chance": 1.0,
+    "triggers": [
+      {
+        "event": "frostedresearch:basin_needs_heat"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title": "knowledge.the_winter_rescue.heating_basin.result.title",
+  "body": "knowledge.the_winter_rescue.heating_basin.result.body",
+  "icon": "create:blaze_burner",
+  "result": {
+    "type": "design",
+    "id": "the_winter_rescue:basin_heating_design",
+    "recipes": [
+      "the_winter_rescue:mechanical_crafting/blaze_burner"
+    ]
+  }
+}

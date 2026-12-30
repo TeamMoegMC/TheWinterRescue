@@ -576,5 +576,22 @@
   "knowledge.the_winter_rescue.generator_t2.heat_pipe_design": "Heat pipe design",
   "knowledge.the_winter_rescue.generator_t2.heat_pipe_design.body": "Craft heat pipes to connect the generator to equipment.",
   "knowledge.the_winter_rescue.generator_t2.charger_design": "Steam charger design",
-  "knowledge.the_winter_rescue.generator_t2.charger_design.body": "Build a steam charger powered by heat from the generator."
+  "knowledge.the_winter_rescue.generator_t2.charger_design.body": "Build a steam charger powered by heat from the generator.",
+  "knowledge.the_winter_rescue.heating_basin.idea.title": "Heated Processing",
+  "knowledge.the_winter_rescue.heating_basin.idea.body": "The ingredients look right and the drive turns, but nothing happens in the basin. What if I heated it from below?",
+  "knowledge.the_winter_rescue.heating_basin.basin": "Observe a basin",
+  "knowledge.the_winter_rescue.heating_basin.fire": "Observe a campfire",
+  "knowledge.the_winter_rescue.heating_basin.link.hint1": "Mixing and compacting can use the same container.",
+  "knowledge.the_winter_rescue.heating_basin.link.hint2": "What do you use to thaw frozen soil over a fire?",
+  "knowledge.the_winter_rescue.heating_basin.link.hint3": "Observe a basin and a campfire and link the two records.",
+  "knowledge.the_winter_rescue.heating_basin.project.title": "Heated Processing",
+  "knowledge.the_winter_rescue.heating_basin.project.body": "Compare two heat sources while mixing frozen soil with biomass to make dirt.",
+  "knowledge.the_winter_rescue.heating_basin.campfire.title": "Heat the basin over a campfire",
+  "knowledge.the_winter_rescue.heating_basin.campfire.method": "Register the basin with the experiment notebook. Light a campfire underneath and power the mixer above. Put one frozen soil block and one biomass or peat in the basin. Watch for five seconds.",
+  "knowledge.the_winter_rescue.heating_basin.campfire.conclusion": "A campfire can thaw soil directly, but gives too little heat through the basin. You can now build a trial blaze burner in the mechanical crafters.",
+  "knowledge.the_winter_rescue.heating_basin.burner.title": "Try a blaze burner",
+  "knowledge.the_winter_rescue.heating_basin.burner.method": "Leave the ingredients in the basin. Use mechanical crafters to build a blaze burner, replace the campfire, feed it coal and wait for the mixer to finish.",
+  "knowledge.the_winter_rescue.heating_basin.burner.conclusion": "The stronger heat thawed the soil. Keep the equipment and soil and finish the design at the drawing desk.",
+  "knowledge.the_winter_rescue.heating_basin.result.title": "Basin Heating",
+  "knowledge.the_winter_rescue.heating_basin.result.body": "You can craft blaze burners. JEI now shows the heat source for heated mixing and compacting recipes."
 }
