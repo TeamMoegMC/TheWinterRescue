@@ -44,49 +44,48 @@
 		{
 			dependencies: ["391E30AD9CB7147F"]
 			description: [
-				"{quest.twr.507C594CBE4EDD30.description.1}"
-				"{quest.twr.507C594CBE4EDD30.description.2}"
-				"{quest.twr.507C594CBE4EDD30.description.3}"
+				"{quest.twr.6797ABA18548E56F.description.1}"
+				"{quest.twr.6797ABA18548E56F.description.2}"
+				"{quest.twr.6797ABA18548E56F.description.3}"
 			]
 			hide_until_deps_visible: false
 			icon: "frostedresearch:magnifying_glass"
-			id: "507C594CBE4EDD30"
+			id: "6797ABA18548E56F"
 			shape: "gear"
-			subtitle: "{quest.twr.507C594CBE4EDD30.subtitle}"
+			subtitle: "{quest.twr.6797ABA18548E56F.subtitle}"
 			tasks: [{
-				id: "6BFB50E612FEEFA8"
+				id: "4431B1011F64DE02"
 				item: "frostedresearch:magnifying_glass"
 				type: "item"
 			}]
-			title: "{quest.twr.507C594CBE4EDD30.title}"
+			title: "{quest.twr.6797ABA18548E56F.title}"
 			x: -8.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["507C594CBE4EDD30"]
+			dependencies: ["6797ABA18548E56F"]
 			description: [
-				"{quest.twr.56B3257EE1F12A5B.description.1}"
-				"{quest.twr.56B3257EE1F12A5B.description.2}"
+				"{quest.twr.6D6C04061B2A2DDC.description.1}"
+				"{quest.twr.6D6C04061B2A2DDC.description.2}"
 			]
 			hide_until_deps_visible: false
 			icon: "minecraft:lantern"
-			id: "56B3257EE1F12A5B"
+			id: "6D6C04061B2A2DDC"
 			shape: "gear"
-			subtitle: "{quest.twr.56B3257EE1F12A5B.subtitle}"
+			subtitle: "{quest.twr.6D6C04061B2A2DDC.subtitle}"
 			tasks: [{
-				id: "6969EBC707C9BA65"
+				id: "65B6394F013D4BD5"
 				type: "checkmark"
 			}]
-			title: "{quest.twr.56B3257EE1F12A5B.title}"
+			title: "{quest.twr.6D6C04061B2A2DDC.title}"
 			x: -6.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["56B3257EE1F12A5B"]
+			dependencies: ["6D6C04061B2A2DDC"]
 			description: [
 				"{quest.twr.1DE66DB6DF406019.description.1}"
 				"{quest.twr.1DE66DB6DF406019.description.2}"
-				"{quest.twr.1DE66DB6DF406019.description.3}"
 			]
 			hide_until_deps_visible: false
 			icon: "minecraft:string"
@@ -101,7 +100,7 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["56B3257EE1F12A5B"]
+			dependencies: ["6D6C04061B2A2DDC"]
 			description: [
 				"{quest.twr.7F486B43F356A348.description.1}"
 				"{quest.twr.7F486B43F356A348.description.2}"
@@ -111,7 +110,6 @@
 			icon: "supplementaries:globe_sepia"
 			id: "7F486B43F356A348"
 			shape: "hexagon"
-			subtitle: "{quest.twr.7F486B43F356A348.subtitle}"
 			tasks: [{
 				id: "5A41DB2E76C56FB9"
 				title: "{quest.twr.7F486B43F356A348.5A41DB2E76C56FB9.title}"
@@ -121,7 +119,7 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["56B3257EE1F12A5B"]
+			dependencies: ["6D6C04061B2A2DDC"]
 			description: [
 				"{quest.twr.1938FC4AAD99137E.description.1}"
 				"{quest.twr.1938FC4AAD99137E.description.2}"
@@ -147,7 +145,11 @@
 			]
 			description: [
 				"{quest.twr.1340B00283A4D085.description.1}"
+				"{quest.twr.1340B00283A4D085.description.6}"
 				"{quest.twr.1340B00283A4D085.description.2}"
+				"{quest.twr.1340B00283A4D085.description.3}"
+				"{quest.twr.1340B00283A4D085.description.4}"
+				"{quest.twr.1340B00283A4D085.description.5}"
 			]
 			hide_until_deps_visible: false
 			icon: {
@@ -195,6 +197,10 @@
 				"{quest.twr.4D3FCF56475C0CD7.description.3}"
 				"{quest.twr.4D3FCF56475C0CD7.description.4}"
 				"{quest.twr.4D3FCF56475C0CD7.description.5}"
+				"{quest.twr.4D3FCF56475C0CD7.description.6}"
+				"{quest.twr.4D3FCF56475C0CD7.description.7}"
+				"{quest.twr.4D3FCF56475C0CD7.description.8}"
+				"{quest.twr.4D3FCF56475C0CD7.description.9}"
 				"{image:twr_quests:textures/quest/research_game.png width:243 height:170 align:1 fit:true}"
 			]
 			hide_until_deps_visible: false
@@ -293,7 +299,7 @@
 			dependencies: ["5E2A94C17B3D08F6"]
 			description: [
 				"{quest.twr.37B4F2A2F05B5332.description.1}"
-				"{quest.twr.37B4F2A2F05B5332.description.2}"
+				"{quest.twr.37B4F2A2F05B5332.description.5}"
 			]
 			hide_until_deps_visible: false
 			icon: "frostedresearch:experiment_bench"
@@ -348,6 +354,8 @@
 			description: [
 				"{quest.twr.690B75C64EB9A7C1.description.1}"
 				"{quest.twr.690B75C64EB9A7C1.description.2}"
+				"{quest.twr.690B75C64EB9A7C1.description.3}"
+				"{quest.twr.690B75C64EB9A7C1.description.4}"
 			]
 			hide_until_deps_visible: false
 			icon: "minecraft:compass"
@@ -382,7 +390,7 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["507C594CBE4EDD30"]
+			dependencies: ["6797ABA18548E56F"]
 			description: [
 				"{quest.twr.6496F756C2514C7A.description.1}"
 				"{quest.twr.6496F756C2514C7A.description.2}"
