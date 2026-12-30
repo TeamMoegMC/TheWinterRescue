@@ -2,7 +2,8 @@
   "id": "vawt_prototype_one",
   "category": "tips.frostedheart.category.machine",
   "display": {
-    "onceOnly": true,
+    "onceOnly": false,
+    "pin": true,
     "displayTime": 14000,
     "displayItems": [
       {
