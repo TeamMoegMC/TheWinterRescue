@@ -267,7 +267,6 @@
 			description: [
 				"{quest.twr.3D5A81F06C9B27E4.description.1}"
 				"{quest.twr.3D5A81F06C9B27E4.description.2}"
-				"{quest.twr.3D5A81F06C9B27E4.description.3}"
 			]
 			hide_until_deps_visible: false
 			icon: {

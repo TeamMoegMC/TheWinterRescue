@@ -10,12 +10,7 @@
 	quests: [
 		{
 			dependencies: ["5808CFED17AE91D4"]
-			description: [
-				"{quest.twr.5D52744D5382A6CA.description.1}"
-				"{quest.twr.5D52744D5382A6CA.description.2}"
-				"{quest.twr.5D52744D5382A6CA.description.3}"
-				"{quest.twr.5D52744D5382A6CA.description.4}"
-			]
+			description: ["{quest.twr.5D52744D5382A6CA.description.1}"]
 			icon: "immersiveengineering:ingot_aluminum"
 			id: "5D52744D5382A6CA"
 			rewards: [{
@@ -95,6 +90,7 @@
 			description: [
 				"{quest.twr.4138E3A9915F811C.description.1}"
 				"{quest.twr.4138E3A9915F811C.description.2}"
+				"{quest.twr.4138E3A9915F811C.description.5}"
 				"{quest.twr.4138E3A9915F811C.description.3}"
 				"{quest.twr.4138E3A9915F811C.description.4}"
 			]
@@ -126,7 +122,10 @@
 		}
 		{
 			dependencies: ["4138E3A9915F811C"]
-			description: ["{quest.twr.3E9B5C2817F04AD6.description.1}"]
+			description: [
+				"{quest.twr.3E9B5C2817F04AD6.description.1}"
+				"{quest.twr.3E9B5C2817F04AD6.description.2}"
+			]
 			id: "3E9B5C2817F04AD6"
 			rewards: [{
 				id: "1B74E8C52A9F6D30"
@@ -183,10 +182,7 @@
 		}
 		{
 			dependencies: ["4785733C81711840"]
-			description: [
-				"{quest.twr.5808CFED17AE91D4.description.1}"
-				"{quest.twr.5808CFED17AE91D4.description.2}"
-			]
+			description: ["{quest.twr.5808CFED17AE91D4.description.1}"]
 			hide_until_deps_visible: false
 			id: "5808CFED17AE91D4"
 			rewards: [{
@@ -333,6 +329,7 @@
 			description: [
 				"{quest.twr.66A550B05F529CD5.description.1}"
 				"{quest.twr.66A550B05F529CD5.description.2}"
+				"{quest.twr.66A550B05F529CD5.description.3}"
 			]
 			hide_until_deps_visible: false
 			icon: "immersiveindustry:steam_turbine"
@@ -357,8 +354,8 @@
 				"{quest.twr.4785733C81711840.description.1}"
 				"{quest.twr.4785733C81711840.description.2}"
 				"{quest.twr.4785733C81711840.description.3}"
-				"{quest.twr.4785733C81711840.description.4}"
 				"{quest.twr.4785733C81711840.description.5}"
+				"{quest.twr.4785733C81711840.description.4}"
 			]
 			hide_until_deps_visible: false
 			id: "4785733C81711840"
@@ -380,10 +377,7 @@
 		}
 		{
 			dependencies: ["0019852CD6EC0354"]
-			description: [
-				"{quest.twr.104E63CD1BF438BC.description.1}"
-				"{quest.twr.104E63CD1BF438BC.description.2}"
-			]
+			description: ["{quest.twr.104E63CD1BF438BC.description.1}"]
 			hide_until_deps_visible: false
 			icon: "immersiveengineering:advanced_blast_furnace"
 			id: "104E63CD1BF438BC"
@@ -393,7 +387,6 @@
 				type: "xp"
 				xp: 10
 			}]
-			subtitle: "{quest.twr.104E63CD1BF438BC.subtitle}"
 			tasks: [{
 				count: 27L
 				id: "6396EC0E24BC0195"
@@ -451,6 +444,7 @@
 			description: [
 				"{quest.twr.18D8751ED2B62FF2.description.1}"
 				"{quest.twr.18D8751ED2B62FF2.description.2}"
+				"{quest.twr.18D8751ED2B62FF2.description.3}"
 			]
 			hide_until_deps_visible: false
 			icon: "immersiveengineering:metal_press"
@@ -472,6 +466,7 @@
 				"{quest.twr.0430A33A91D78414.description.1}"
 				"{quest.twr.0430A33A91D78414.description.2}"
 				"{quest.twr.0430A33A91D78414.description.3}"
+				"{quest.twr.0430A33A91D78414.description.4}"
 			]
 			hide_until_deps_visible: false
 			icon: "immersiveindustry:rotary_kiln"
@@ -493,6 +488,7 @@
 				"{quest.twr.144F3D2FC5F7F034.description.1}"
 				"{quest.twr.144F3D2FC5F7F034.description.2}"
 				"{quest.twr.144F3D2FC5F7F034.description.3}"
+				"{quest.twr.144F3D2FC5F7F034.description.4}"
 			]
 			hide_until_deps_visible: false
 			icon: "immersiveindustry:car_kiln"
@@ -527,12 +523,7 @@
 				"5D52744D5382A6CA"
 				"72C4E9A05D1B68F7"
 			]
-			description: [
-				"{quest.twr.117126848D33F71A.description.1}"
-				"{quest.twr.117126848D33F71A.description.2}"
-			]
 			id: "117126848D33F71A"
-			subtitle: "{quest.twr.117126848D33F71A.subtitle}"
 			tasks: [{
 				id: "47D33499FB456531"
 				item: "frostedheart:duralumin_ingot"
@@ -543,12 +534,8 @@
 		}
 		{
 			dependencies: ["117126848D33F71A"]
-			description: [
-				"{quest.twr.6E004B49C4A0312C.description.1}"
-				"{quest.twr.6E004B49C4A0312C.description.2}"
-			]
+			description: ["{quest.twr.6E004B49C4A0312C.description.1}"]
 			id: "6E004B49C4A0312C"
-			subtitle: "{quest.twr.6E004B49C4A0312C.subtitle}"
 			tasks: [{
 				id: "1BD81808B031EF45"
 				item: "immersiveengineering:heavy_engineering"

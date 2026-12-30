@@ -60,11 +60,7 @@
 				"71D389AF87847D7B"
 				"3A91A02EB59A7919"
 			]
-			description: [
-				"{quest.twr.0E27E31FF6145D05.description.1}"
-				"{quest.twr.0E27E31FF6145D05.description.2}"
-				"{quest.twr.0E27E31FF6145D05.description.3}"
-			]
+			description: ["{quest.twr.0E27E31FF6145D05.description.1}"]
 			icon: "immersiveengineering:blast_furnace"
 			id: "0E27E31FF6145D05"
 			shape: "gear"
@@ -322,10 +318,7 @@
 		}
 		{
 			dependencies: ["4CC5E16EFDE1368C"]
-			description: [
-				"{quest.twr.4600CF7553C26ED0.description.1}"
-				"{quest.twr.4600CF7553C26ED0.description.2}"
-			]
+			description: ["{quest.twr.4600CF7553C26ED0.description.1}"]
 			hide_until_deps_visible: false
 			id: "4600CF7553C26ED0"
 			rewards: [{
@@ -350,7 +343,6 @@
 			description: [
 				"{quest.twr.064ECF25B9B8962B.description.1}"
 				"{quest.twr.064ECF25B9B8962B.description.2}"
-				"{quest.twr.064ECF25B9B8962B.description.3}"
 			]
 			hide_until_deps_visible: false
 			id: "064ECF25B9B8962B"
@@ -380,10 +372,7 @@
 		}
 		{
 			dependencies: ["4CC5E16EFDE1368C"]
-			description: [
-				"{quest.twr.5845439CF721309F.description.1}"
-				"{quest.twr.5845439CF721309F.description.2}"
-			]
+			description: ["{quest.twr.5845439CF721309F.description.1}"]
 			id: "5845439CF721309F"
 			rewards: [{
 				id: "5312911893D9DC07"
@@ -403,10 +392,7 @@
 		}
 		{
 			dependencies: ["3E8F565DE61309B2"]
-			description: [
-				"{quest.twr.3549A50510878505.description.1}"
-				"{quest.twr.3549A50510878505.description.2}"
-			]
+			description: ["{quest.twr.3549A50510878505.description.1}"]
 			hide_until_deps_visible: false
 			id: "3549A50510878505"
 			rewards: [{
@@ -572,6 +558,7 @@
 				"{quest.twr.197308226CAE52C4.description.1}"
 				"{quest.twr.197308226CAE52C4.description.2}"
 				"{quest.twr.197308226CAE52C4.description.3}"
+				"{quest.twr.197308226CAE52C4.description.4}"
 			]
 			hide_until_deps_visible: false
 			id: "197308226CAE52C4"
@@ -609,11 +596,7 @@
 				"32A497C69C641D2B"
 			]
 			dependency_requirement: "one_completed"
-			description: [
-				"{quest.twr.17F033FB5ACAACFB.description.1}"
-				"{quest.twr.17F033FB5ACAACFB.description.2}"
-				"{quest.twr.17F033FB5ACAACFB.description.3}"
-			]
+			description: ["{quest.twr.17F033FB5ACAACFB.description.1}"]
 			hide_until_deps_visible: false
 			id: "17F033FB5ACAACFB"
 			rewards: [
@@ -647,6 +630,7 @@
 			description: [
 				"{quest.twr.279DA3B6F5DE7753.description.1}"
 				"{quest.twr.279DA3B6F5DE7753.description.2}"
+				"{quest.twr.279DA3B6F5DE7753.description.3}"
 			]
 			id: "279DA3B6F5DE7753"
 			shape: "gear"
@@ -691,6 +675,7 @@
 				"{quest.twr.1F94471C5310ECFA.description.1}"
 				"{quest.twr.1F94471C5310ECFA.description.2}"
 				"{quest.twr.1F94471C5310ECFA.description.3}"
+				"{quest.twr.1F94471C5310ECFA.description.4}"
 			]
 			id: "1F94471C5310ECFA"
 			rewards: [{
@@ -737,6 +722,7 @@
 				"{quest.twr.19038BB5A9E42055.description.2}"
 				"{quest.twr.19038BB5A9E42055.description.3}"
 				"{quest.twr.19038BB5A9E42055.description.4}"
+				"{quest.twr.19038BB5A9E42055.description.5}"
 			]
 			hide_until_deps_visible: false
 			icon: "immersiveindustry:crucible"
@@ -781,11 +767,7 @@
 				"4548F432A872DA92"
 				"064ECF25B9B8962B"
 			]
-			description: [
-				"{quest.twr.6738A3C34A872FED.description.1}"
-				"{quest.twr.6738A3C34A872FED.description.2}"
-				"{quest.twr.6738A3C34A872FED.description.3}"
-			]
+			description: ["{quest.twr.6738A3C34A872FED.description.1}"]
 			id: "6738A3C34A872FED"
 			shape: "gear"
 			subtitle: "{quest.twr.6738A3C34A872FED.subtitle}"
@@ -962,11 +944,6 @@
 		}
 		{
 			dependencies: ["4548F432A872DA92"]
-			description: [
-				"{quest.twr.55BE6F159CF89342.description.1}"
-				"{quest.twr.55BE6F159CF89342.description.2}"
-				"{quest.twr.55BE6F159CF89342.description.3}"
-			]
 			icon: "minecraft:dandelion"
 			id: "55BE6F159CF89342"
 			shape: "gear"
@@ -1118,8 +1095,8 @@
 			dependencies: ["32A497C69C641D2B"]
 			description: [
 				"{quest.twr.2659A48FDF01B1B7.description.1}"
-				"{quest.twr.2659A48FDF01B1B7.description.3}"
 				"{quest.twr.2659A48FDF01B1B7.description.2}"
+				"{quest.twr.2659A48FDF01B1B7.description.3}"
 			]
 			hide_until_deps_visible: false
 			id: "2659A48FDF01B1B7"
@@ -1221,6 +1198,7 @@
 			description: [
 				"{quest.twr.64BD0FE7784B0BEB.description.1}"
 				"{quest.twr.64BD0FE7784B0BEB.description.2}"
+				"{quest.twr.64BD0FE7784B0BEB.description.3}"
 			]
 			hide_dependency_lines: true
 			icon: "frostedresearch:mechanical_calculator"

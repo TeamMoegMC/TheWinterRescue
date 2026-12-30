@@ -163,18 +163,20 @@
   "item.frostedheart.straw_briquette_red_mushroom.tooltip.condition2": "当另一只手持刀时",
   "item.frostedheart.straw_briquette_red_mushroom.tooltip.behaviour2": "长按右键收获蘑菇。",
 
-  "item.frostedresearch.quill_and_ink.tooltip.summary": "一支简陋的笔，不过写得了_蝇头小字_，难算的题都靠它。",
-  "item.frostedresearch.charcoal.tooltip.summary": "一截炭条，配块石板，_简单的题_都能划拉着算出来。",
+  "item.frostedresearch.quill_and_ink.tooltip.summary": "一支简陋的笔，但足以进行_高级演算_。",
+  "item.frostedresearch.charcoal.tooltip.summary": "一块用于涂写的碳条，足以进行_简易演算。",
 
   "block.frostedresearch.drawing_desk.tooltip.summary": "一张舒适的木桌，适合书写、绘图，也可趴着打盹。",
   "block.frostedresearch.drawing_desk.tooltip.condition1": "在双手温暖的时候右击时",
   "block.frostedresearch.drawing_desk.tooltip.behaviour1": "打开_科学研究_界面。",
 
-  "block.frostedresearch.mechanical_calculator.tooltip.summary": "由旋转动力驱动的优雅_计算机_。如今的研究都靠手算，它暂时派不上用场。",
-  "block.frostedresearch.mechanical_calculator.tooltip.condition1": "接上64 RPM以内的旋转动力时",
-  "block.frostedresearch.mechanical_calculator.tooltip.behaviour1": "咔哒咔哒地_数到一百_，然后歇着。",
-  "block.frostedresearch.mechanical_calculator.tooltip.condition2": "数满后右击",
-  "block.frostedresearch.mechanical_calculator.tooltip.behaviour2": "_归零_，再数一遍。",
+  "//block.frostedresearch.mechanical_calculator.tooltip.summary": "由旋转动力驱动的优雅_计算机_。",
+  "//block.frostedresearch.mechanical_calculator.tooltip.condition1": "当连接64 RPM旋转动力时",
+  "//block.frostedresearch.mechanical_calculator.tooltip.behaviour1": "生成_研究点数_。",
+  "//block.frostedresearch.mechanical_calculator.tooltip.condition2": "当运作时右击",
+  "//block.frostedresearch.mechanical_calculator.tooltip.behaviour2": "为_当前研究_收集_研究点数_。",
+  "//block.frostedresearch.mechanical_calculator.tooltip.condition3": "当佩戴护目镜检查时",
+  "//block.frostedresearch.mechanical_calculator.tooltip.behaviour3": "显示_工作状态_和_储存的研究点数_。",
 
   "block.frostedheart.steam_core.tooltip.summary": "利用高压蒸汽提供机械应力的小型蒸汽引擎。",
   "block.frostedheart.steam_core.tooltip.condition1": "当连接高压蒸汽时",
@@ -212,7 +214,13 @@
   "block.minecraft.campfire.tooltip.condition2": "被点燃时。",
   "block.minecraft.campfire.tooltip.behaviour2": "保持温和火焰，用于烹饪和休息。",
 
-  "item.frostedresearch.rubbing_tool.tooltip.summary": "旧研究留下的记录簿，现在用不上了。",
+  "//item.frostedresearch.rubbing_tool.tooltip.summary": "用于自动收集_研究点数_的记录簿。",
+  "//item.frostedresearch.rubbing_tool.tooltip.condition1": "当开始研究后放入绘图台检验时",
+  "//item.frostedresearch.rubbing_tool.tooltip.behaviour1": "和_当前研究_进行绑定。",
+  "//item.frostedresearch.rubbing_tool.tooltip.condition2": "当装载在机械手上时",
+  "//item.frostedresearch.rubbing_tool.tooltip.behaviour2": "收集所对_计算器_内储存的_所有研究点数_，最多五次。",
+  "//item.frostedresearch.rubbing_tool.tooltip.condition3": "当收集了一定研究点数后再次检验时",
+  "//item.frostedresearch.rubbing_tool.tooltip.behaviour3": "将收集的研究点数作用到_当前研究_上。",
 
   "block.minecraft.mud.tooltip.summary": "富含水分的粘稠土壤，常由各类冻土融化形成。",
   "block.minecraft.mud.tooltip.condition1": "当用锄头右击时",

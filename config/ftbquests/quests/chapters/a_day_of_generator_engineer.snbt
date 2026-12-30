@@ -82,10 +82,9 @@
 			]
 			description: [
 				"{quest.twr.2D570AD59FE2D6E1.description.1}"
-				"{quest.twr.2D570AD59FE2D6E1.description.4}"
-				"{quest.twr.2D570AD59FE2D6E1.description.5}"
 				"{quest.twr.2D570AD59FE2D6E1.description.2}"
 				"{quest.twr.2D570AD59FE2D6E1.description.3}"
+				"{quest.twr.2D570AD59FE2D6E1.description.4}"
 			]
 			hide_until_deps_visible: false
 			icon: "frostedheart:generator_t2"
@@ -151,6 +150,7 @@
 				"{quest.twr.4BBE69E2E2A4276F.description.1}"
 				"{quest.twr.4BBE69E2E2A4276F.description.2}"
 				"{quest.twr.4BBE69E2E2A4276F.description.3}"
+				"{quest.twr.4BBE69E2E2A4276F.description.4}"
 			]
 			icon: "frostedheart:radiator"
 			id: "4BBE69E2E2A4276F"
@@ -185,6 +185,7 @@
 			description: [
 				"{quest.twr.58912971B356779C.description.1}"
 				"{quest.twr.58912971B356779C.description.2}"
+				"{quest.twr.58912971B356779C.description.3}"
 			]
 			id: "58912971B356779C"
 			rewards: [{
@@ -211,6 +212,8 @@
 			description: [
 				"{quest.twr.2E54EBA4E016412C.description.1}"
 				"{quest.twr.2E54EBA4E016412C.description.2}"
+				"{quest.twr.2E54EBA4E016412C.description.3}"
+				"{quest.twr.2E54EBA4E016412C.description.4}"
 			]
 			id: "2E54EBA4E016412C"
 			rewards: [{
@@ -391,8 +394,8 @@
 			description: [
 				"{quest.twr.573841FD8018D4B1.description.1}"
 				"{quest.twr.573841FD8018D4B1.description.2}"
-				"{quest.twr.573841FD8018D4B1.description.4}"
 				"{quest.twr.573841FD8018D4B1.description.3}"
+				"{quest.twr.573841FD8018D4B1.description.4}"
 			]
 			hide_until_deps_visible: false
 			icon: "frostedheart:generator_core_t1"
@@ -417,6 +420,18 @@
 				"{quest.twr.7627D80D3091F54C.description.4}"
 				"{quest.twr.7627D80D3091F54C.description.5}"
 				"{quest.twr.7627D80D3091F54C.description.6}"
+				"{quest.twr.7627D80D3091F54C.description.7}"
+				"{quest.twr.7627D80D3091F54C.description.8}"
+				"{quest.twr.7627D80D3091F54C.description.9}"
+				"{quest.twr.7627D80D3091F54C.description.10}"
+				"{quest.twr.7627D80D3091F54C.description.11}"
+				"{quest.twr.7627D80D3091F54C.description.12}"
+				"{quest.twr.7627D80D3091F54C.description.13}"
+				"{quest.twr.7627D80D3091F54C.description.14}"
+				"{quest.twr.7627D80D3091F54C.description.15}"
+				"{quest.twr.7627D80D3091F54C.description.16}"
+				"{quest.twr.7627D80D3091F54C.description.17}"
+				"{quest.twr.7627D80D3091F54C.description.18}"
 			]
 			id: "7627D80D3091F54C"
 			rewards: [
@@ -476,6 +491,8 @@
 			description: [
 				"{quest.twr.047F11A29F16A270.description.1}"
 				"{quest.twr.047F11A29F16A270.description.2}"
+				"{quest.twr.047F11A29F16A270.description.4}"
+				"{quest.twr.047F11A29F16A270.description.3}"
 			]
 			id: "047F11A29F16A270"
 			rewards: [{

@@ -163,19 +163,21 @@
   "item.frostedheart.straw_briquette_red_mushroom.tooltip.condition2": "When Holding With Knife On Other Hand",
   "item.frostedheart.straw_briquette_red_mushroom.tooltip.behaviour2": "Hold R-Click to harvest mushroom.",
 
-  "item.frostedresearch.quill_and_ink.tooltip.summary": "A crude pen, but fine enough for the _Hard Sums_.",
+  "item.frostedresearch.quill_and_ink.tooltip.summary": "A crude pen, but suffices to write _advanced problems_.",
 
-  "item.frostedresearch.charcoal.tooltip.summary": "A stick of charcoal. With a slab of stone it does for all the _Easy Sums_.",
+  "item.frostedresearch.charcoal.tooltip.summary": "A piece of carbon to scratch _simple problems_.",
 
   "block.frostedresearch.drawing_desk.tooltip.summary": "A comfortable wooden desk suitable for writing, drawing, or even taking a nap on.",
   "block.frostedresearch.drawing_desk.tooltip.condition1": "When right-clicked with warm hands",
   "block.frostedresearch.drawing_desk.tooltip.behaviour1": "Opens the _Scientific Research_ interface.",
 
-  "block.frostedresearch.mechanical_calculator.tooltip.summary": "An elegant _Computer_ powered by rotation. Studies are worked out by hand these days, so it has nothing to do for now.",
-  "block.frostedresearch.mechanical_calculator.tooltip.condition1": "When Turned At Up To 64 RPM",
-  "block.frostedresearch.mechanical_calculator.tooltip.behaviour1": "_Counts To A Hundred_, clacking all the way, then rests.",
-  "block.frostedresearch.mechanical_calculator.tooltip.condition2": "When R-Clicked Once Full",
-  "block.frostedresearch.mechanical_calculator.tooltip.behaviour2": "_Clears The Count_ and starts over.",
+  "//block.frostedresearch.mechanical_calculator.tooltip.summary": "An elegant _Computer_ powered by rotational power.",
+  "//block.frostedresearch.mechanical_calculator.tooltip.condition1": "When Connected With 64 RPM Rotational Power",
+  "//block.frostedresearch.mechanical_calculator.tooltip.behaviour1": "Generates _Research Points_.",
+  "//block.frostedresearch.mechanical_calculator.tooltip.condition2": "When R-Clicked While Working",
+  "//block.frostedresearch.mechanical_calculator.tooltip.behaviour2": "Collects _Research Points_ for _Current Research_.",
+  "//block.frostedresearch.mechanical_calculator.tooltip.condition3": "When Inspected With Goggles",
+  "//block.frostedresearch.mechanical_calculator.tooltip.behaviour3": "Shows _Working Status_ and _Stored Research Points_.",
 
   "block.frostedheart.steam_core.tooltip.summary": "A small steam engine that uses high-pressure steam to provide mechanical stress.",
   "block.frostedheart.steam_core.tooltip.condition1": "When Connected to High Pressure Steam",
@@ -213,7 +215,13 @@
   "block.minecraft.campfire.tooltip.condition2": "When ignited.",
   "block.minecraft.campfire.tooltip.behaviour2": "Maintains a gentle flame for cooking and resting.",
 
-  "item.frostedresearch.rubbing_tool.tooltip.summary": "A record book from the old way of doing research. It has no use any more.",
+  "//item.frostedresearch.rubbing_tool.tooltip.summary": "A Rubbing Tool for auto-collecting Research Points.",
+  "//item.frostedresearch.rubbing_tool.tooltip.condition1": "When Inspected in Drawing Desk after Research started",
+  "//item.frostedresearch.rubbing_tool.tooltip.behaviour1": "Binds with _Current Research_",
+  "//item.frostedresearch.rubbing_tool.tooltip.condition2": "When Installed on Mechanical Arm",
+  "//item.frostedresearch.rubbing_tool.tooltip.behaviour2": "Collects _All Research Points_ stored in the facing _Calculator_.",
+  "//item.frostedresearch.rubbing_tool.tooltip.condition3": "When Collected Enough Research Points and Inspected Again",
+  "//item.frostedresearch.rubbing_tool.tooltip.behaviour3": "Applies the collected Research Points to Current Research.",
 
   "block.minecraft.mud.tooltip.summary": "Sticky dirt with abundance of water, often formed from melting various dirt permafrost.",
   "block.minecraft.mud.tooltip.condition1": "When Tilled With Hoe",

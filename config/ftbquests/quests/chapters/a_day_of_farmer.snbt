@@ -296,6 +296,9 @@
 				"{quest.twr.027E793362A7ECBE.description.1}"
 				"{quest.twr.027E793362A7ECBE.description.2}"
 				"{quest.twr.027E793362A7ECBE.description.3}"
+				"{quest.twr.027E793362A7ECBE.description.4}"
+				"{quest.twr.027E793362A7ECBE.description.5}"
+				"{quest.twr.027E793362A7ECBE.description.6}"
 			]
 			hide_dependency_lines: false
 			icon: "frostedheart:incubator"
