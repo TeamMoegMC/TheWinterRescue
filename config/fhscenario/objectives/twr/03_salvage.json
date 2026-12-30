@@ -1,0 +1,29 @@
+{
+  "name": "{quest.twr.32E5D942F1FE8645.title}",
+  "category": "{scenario.twr.chapter}",
+  "team": true,
+  "ftb_quest": "32E5D942F1FE8645",
+  "participant_flag": "twr_guided",
+  "icon": "minecraft:flint",
+  "description": "{quest.twr.32E5D942F1FE8645.description.1}",
+  "visible_when": {"type": "quest_ready"},
+  "initial": "survival",
+  "stages": {
+    "survival": {
+      "triggers": [
+        {
+          "id": "complete",
+          "name": "{scenario.twr.salvage}",
+          "condition": {"type": "quest_complete"}
+        },
+        {
+          "id": "narrate",
+          "visible": false,
+          "mode": "event",
+          "condition": {"type": "delay", "ticks": 1},
+          "script": "chapter1_act2#salvage"
+        }
+      ]
+    }
+  }
+}

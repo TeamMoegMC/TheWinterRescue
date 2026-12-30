@@ -1,0 +1,33 @@
+{
+  "name": "{quest.twr.56E5FD2809882B5F.title}",
+  "category": "{scenario.twr.chapter}",
+  "team": true,
+  "ftb_quest": "56E5FD2809882B5F",
+  "participant_flag": "twr_landed",
+  "icon": "minecraft:book",
+  "description": "{quest.twr.56E5FD2809882B5F.description.1}",
+  "visible_when": {"type": "quest_ready"},
+  "initial": "briefing",
+  "stages": {
+    "briefing": {
+      "triggers": [
+        {
+          "id": "vote",
+          "name": "{scenario.twr.read}",
+          "condition": {"type": "flag", "name": "twr_landed", "scope": "personal"},
+          "script": "chapter1_act2#briefing",
+          "next": "manual"
+        }
+      ]
+    },
+    "manual": {
+      "triggers": [
+        {
+          "id": "checkmark",
+          "name": "{scenario.twr.checkmark}",
+          "condition": {"type": "quest_complete"}
+        }
+      ]
+    }
+  }
+}

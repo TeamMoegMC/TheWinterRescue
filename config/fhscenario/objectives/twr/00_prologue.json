@@ -1,0 +1,68 @@
+{
+  "name": "{scenario.twr.prologue}",
+  "category": "{scenario.twr.chapter_one}",
+  "team": false,
+  "icon": "minecraft:compass",
+  "description": "{scenario.twr.crash}",
+  "initial": "awakening",
+  "stages": {
+    "awakening": {
+      "triggers": [
+        {
+          "id": "awakening",
+          "name": "{scenario.twr.awakening}",
+          "trigger": "frostedheart:player_start",
+          "script": "prelogue#awakening",
+          "next": "diagnostics"
+        }
+      ]
+    },
+    "diagnostics": {
+      "triggers": [
+        {
+          "id": "diagnostics",
+          "name": "{scenario.twr.diagnostics}",
+          "condition": {"type": "delay", "ticks": 1},
+          "script": "prelogue#diagnostics",
+          "next": "supplies"
+        }
+      ]
+    },
+    "supplies": {
+      "triggers": [
+        {
+          "id": "supplies",
+          "name": "{scenario.twr.supplies}",
+          "condition": {"type": "delay", "ticks": 1},
+          "script": "prelogue#supplies",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "frostedheart:iron_bottle",
+              "nbt": {
+                "Damage": 0,
+                "Fluid": {"FluidName": "frostedheart:purified_water", "Amount": 1000}
+              }
+            },
+            {"type": "item", "item": "minecraft:iron_shovel"},
+            {"type": "item", "item": "frostedheart:magnesium_nugget", "count": 3},
+            {"type": "item", "item": "frostedheart:military_rations", "count": 16},
+            {"type": "item", "item": "frostedheart:rabbit_fur_gloves"}
+          ],
+          "next": "departure"
+        }
+      ]
+    },
+    "departure": {
+      "triggers": [
+        {
+          "id": "departure",
+          "name": "{scenario.twr.departure}",
+          "condition": {"type": "delay", "ticks": 1},
+          "script": "prelogue#departure",
+          "next": "$complete"
+        }
+      ]
+    }
+  }
+}

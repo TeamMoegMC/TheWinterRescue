@@ -1,43 +1,136 @@
-@eval var=chapter1act2 exp=1
-@act a=act2 c=chapter1
+*briefing
+@hudDialog show=1
+@showTitle t="{scenario.twr.act}" st="{scenario.twr.survival}"
+@delay t=60
+{scenario.twr.vote}[r]
+[link l=guided]&e{scenario.twr.guided}&r[endlink][r]
+[link l=manual]&e{scenario.twr.manual}&r[endlink]
+@wc id=survival_guide
 
-# Starting
-@call s="chapter1_act2_title.ks"
+@label name=manual
+@eval exp="personal.flags.twr_guided = 0"
+@er
+@hudDialog show=1
+{scenario.twr.book}[l]
+@er
+@hudDialog show=0
+@end
 
-@call s="quest:56E5FD2809882B5F?call" n=chapter_guide
+@label name=guided
+@er
+@hudDialog show=1
+{quest.twr.56E5FD2809882B5F.description.1}[p]
+{scenario.twr.journal}[l]
+@er
+@hudDialog show=0
+@eval exp="personal.flags.twr_guided = 1"
+@end next=$complete
 
-@call s="quest:32E5D942F1FE8645?call" n=garbage
+*salvage
+@hudDialog show=1
+{quest.twr.32E5D942F1FE8645.description.1}[l]
+@er
+@hudDialog show=0
+@end
 
-@call s="quest:14D7D98FC5264B03?call" n=knife
+*knife
+@hudDialog show=1
+{quest.twr.14D7D98FC5264B03.description.1}[l]
+@er
+@hudDialog show=0
+@end
 
-@call s="quest:1233EF3CDF5E33F8?call" n=tinder
+*tinder
+@hudDialog show=1
+{quest.twr.1233EF3CDF5E33F8.description.1}[l]
+@er
+@hudDialog show=0
+@end
 
-@call s="quest:1D7F2824DAF3BB7B?call" n=drying
+*drying
+@hudDialog show=1
+{quest.twr.1D7F2824DAF3BB7B.description.1}[l]
+@er
+@hudDialog show=0
+@end
 
-@call s="quest:29BC87594650152D?call" n=straw
+*rope
+@hudDialog show=1
+{quest.twr.4B6FFA5A9140019F.description.1}[l]
+@er
+@hudDialog show=0
+@end
 
-@call s="quest:4B6FFA5A9140019F?call" n=grass_lead
+*axe
+@hudDialog show=1
+{quest.twr.6B7D4F59C921C1FC.description.1}[l]
+@er
+@hudDialog show=0
+@end
 
-@call s="quest:6B7D4F59C921C1FC?call" n=axe
+*ignition
+@hudDialog show=1
+{quest.twr.3B7B7A0BC0CF3CE0.description.1}[p]
+{quest.twr.3B7B7A0BC0CF3CE0.description.2}[l]
+@er
+@hudDialog show=0
+@end
 
-@call s="quest:3B7B7A0BC0CF3CE0?call" n=ignition
+*campfire
+@hudDialog show=1
+{quest.twr.20E34B234337C28A.description.1}[l]
+@er
+@hudDialog show=0
+@end
 
-@call s="quest:20E34B234337C28A?call" n=campfire
+*pickaxe
+@hudDialog show=1
+{quest.twr.45E2EF843333B846.description.1}[l]
+@er
+@hudDialog show=0
+@end
 
-@call s="quest:45E2EF843333B846?call" n=pickaxes
+*cobblestone
+@hudDialog show=1
+{quest.twr.1837531DB19C9023.description.1}[l]
+@er
+@hudDialog show=0
+@end
 
-@call s="quest:1837531DB19C9023?call" n=cooblestones
+*stone
+@hudDialog show=1
+{quest.twr.4BD8236FEEBD7D3A.description.1}[p]
+{quest.twr.4BD8236FEEBD7D3A.description.2}[l]
+@er
+@hudDialog show=0
+@end
 
-@call s="quest:4BD8236FEEBD7D3A?call" n=stones
+*stump
+@hudDialog show=1
+{quest.twr.7E3F0C805E2BBB9F.description.1}[l]
+@er
+@hudDialog show=0
+@end
 
-@call s="quest:7E3F0C805E2BBB9F?call" n=stump
+*planks
+@hudDialog show=1
+{quest.twr.19603323EAAFF726.description.1}[l]
+@er
+@hudDialog show=0
+@end
 
-@call s="quest:19603323EAAFF726?call" n=planks
+*crafting
+@hudDialog show=1
+{quest.twr.03A553EBD453466A.description.1}[l]
+@er
+@hudDialog show=0
+@end
 
-@call s="quest:03A553EBD453466A?call" n=crafting
-
-@label name=ending
-@p
-@call s=chapter1_act2_end
-# Must add this
-@p
+*ending
+@hudDialog show=1
+{scenario.twr.ending}[p]
+{scenario.twr.next}[l]
+@er
+@hudDialog show=0
+@showTitle t="{scenario.twr.act}" st="{scenario.twr.done}"
+@end

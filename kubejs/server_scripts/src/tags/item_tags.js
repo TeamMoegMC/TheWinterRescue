@@ -794,7 +794,21 @@ ServerEvents.tags("item", (event) => {
         'kubejs:sawdust_rye_dough'
     ])
 
-    event.add("minecraft:logs", [
-         'frostedheart:jack_pine_log'
+    event.add("minecraft:logs_that_burn", [
+        'frostedheart:jack_pine_log',
+        'caupona:walnut_log',
+        'caupona:walnut_wood',
+        'caupona:stripped_walnut_log',
+        'caupona:stripped_walnut_wood',
+        'caupona:fig_log',
+        'caupona:wolfberry_log'
+    ])
+
+    event.add("minecraft:saplings", [
+        'frostedheart:jack_pine_sapling'
+    ])
+
+    event.add("minecraft:leaves", [
+        'frostedheart:jack_pine_leaves'
     ])
 })

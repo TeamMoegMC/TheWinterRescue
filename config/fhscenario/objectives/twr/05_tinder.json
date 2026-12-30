@@ -1,0 +1,29 @@
+{
+  "name": "{quest.twr.1233EF3CDF5E33F8.title}",
+  "category": "{scenario.twr.chapter}",
+  "team": true,
+  "ftb_quest": "1233EF3CDF5E33F8",
+  "participant_flag": "twr_guided",
+  "icon": "kubejs:plant_fibre",
+  "description": "{quest.twr.1233EF3CDF5E33F8.description.1}",
+  "visible_when": {"type": "quest_ready"},
+  "initial": "survival",
+  "stages": {
+    "survival": {
+      "triggers": [
+        {
+          "id": "complete",
+          "name": "{scenario.twr.tinder}",
+          "condition": {"type": "quest_complete"}
+        },
+        {
+          "id": "narrate",
+          "visible": false,
+          "mode": "event",
+          "condition": {"type": "delay", "ticks": 1},
+          "script": "chapter1_act2#tinder"
+        }
+      ]
+    }
+  }
+}

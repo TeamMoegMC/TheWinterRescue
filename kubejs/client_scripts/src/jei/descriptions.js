@@ -18,12 +18,13 @@ JEIEvents.information((event) => {
     ];
     recipes.forEach((recipe) => {
         recipe.items.forEach((item) => {
-            event.add(item, recipe.description);
+            event.addItem(item, recipe.description);
         })
     })
 
-    serverItemsToHide.forEach((item) => {
-        event.add(item, Text.translate("info.jei.the_winter_rescue.disabled")
-        )
+    global.DISABLED_ITEM.forEach((item) => {
+        if (!Item.of(item).isEmpty()) {
+            event.addItem(item, [Text.translate("info.jei.the_winter_rescue.disabled")])
+        }
     })
 })

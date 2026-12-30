@@ -1,7 +1,7 @@
 # 1.20 建筑结构与遗迹生成
 
-- 状态：结构 JSON、标签、模板池及本地 NBT 文件引用已核对；未进行自然生成或结构放置实测。
-- 最后核对：2026-11-14；TWR `1.20` 配置基线 `826284a7`，FH 本地源码/资源 `4853812fa`。
+- 状态：已核对结构配置和模板引用。Forge GameTest 已验证中继站和两种废弃灯塔的金属板放置，未实测完整整合包自然生成。
+- 最后核对：2026-12-26 核对起始池、锈蚀金属板，以及雪屋和中继站的频率。其余配置沿用 2026-11-14 的 TWR `826284a7` 和 FH `4853812fa` 基线。
 - 范围：TWR 自定义自然结构、原版结构覆盖及其与模组资源的关系，不是城镇建筑房间判定或玩家多方块搭建说明。
 - 锚点：`worldgen/structure`、`structure_set`、`template_pool`、`tags/worldgen/biome/has_structure`、`structures/*.nbt`。
 
@@ -21,9 +21,15 @@
 | beach/whale | 64 / 32 | 830331279 | #the_winter_rescue:has_structure/whale | -1 | none |
 | wood/wood | 32 / 8 | 450026132 | #the_winter_rescue:has_structure/wood | 0 | beard_box |
 | stone/stone | 32 / 8 | 771843370 | #the_winter_rescue:has_structure/stone | 0 | beard_box |
-| snow_rooms/snow_rooms | 32 / 8 | 830331279 | #the_winter_rescue:has_structure/snow_rooms | 0 | none |
+| snow_rooms/snow_rooms | 32 / 8，与原版 igloo 共用 | 14357618 | #the_winter_rescue:has_structure/snow_rooms | 0 | none |
 | observatory | 10 / 8 | 92019 | the_winter_rescue:nature/slabback_massif | -1 | beard_thin |
-| wireless_power_relay_station | 48 / 32 | 92020 | #the_winter_rescue:has_structure/snow_rooms | -4 | none |
+| wireless_power_relay_station | 68 / 16 | 92020 | #the_winter_rescue:has_structure/snow_rooms | -4 | none |
+
+雪屋没有单独的结构集。它和原版 `minecraft:igloo` 一起放在覆盖后的 [minecraft:igloos](../../kubejs/data/minecraft/worldgen/structure_set/igloos.json) 里，权重各 1，每格最多生成其中一种。
+
+spacing 与 separation 的差是候选点在每格内的随机范围。差值小时候选点集中在格子一角，世界原点附近每次都会有一座。中继站原为 48 / 32，不计群系时离原点 400 格内必有一座，改为 68 / 16 后约为 27%。
+
+`slabback_massif` 不在当前 `world_preset/normal.json` 的群系源里，观测站不会自然生成。
 
 所有结构集使用 `minecraft:random_spread`，单条结构权重为 1。spacing 是候选分布网格参数，不表示每隔相同方块距离必有建筑；separation 也不能直接当作任意两座成品边缘的最小间距。群系、高度、地形和拼图放置仍影响成功率，不能据 spacing 单独给出实测稀有度。
 
@@ -57,6 +63,12 @@ TWR 自定义 [has_structure 标签](../../kubejs/data/the_winter_rescue/tags/wo
 
 `destroyed_generator/start_pool` 和 `side_pool` 也有 FH 废塔、烧毁房屋/研究所/仓库模板引用，但本包未提供对应的同名自然 structure/structure_set。仅凭池存在不能认定废塔按固定间距自然刷新，需继续核对实际 FH 或剧情调用入口。
 
+### 灯塔和中继站的锈蚀金属板
+
+两份[废弃灯塔模板](../../kubejs/data/the_winter_rescue/structures/lighthouse)中，`lighthouse_abd_l` 有 427 格金属板整块，`lighthouse_abd_m` 有 246 格。FH 的 `frostedheart:relic/wireless_power_relay_station` 有 160 格。三份模板都使用 `FHBlocks.rustedSheetmetal` 注册的 `frostedheart:rusted_sheetmetal` 和 `frostedheart:heavily_rusted_sheetmetal`。整合包需配套包含这两个方块和新版中继站模板的 FH。金属板台阶（含双层）保留原方块和状态。
+
+每份 NBT 在制作时逐格等概率分配锈蚀程度，`palettes` 中的第二套调色板将两级锈蚀互换。原版 `StructurePlaceSettings.getRandomPalette` 根据放置原点等概率选择其中一套，同一模板在同一原点的分布固定。已生成的建筑保持原状。
+
 ## 原版建筑覆盖与多方块蓝图
 
 本包覆盖六份 [village 模板池](../../kubejs/data/minecraft/worldgen/template_pool/village)：雪原 houses/僵尸 houses 各 27 条，针叶林 houses 24、僵尸 houses 23、decor 11、僵尸 decor 8。这些修改房屋/装饰候选，村庄自然出现仍取决于对应结构、结构集和群系资格。
@@ -70,4 +82,4 @@ TWR 自定义 [has_structure 标签](../../kubejs/data/the_winter_rescue/tags/wo
 - 调频率：structure_set 的 spacing/separation/salt；调区域：structure 的 biomes 与标签；调变体：池元素 weight；调外形：NBT。改 salt 会改变候选布局，不只是改出现率。
 - 检查结构集引用、start_pool、fallback、processors、模板 NBT 和群系 ID；跨模组引用应在正式安装环境校验。
 - 在新生成区块中用多个种子验证自然频率，并分别检查山坡投影、埋深、基座、接缝、方块实体、战利品及模板拼接。手动放置成功不能替代自然分布验证。
-- 本次静态检查确认 7 个 start_pool 均存在，自定义池直接引用的模板能在 TWR 或当前 FH main 资源中找到，且 spacing>separation；未验证 NBT 内容、完整第三方资源解析或游戏内生成。
+- 6 个自定义结构集和覆盖后的 `minecraft:igloos` 均满足 `spacing > separation`，7 个起始池直接引用的 24 份模板均可在 TWR 或 FH 中找到。Forge GameTest 对三个模板各放置两次，覆盖两套调色板并核对全部锈蚀金属板位置。完整第三方资源解析与自然分布仍需在整合包中验证。

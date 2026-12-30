@@ -2,13 +2,6 @@ ServerEvents.recipes((event) => {
     let {minecraft} = event.recipes
 
     let recipes = [
-        campfireRecipe(
-            Item.of('frostedheart:wooden_cup_drink', "{Fluid:{FluidName:'caupona:nail_soup',Amount:250}}"),
-            Item.of('frostedheart:wooden_cup_drink', "{Fluid:{FluidName:'minecraft:water',Amount:250}}").weakNBT(), 200),
-        campfireRecipe(
-            Item.of('frostedheart:iron_bottle', "{Fluid:{FluidName:'caupona:nail_soup',Amount:1000}}"),
-            Item.of('frostedheart:iron_bottle', "{Fluid:{FluidName:'minecraft:water',Amount:1000}}").weakNBT(), 600),
-
         // fuel
         campfireRecipe('kubejs:straw_briquette', 'kubejs:wet_straw_briquette', 200),
         campfireRecipe('kubejs:sawdust_briquette', 'kubejs:creosoted_sawdust_briquette', 200),
@@ -41,6 +34,33 @@ ServerEvents.recipes((event) => {
         campfireRecipe('minecraft:sand', 'frostedheart:sand_permafrost', 200),
         campfireRecipe('minecraft:red_sand', 'frostedheart:red_sand_permafrost', 200),
     ]
+
+    // Drink containers: item, capacity in mB, ticks to boil raw water. Snow takes twice as long.
+    let drinkContainers = [
+        ['frostedheart:wooden_cup_drink', 250, 200],
+        ['frostedheart:fluid_bottle', 250, 200],
+        ['frostedheart:iron_bottle', 1000, 600],
+        ['frostedheart:leather_water_bag', 1000, 600],
+        ['frostedheart:thermos', 1500, 900],
+        ['frostedheart:advanced_thermos', 3000, 1800]
+    ]
+    let thermosColors = ['white', 'orange', 'magenta', 'light_blue', 'yellow', 'lime', 'pink', 'gray',
+        'light_gray', 'cyan', 'purple', 'blue', 'brown', 'green', 'red', 'black']
+    thermosColors.forEach((color) => {
+        drinkContainers.push(['frostedheart:' + color + '_thermos', 1500, 900])
+        drinkContainers.push(['frostedheart:' + color + '_advanced_thermos', 3000, 1800])
+    })
+    let filled = (item, fluid, amount) => Item.of(item, "{Fluid:{FluidName:'" + fluid + "',Amount:" + amount + "}}")
+    drinkContainers.forEach((entry) => {
+        let hotWater = filled(entry[0], 'caupona:nail_soup', entry[1])
+        recipes.push(campfireRecipe(hotWater, filled(entry[0], 'minecraft:water', entry[1]).weakNBT(), entry[2]))
+        recipes.push(campfireRecipe(hotWater, filled(entry[0], 'frostedheart:snow', entry[1]).weakNBT(), entry[2] * 2))
+    })
+    // Vanilla water bottle
+    recipes.push(campfireRecipe(
+        filled('frostedheart:fluid_bottle', 'caupona:nail_soup', 250),
+        Item.of('minecraft:potion', "{Potion:'minecraft:water'}").weakNBT(), 200))
+
     recipes.forEach((recipe) => {
         minecraft.campfire_cooking(recipe.result, recipe.ingredients)
             .cookingTime(recipe.time)
