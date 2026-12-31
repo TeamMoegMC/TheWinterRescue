@@ -116,6 +116,8 @@ ServerEvents.recipes((event) => {
             ]
         },
     ]
+    create.milling("frostedheart:crushed_raw_magnesite", "frostedheart:raw_magnesite")
+        .id("the_winter_rescue:create/milling/magnesite")
     recipes.forEach((recipe,index) => {
         create.milling(recipe.output, recipe.input).id(`the_winter_rescue:create/milling/${index}`);
 		//immersiveengineering.crusher(recipe.output[0],recipe.input,recipe.output.slice(1)).id(`the_winter_rescue:immersiveengineering/crusher_milling/${index}`)

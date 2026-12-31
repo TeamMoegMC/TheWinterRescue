@@ -3,21 +3,17 @@
   "body": "knowledge.the_winter_rescue.heated_mixing.idea.body",
   "icon": [
     "create:basin",
-    "minecraft:magma_block"
+    "minecraft:campfire"
   ],
   "projects": [
     "the_winter_rescue:heated_mixing"
   ],
   "acquisition": {
-    "required": [
-      {
-        "kind": "result",
-        "definition": "the_winter_rescue:mechanical_crafter_design",
-        "title": "knowledge.the_winter_rescue.mechanical_crafter_design.title"
-      }
-    ],
     "chance": 1,
     "triggers": [
+      {
+        "event": "frostedresearch:basin_needs_heat"
+      },
       {
         "event": "frostedresearch:knowledge_learned",
         "subject": {

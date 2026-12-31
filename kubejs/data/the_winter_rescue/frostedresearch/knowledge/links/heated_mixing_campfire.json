@@ -1,0 +1,54 @@
+{
+  "inputs": [
+    {
+      "name": "basin",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "create:basin"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.heated_mixing.basin"
+    },
+    {
+      "name": "campfire",
+      "kind": "observation",
+      "conditions": [
+        {
+          "field": "block_object",
+          "operator": "eq",
+          "value": {
+            "state": "known",
+            "type": "string",
+            "text": "minecraft:campfire"
+          }
+        }
+      ],
+      "title": "knowledge.the_winter_rescue.heated_mixing.campfire"
+    }
+  ],
+  "optional_knowledge": [
+    {
+      "kind": "result",
+      "definition": "the_winter_rescue:mechanical_mixer_design",
+      "title": "knowledge.the_winter_rescue.material_mixing.result.title"
+    },
+    {
+      "kind": "result",
+      "definition": "the_winter_rescue:mechanical_press_design",
+      "title": "knowledge.the_winter_rescue.mechanical_press_design.title"
+    }
+  ],
+  "hints": [
+    "knowledge.the_winter_rescue.heated_mixing.link.campfire1",
+    "knowledge.the_winter_rescue.heated_mixing.link.campfire2",
+    "knowledge.the_winter_rescue.heated_mixing.link.campfire3"
+  ],
+  "output": "the_winter_rescue:heated_mixing"
+}

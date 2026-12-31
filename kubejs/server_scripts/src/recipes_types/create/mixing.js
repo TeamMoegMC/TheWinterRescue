@@ -147,11 +147,11 @@ ServerEvents.recipes((event) => {
             input: ["stone_age:fat", Fluid.of("minecraft:water", 500)]
         },
     ]
+    // Keep the numbered recipes below in their original order for existing JEI bookmarks.
+    create.mixing(["frostedheart:saltpeter_dust"], ["4x frostedheart:saltpeter_soil", Fluid.of("minecraft:water", 100)])
+        .id("the_winter_rescue:create/mixing/heated/saltpeter_dust")
+        .heated()
     let heated = [
-        {
-            output: ["frostedheart:saltpeter_dust"],
-            input: ["4x frostedheart:saltpeter_soil", Fluid.of("minecraft:water", 100)]
-        },
         {
             output: [Fluid.of("frostedheart:sulfuric_acid", 1000)],
             input: ["#forge:dusts/sulfur", Fluid.of("minecraft:water", 1000)]

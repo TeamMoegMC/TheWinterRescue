@@ -252,7 +252,7 @@
                   "state": {
                     "Name": "frostedheart:temperature_sensor",
                     "Properties": {
-                      "facing": "up",
+                      "facing": "north",
                       "powered": "false"
                     }
                   }
